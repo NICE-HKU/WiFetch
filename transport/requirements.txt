@@ -1,0 +1,4 @@
+# Transport dependencies for the GPU environment in e0/requirements.txt.
+aioquic==1.7.2          # QUIC baseline (pulls in cryptography, pylsqpack, pyopenssl, certifi, service-identity)
+nvidia-ml-py            # pynvml: GPU utilisation sampling
+pytest                  # fault-injection and harness tests

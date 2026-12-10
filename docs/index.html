@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1c30">
+  <meta name="description" content="WiFetch coordinates progressive inference with wireless data access. Explore the scheduling model, replay the three-device Wi-Fi testbed and inspect the paper’s experiments.">
+  <title>WiFetch: Progressive Wireless Data Access for Interactive AI</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/page.css">
+  <link rel="stylesheet" href="assets/replay.css">
+  <link rel="stylesheet" href="assets/story.css">
+  <script defer src="data/replay.js"></script>
+  <script defer src="assets/cover.js"></script>
+  <script defer src="assets/testbed-map.js"></script>
+  <script defer src="assets/demo.js"></script>
+  <script defer src="assets/story.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="28" height="28" alt="">WiFetch</a>
+      <nav aria-label="Project navigation"><a href="#idea">Idea</a><a href="#demo">Replay</a><a href="#results">Results</a><a href="data.html">Data</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap cover">
+        <canvas id="cover-art" aria-hidden="true"></canvas>
+        <div class="cover-copy">
+          <h1 id="title"><span class="title-line"><b>WiFetch:</b> <span class="term">Progressive</span></span> <span class="title-line">Wireless Data Access</span> <span class="title-line">for Interactive AI</span></h1>
+          <p class="intro">An edge model can start computing while inputs are still crossing the wireless link. WiFetch lets the server use that progress to decide what to fetch, when each input must arrive, and when to answer.</p>
+          <p class="authors">Zongxi Liu <span class="author-dot">·</span> Hongyang Du <span class="affiliation">The University of Hong Kong</span></p>
+          <div class="resources" aria-label="Project resources">
+            <a class="demo-link" href="#demo"><i class="play-glyph" aria-hidden="true"></i>Explore the replay</a>
+            <span class="pending" aria-disabled="true"><i class="paper-glyph" aria-hidden="true"></i>arXiv <small>Coming soon</small></span>
+            <a class="pending resource-link" href="https://github.com/NICE-HKU/WiFetch"><i class="code-glyph" aria-hidden="true">&lt;/&gt;</i>GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="story" id="idea" aria-labelledby="idea-title">
+      <div class="wrap story-grid">
+        <div class="story-copy">
+          <div class="section-kicker">The idea</div>
+          <h2 id="idea-title">The deadline belongs to the answer</h2>
+          <p>Observations for one request reach the edge at different times. An early input gives the GPU a head start. Other inputs may only become useful together, and a late arrival can leave too little time to produce the answer.</p>
+          <p>WiFetch gives the receiver control of each wireless write. It weighs what a group of inputs could add to an answer against the airtime and memory they would occupy. At each commit, the GPU can process the new input. The receiver can fetch more or answer now and free the link for another request.</p>
+          <a class="text-link" href="figures/fig_method.pdf">Open the scheduling algorithm ↗</a>
+        </div>
+        <figure class="concept" data-mode="progressive">
+          <div class="concept-head"><h3>When can inference begin?</h3>
+            <div class="segmented" role="group" aria-label="Inference schedule">
+              <button type="button" data-mode-choice="batch" aria-pressed="false">Batch</button>
+              <button type="button" data-mode-choice="progressive" aria-pressed="true">Progressive</button>
+            </div>
+          </div>
+          <div class="timeline-caption" aria-hidden="true"><span>First transmission</span><span>Answer deadline</span></div>
+          <div class="lane" aria-hidden="true"><span class="lane-label">Uplink</span><div class="lane-area"><i class="upload uplink-first">Write</i><i class="upload uplink-next">Write</i></div></div>
+          <div class="lane" aria-hidden="true"><span class="lane-label">GPU</span><div class="lane-area"><i class="process early">Prefill</i><i class="process next">Prefill</i><i class="answer">Answer</i></div></div>
+          <p id="timing-note" aria-live="polite">The GPU starts prefill at the first commit. The next write shares time with computation, leaving more time before the answer deadline.</p>
+          <figcaption>Execution model · Same transfers and GPU work under both schedules.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="demo" class="demo-section" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="section-kicker">Recorded Wi-Fi replay</div>
+        <div class="section-lead">
+          <h2 id="demo-title">From wireless writes to timely answers</h2>
+          <p>Three Jetsons share one access point and a GPU host. Play the recording, select a scheduler, or scrub the timeline to see when payload arrives and when it contributes to a correct answer before its deadline.</p>
+        </div>
+        <div class="player" id="run-panel" role="group" aria-labelledby="demo-title">
+          <div class="player-head">
+            <div class="run-playback">
+              <button type="button" id="run-play" class="play-control"><i class="play-glyph" aria-hidden="true"></i><span>Play</span></button>
+              <output id="cursor-time" for="run-time" aria-live="off">01:00</output>
+              <label class="sr-only" for="run-time">Elapsed time in the testbed replay</label>
+              <input id="run-time" type="range" min="0" max="155" value="60" step="1">
+              <span class="ruler-time">02:35</span><span class="run-speed" title="Playback speed">12×</span>
+            </div>
+            <div class="budget-control"><span>Task memory</span><div class="segmented" role="group" aria-label="Task memory"><button type="button" data-memory="256" aria-pressed="true">256 MB</button><button type="button" data-memory="8000" aria-pressed="false">8 GB</button></div></div>
+          </div>
+          <div class="run-body">
+            <figure id="run-visual" class="run-visual">
+              <figcaption class="map-toolbar">
+                <div><strong id="map-method">WiFetch</strong><span class="map-location">CB806A · Seed 1 · Load 1.2</span></div>
+                <div class="view-choices" role="group" aria-label="Full-run testbed view">
+                  <button type="button" data-layout="photo" aria-pressed="true">Photo</button>
+                  <button type="button" data-layout="plan" aria-pressed="false">Floor plan</button>
+                </div>
+              </figcaption>
+              <div class="lab-scene">
+                <img class="room-image" src="assets/lab-room.webp" width="1100" height="825" alt="The three Jetsons and the access point in CB806A">
+                <svg class="route-overlay" viewBox="0 0 1000 750" aria-hidden="true"></svg>
+                <div class="node-labels"></div>
+              </div>
+              <div class="rate-readout" id="phy-rates" aria-label="Calibrated link rates"></div>
+              <div class="activity-caption">
+                <span><i class="link-swatch" aria-hidden="true"></i>Link activity <b id="activity-window">59–60 s</b></span>
+                <span title="Cumulative correct answers returned before their deadlines"><b id="run-answers">0</b> on-time correct answers</span>
+              </div>
+            </figure>
+            <div class="run-results">
+              <div class="plots">
+                <figure><figcaption>Data delivered <span>cumulative MB</span></figcaption><svg id="payload-plot" role="img" aria-label="Cumulative unique payload delivered by the five schedulers, in megabytes"></svg></figure>
+                <figure><figcaption>Value of on-time answers <span>cumulative WTU</span></figcaption><svg id="utility-plot" role="img" aria-label="Cumulative weighted timely-correct utility for the five schedulers"></svg></figure>
+              </div>
+              <table class="score-table">
+                <caption class="sr-only">Select a scheduler to replay its device activity and highlight its curves. Values are cumulative at the cursor.</caption>
+                <thead><tr><th scope="col">Select a scheduler</th><th scope="col">MB</th><th scope="col"><abbr title="Weighted timely-correct utility, normalized by all arrivals">WTU</abbr></th></tr></thead>
+                <tbody id="run-scores"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="player-foot"><p id="run-takeaway" class="takeaway"></p><div><a href="data/wifi-activity.csv" download>Device activity CSV</a><a href="data/wifi-timeline.csv" download>Figure 18 timeline</a></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="results" class="results"><div class="wrap">
+      <div class="section-kicker">Experimental results</div>
+      <h2>Timely answer utility across workloads</h2>
+      <p class="lead">Fetching another view can improve one answer while costing another request its deadline. Across four loads and two memory budgets, WiFetch achieves the highest mean weighted utility of timely correct answers (WTU) in simulation. Its deadline-constrained accuracy averages 45.8%, compared with 43.5% for the strongest baseline on that metric. The WTU gains carry over to both live platforms.</p>
+      <div class="metrics">
+        <div><strong>8 / 8</strong><span>Simulated load and memory settings with the highest mean WTU</span></div>
+        <div><strong>+2.7%</strong><span>Mean WTU over the best overall baseline on the controlled uplink</span></div>
+        <div><strong>+4.5%</strong><span>Mean WTU over the best overall baseline on three-device Wi-Fi</span></div>
+      </div>
+      <div class="gallery">
+        <div class="gallery-bar" role="group" aria-label="Select a paper figure">
+          <button type="button" data-figure="e2e" aria-pressed="true">Application simulation</button>
+          <button type="button" data-figure="live_sim" aria-pressed="false">Controlled uplink</button>
+          <button type="button" data-figure="ota" aria-pressed="false">Physical Wi-Fi</button>
+        </div>
+        <figure><a id="figure-open" class="original-image" href="figures/fig_e2e.pdf"><img id="figure-preview" src="figures/fig_e2e.webp" loading="lazy" alt="Four panels show WTU and deadline-constrained accuracy against load under 256 MB and 8 GB."></a>
+        <figcaption><span id="figure-caption">Fig. 6 · Application WTU and deadline-constrained accuracy (DCA) across the four offered loads.</span>
+        <a id="figure-pdf" href="figures/fig_e2e.pdf">Original figure ↗</a></figcaption></figure>
+      </div>
+      <div class="browse-data"><p>Inspect the mechanism experiments, deployment, ablations and sensitivity analysis with their original figures and numerical data.</p><a class="solid-link" href="data.html">All figures and data →</a></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="brand" href="index.html">WiFetch</a><span>The University of Hong Kong</span><a href="https://github.com/NICE-HKU/WiFetch">GitHub ↗</a></div></footer>
+</body>
+</html>

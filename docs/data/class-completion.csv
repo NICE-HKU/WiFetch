@@ -1,0 +1,16 @@
+method,group,metric,n,mean,ci95
+Airtime-SRPT,"background (4 s, v1)",ontime,80,1.0,0.0
+Airtime-SRPT,"real fan-in (2 s, v1)",ontime,80,0.9854466379853377,0.013511065448474937
+Airtime-SRPT,"safety (1 s, v2)",ontime,80,0.4148820918181406,0.03769274449048885
+Bundle-SRPT,"background (4 s, v1)",ontime,80,1.0,0.0
+Bundle-SRPT,"real fan-in (2 s, v1)",ontime,80,0.987952049240749,0.013091967620360054
+Bundle-SRPT,"safety (1 s, v2)",ontime,80,0.4253596571449706,0.036895893476265304
+Smith bundle-SRPT,"background (4 s, v1)",ontime,80,1.0,0.0
+Smith bundle-SRPT,"real fan-in (2 s, v1)",ontime,80,0.9843615425252421,0.011822846528481656
+Smith bundle-SRPT,"safety (1 s, v2)",ontime,80,0.42971860905906956,0.036386382491537035
+Value-aware SEDF-SAF,"background (4 s, v1)",ontime,80,0.9265859487734488,0.028891876747540682
+Value-aware SEDF-SAF,"real fan-in (2 s, v1)",ontime,80,0.5883040605979847,0.04401583870095727
+Value-aware SEDF-SAF,"safety (1 s, v2)",ontime,80,0.6533200492210748,0.025239703712467434
+WiFetch,"background (4 s, v1)",ontime,80,0.9541212953712954,0.015874947763363286
+WiFetch,"real fan-in (2 s, v1)",ontime,80,0.8179260928699783,0.023999736707860153
+WiFetch,"safety (1 s, v2)",ontime,80,0.5940367113966185,0.01949255347582313

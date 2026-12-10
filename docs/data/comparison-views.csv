@@ -1,0 +1,5 @@
+config,acc,ci_lo,ci_hi,n_questions
+No view,0.3825,0.3072,0.4578,83
+UAV1 only,0.3675,0.2801,0.4578,83
+UAV2 only,0.4880,0.3976,0.5813,83
+Both views,0.6235,0.5361,0.7078,83

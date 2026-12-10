@@ -1,0 +1,5 @@
+rule,feasible,n
+SEDF-SAF,1.0000,400
+Per-write EDF,0.9367,400
+Bundle-SRPT,0.7278,400
+SRPT on airtime,0.6203,400

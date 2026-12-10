@@ -1,0 +1,7 @@
+point,method,n_seeds,dca_weighted,ci_dca_weighted
+all-real app mix 8GB|1.2,WiFetch,80,0.696171875,0.02717069800061874
+all-real app mix 8GB|1.2,WiFetch (index-only),80,0.693125,0.026844634946796953
+all-real app mix 8GB|2.0,WiFetch,80,0.64765625,0.027237798051355726
+all-real app mix 8GB|2.0,WiFetch (index-only),80,0.648828125,0.02598486865054875
+all-real app mix 8GB|2.5,WiFetch,80,0.608359375,0.025941750434491692
+all-real app mix 8GB|2.5,WiFetch (index-only),80,0.61,0.02618013609096276

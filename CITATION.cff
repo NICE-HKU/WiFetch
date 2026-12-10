@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the WiFetch manuscript when using this research software."
+title: "WiFetch: Progressive Wireless Data Access for Interactive AI"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Zongxi
+  - family-names: Du
+    given-names: Hongyang
+license: MIT
+repository-code: "https://github.com/NICE-HKU/WiFetch"

@@ -1,0 +1,9 @@
+panel,timing,series,x,estimate,ci95,n,scenario,bin
+d,8B,Epoch median,10.0,77.3159998934716,,25,,
+d,8B,Epoch median,20.0,146.00385003723204,,28,,
+d,8B,Epoch median,40.0,196.5429000556469,,33,,
+d,8B,Epoch median,80.0,1360.7550000306219,,36,,
+d,8B,Index-only median,10.0,62.16590013355017,,25,,
+d,8B,Index-only median,20.0,141.7828998528421,,29,,
+d,8B,Index-only median,40.0,181.34055007249117,,32,,
+d,8B,Index-only median,80.0,221.22680011671036,,40,,

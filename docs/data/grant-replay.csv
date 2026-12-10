@@ -1,0 +1,3 @@
+metric,t1,quic,quic_paced
+control lag p90 (ms),41.1,116.4,63.4
+receive-path busy time (s/GB),137.4,301.3,283.8

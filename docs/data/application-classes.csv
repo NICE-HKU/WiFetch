@@ -1,0 +1,1201 @@
+seed,method,group,n_tasks,ontime
+0,WiFetch,"background (4 s, v1)",12,0.9166666666666666
+0,WiFetch,"real fan-in (2 s, v1)",15,0.9333333333333333
+0,WiFetch,"safety (1 s, v2)",13,0.6923076923076923
+0,Bundle-SRPT,"background (4 s, v1)",12,1.0
+0,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+0,Bundle-SRPT,"safety (1 s, v2)",13,0.46153846153846156
+0,Airtime-SRPT,"background (4 s, v1)",12,1.0
+0,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+0,Airtime-SRPT,"safety (1 s, v2)",13,0.46153846153846156
+0,Smith bundle-SRPT,"background (4 s, v1)",12,1.0
+0,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+0,Smith bundle-SRPT,"safety (1 s, v2)",13,0.38461538461538464
+0,Value-aware SEDF-SAF,"background (4 s, v1)",12,1.0
+0,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.4
+0,Value-aware SEDF-SAF,"safety (1 s, v2)",13,1.0
+1,WiFetch,"background (4 s, v1)",11,1.0
+1,WiFetch,"real fan-in (2 s, v1)",11,0.8181818181818182
+1,WiFetch,"safety (1 s, v2)",18,0.6111111111111112
+1,Bundle-SRPT,"background (4 s, v1)",11,1.0
+1,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+1,Bundle-SRPT,"safety (1 s, v2)",18,0.6666666666666666
+1,Airtime-SRPT,"background (4 s, v1)",11,1.0
+1,Airtime-SRPT,"real fan-in (2 s, v1)",11,0.9090909090909091
+1,Airtime-SRPT,"safety (1 s, v2)",18,0.6111111111111112
+1,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+1,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+1,Smith bundle-SRPT,"safety (1 s, v2)",18,0.6666666666666666
+1,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+1,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.5454545454545454
+1,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.7777777777777778
+2,WiFetch,"background (4 s, v1)",6,1.0
+2,WiFetch,"real fan-in (2 s, v1)",15,0.9333333333333333
+2,WiFetch,"safety (1 s, v2)",19,0.5789473684210527
+2,Bundle-SRPT,"background (4 s, v1)",6,1.0
+2,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+2,Bundle-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+2,Airtime-SRPT,"background (4 s, v1)",6,1.0
+2,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+2,Airtime-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+2,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+2,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+2,Smith bundle-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+2,Value-aware SEDF-SAF,"background (4 s, v1)",6,1.0
+2,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.7333333333333333
+2,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.6842105263157895
+3,WiFetch,"background (4 s, v1)",7,1.0
+3,WiFetch,"real fan-in (2 s, v1)",9,0.8888888888888888
+3,WiFetch,"safety (1 s, v2)",24,0.75
+3,Bundle-SRPT,"background (4 s, v1)",7,1.0
+3,Bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+3,Bundle-SRPT,"safety (1 s, v2)",24,0.7916666666666666
+3,Airtime-SRPT,"background (4 s, v1)",7,1.0
+3,Airtime-SRPT,"real fan-in (2 s, v1)",9,1.0
+3,Airtime-SRPT,"safety (1 s, v2)",24,0.7916666666666666
+3,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+3,Smith bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+3,Smith bundle-SRPT,"safety (1 s, v2)",24,0.7916666666666666
+3,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+3,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",9,0.5555555555555556
+3,Value-aware SEDF-SAF,"safety (1 s, v2)",24,0.75
+4,WiFetch,"background (4 s, v1)",12,1.0
+4,WiFetch,"real fan-in (2 s, v1)",11,0.6363636363636364
+4,WiFetch,"safety (1 s, v2)",17,0.7647058823529411
+4,Bundle-SRPT,"background (4 s, v1)",12,1.0
+4,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+4,Bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+4,Airtime-SRPT,"background (4 s, v1)",12,1.0
+4,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+4,Airtime-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+4,Smith bundle-SRPT,"background (4 s, v1)",12,1.0
+4,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+4,Smith bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+4,Value-aware SEDF-SAF,"background (4 s, v1)",12,0.6666666666666666
+4,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.7272727272727273
+4,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.7058823529411765
+5,WiFetch,"background (4 s, v1)",11,0.9090909090909091
+5,WiFetch,"real fan-in (2 s, v1)",14,0.7857142857142857
+5,WiFetch,"safety (1 s, v2)",15,0.6666666666666666
+5,Bundle-SRPT,"background (4 s, v1)",11,1.0
+5,Bundle-SRPT,"real fan-in (2 s, v1)",14,0.9285714285714286
+5,Bundle-SRPT,"safety (1 s, v2)",15,0.4
+5,Airtime-SRPT,"background (4 s, v1)",11,1.0
+5,Airtime-SRPT,"real fan-in (2 s, v1)",14,0.9285714285714286
+5,Airtime-SRPT,"safety (1 s, v2)",15,0.4
+5,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+5,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,0.9285714285714286
+5,Smith bundle-SRPT,"safety (1 s, v2)",15,0.4
+5,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+5,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.7142857142857143
+5,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.6666666666666666
+6,WiFetch,"background (4 s, v1)",8,1.0
+6,WiFetch,"real fan-in (2 s, v1)",15,0.8666666666666667
+6,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+6,Bundle-SRPT,"background (4 s, v1)",8,1.0
+6,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+6,Bundle-SRPT,"safety (1 s, v2)",17,0.5882352941176471
+6,Airtime-SRPT,"background (4 s, v1)",8,1.0
+6,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+6,Airtime-SRPT,"safety (1 s, v2)",17,0.5882352941176471
+6,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+6,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+6,Smith bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+6,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.875
+6,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.7333333333333333
+6,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.7647058823529411
+7,WiFetch,"background (4 s, v1)",7,0.8571428571428571
+7,WiFetch,"real fan-in (2 s, v1)",15,0.8666666666666667
+7,WiFetch,"safety (1 s, v2)",18,0.5555555555555556
+7,Bundle-SRPT,"background (4 s, v1)",7,1.0
+7,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+7,Bundle-SRPT,"safety (1 s, v2)",18,0.5555555555555556
+7,Airtime-SRPT,"background (4 s, v1)",7,1.0
+7,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+7,Airtime-SRPT,"safety (1 s, v2)",18,0.5555555555555556
+7,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+7,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+7,Smith bundle-SRPT,"safety (1 s, v2)",18,0.5555555555555556
+7,Value-aware SEDF-SAF,"background (4 s, v1)",7,0.7142857142857143
+7,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.4666666666666667
+7,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.6111111111111112
+8,WiFetch,"background (4 s, v1)",10,0.9
+8,WiFetch,"real fan-in (2 s, v1)",13,0.5384615384615384
+8,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+8,Bundle-SRPT,"background (4 s, v1)",10,1.0
+8,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+8,Bundle-SRPT,"safety (1 s, v2)",17,0.35294117647058826
+8,Airtime-SRPT,"background (4 s, v1)",10,1.0
+8,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+8,Airtime-SRPT,"safety (1 s, v2)",17,0.35294117647058826
+8,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+8,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+8,Smith bundle-SRPT,"safety (1 s, v2)",17,0.35294117647058826
+8,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+8,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.3076923076923077
+8,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+9,WiFetch,"background (4 s, v1)",6,1.0
+9,WiFetch,"real fan-in (2 s, v1)",15,0.7333333333333333
+9,WiFetch,"safety (1 s, v2)",19,0.5789473684210527
+9,Bundle-SRPT,"background (4 s, v1)",6,1.0
+9,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+9,Bundle-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+9,Airtime-SRPT,"background (4 s, v1)",6,1.0
+9,Airtime-SRPT,"real fan-in (2 s, v1)",15,0.9333333333333333
+9,Airtime-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+9,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+9,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+9,Smith bundle-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+9,Value-aware SEDF-SAF,"background (4 s, v1)",6,1.0
+9,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.6666666666666666
+9,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.631578947368421
+10,WiFetch,"background (4 s, v1)",8,1.0
+10,WiFetch,"real fan-in (2 s, v1)",14,0.9285714285714286
+10,WiFetch,"safety (1 s, v2)",18,0.6111111111111112
+10,Bundle-SRPT,"background (4 s, v1)",8,1.0
+10,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+10,Bundle-SRPT,"safety (1 s, v2)",18,0.4444444444444444
+10,Airtime-SRPT,"background (4 s, v1)",8,1.0
+10,Airtime-SRPT,"real fan-in (2 s, v1)",14,0.8571428571428571
+10,Airtime-SRPT,"safety (1 s, v2)",18,0.4444444444444444
+10,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+10,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,0.8571428571428571
+10,Smith bundle-SRPT,"safety (1 s, v2)",18,0.5555555555555556
+10,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.625
+10,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.5714285714285714
+10,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.7222222222222222
+11,WiFetch,"background (4 s, v1)",8,1.0
+11,WiFetch,"real fan-in (2 s, v1)",12,0.8333333333333334
+11,WiFetch,"safety (1 s, v2)",20,0.5
+11,Bundle-SRPT,"background (4 s, v1)",8,1.0
+11,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+11,Bundle-SRPT,"safety (1 s, v2)",20,0.4
+11,Airtime-SRPT,"background (4 s, v1)",8,1.0
+11,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+11,Airtime-SRPT,"safety (1 s, v2)",20,0.4
+11,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+11,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+11,Smith bundle-SRPT,"safety (1 s, v2)",20,0.35
+11,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.875
+11,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5833333333333334
+11,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.6
+12,WiFetch,"background (4 s, v1)",11,1.0
+12,WiFetch,"real fan-in (2 s, v1)",10,0.8
+12,WiFetch,"safety (1 s, v2)",19,0.47368421052631576
+12,Bundle-SRPT,"background (4 s, v1)",11,1.0
+12,Bundle-SRPT,"real fan-in (2 s, v1)",10,0.9
+12,Bundle-SRPT,"safety (1 s, v2)",19,0.42105263157894735
+12,Airtime-SRPT,"background (4 s, v1)",11,1.0
+12,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+12,Airtime-SRPT,"safety (1 s, v2)",19,0.42105263157894735
+12,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+12,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+12,Smith bundle-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+12,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+12,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,0.5
+12,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.5263157894736842
+13,WiFetch,"background (4 s, v1)",14,0.6428571428571429
+13,WiFetch,"real fan-in (2 s, v1)",15,0.6
+13,WiFetch,"safety (1 s, v2)",11,0.7272727272727273
+13,Bundle-SRPT,"background (4 s, v1)",14,1.0
+13,Bundle-SRPT,"real fan-in (2 s, v1)",15,0.5333333333333333
+13,Bundle-SRPT,"safety (1 s, v2)",11,0.0
+13,Airtime-SRPT,"background (4 s, v1)",14,1.0
+13,Airtime-SRPT,"real fan-in (2 s, v1)",15,0.5333333333333333
+13,Airtime-SRPT,"safety (1 s, v2)",11,0.0
+13,Smith bundle-SRPT,"background (4 s, v1)",14,1.0
+13,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,0.6
+13,Smith bundle-SRPT,"safety (1 s, v2)",11,0.0
+13,Value-aware SEDF-SAF,"background (4 s, v1)",14,0.9285714285714286
+13,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.2
+13,Value-aware SEDF-SAF,"safety (1 s, v2)",11,0.36363636363636365
+14,WiFetch,"background (4 s, v1)",7,1.0
+14,WiFetch,"real fan-in (2 s, v1)",14,0.6428571428571429
+14,WiFetch,"safety (1 s, v2)",19,0.631578947368421
+14,Bundle-SRPT,"background (4 s, v1)",7,1.0
+14,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+14,Bundle-SRPT,"safety (1 s, v2)",19,0.21052631578947367
+14,Airtime-SRPT,"background (4 s, v1)",7,1.0
+14,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+14,Airtime-SRPT,"safety (1 s, v2)",19,0.21052631578947367
+14,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+14,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+14,Smith bundle-SRPT,"safety (1 s, v2)",19,0.21052631578947367
+14,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+14,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.35714285714285715
+14,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.7894736842105263
+15,WiFetch,"background (4 s, v1)",9,0.8888888888888888
+15,WiFetch,"real fan-in (2 s, v1)",15,0.7333333333333333
+15,WiFetch,"safety (1 s, v2)",16,0.5625
+15,Bundle-SRPT,"background (4 s, v1)",9,1.0
+15,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+15,Bundle-SRPT,"safety (1 s, v2)",16,0.25
+15,Airtime-SRPT,"background (4 s, v1)",9,1.0
+15,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+15,Airtime-SRPT,"safety (1 s, v2)",16,0.1875
+15,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+15,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+15,Smith bundle-SRPT,"safety (1 s, v2)",16,0.375
+15,Value-aware SEDF-SAF,"background (4 s, v1)",9,0.8888888888888888
+15,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.5333333333333333
+15,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.75
+16,WiFetch,"background (4 s, v1)",9,1.0
+16,WiFetch,"real fan-in (2 s, v1)",15,0.8666666666666667
+16,WiFetch,"safety (1 s, v2)",16,0.75
+16,Bundle-SRPT,"background (4 s, v1)",9,1.0
+16,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+16,Bundle-SRPT,"safety (1 s, v2)",16,0.6875
+16,Airtime-SRPT,"background (4 s, v1)",9,1.0
+16,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+16,Airtime-SRPT,"safety (1 s, v2)",16,0.6875
+16,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+16,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+16,Smith bundle-SRPT,"safety (1 s, v2)",16,0.8125
+16,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+16,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.8666666666666667
+16,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.75
+17,WiFetch,"background (4 s, v1)",10,1.0
+17,WiFetch,"real fan-in (2 s, v1)",13,1.0
+17,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+17,Bundle-SRPT,"background (4 s, v1)",10,1.0
+17,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+17,Bundle-SRPT,"safety (1 s, v2)",17,0.47058823529411764
+17,Airtime-SRPT,"background (4 s, v1)",10,1.0
+17,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+17,Airtime-SRPT,"safety (1 s, v2)",17,0.47058823529411764
+17,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+17,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+17,Smith bundle-SRPT,"safety (1 s, v2)",17,0.4117647058823529
+17,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+17,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.5384615384615384
+17,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.7058823529411765
+18,WiFetch,"background (4 s, v1)",13,0.9230769230769231
+18,WiFetch,"real fan-in (2 s, v1)",10,0.9
+18,WiFetch,"safety (1 s, v2)",17,0.5294117647058824
+18,Bundle-SRPT,"background (4 s, v1)",13,1.0
+18,Bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+18,Bundle-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+18,Airtime-SRPT,"background (4 s, v1)",13,1.0
+18,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+18,Airtime-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+18,Smith bundle-SRPT,"background (4 s, v1)",13,1.0
+18,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+18,Smith bundle-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+18,Value-aware SEDF-SAF,"background (4 s, v1)",13,1.0
+18,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,0.5
+18,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.5882352941176471
+19,WiFetch,"background (4 s, v1)",9,1.0
+19,WiFetch,"real fan-in (2 s, v1)",12,0.6666666666666666
+19,WiFetch,"safety (1 s, v2)",19,0.47368421052631576
+19,Bundle-SRPT,"background (4 s, v1)",9,1.0
+19,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+19,Bundle-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+19,Airtime-SRPT,"background (4 s, v1)",9,1.0
+19,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+19,Airtime-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+19,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+19,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+19,Smith bundle-SRPT,"safety (1 s, v2)",19,0.42105263157894735
+19,Value-aware SEDF-SAF,"background (4 s, v1)",9,0.7777777777777778
+19,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5833333333333334
+19,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.631578947368421
+20,WiFetch,"background (4 s, v1)",8,0.875
+20,WiFetch,"real fan-in (2 s, v1)",14,0.7857142857142857
+20,WiFetch,"safety (1 s, v2)",18,0.6111111111111112
+20,Bundle-SRPT,"background (4 s, v1)",8,1.0
+20,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+20,Bundle-SRPT,"safety (1 s, v2)",18,0.2222222222222222
+20,Airtime-SRPT,"background (4 s, v1)",8,1.0
+20,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+20,Airtime-SRPT,"safety (1 s, v2)",18,0.2222222222222222
+20,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+20,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+20,Smith bundle-SRPT,"safety (1 s, v2)",18,0.2222222222222222
+20,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+20,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.35714285714285715
+20,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.6111111111111112
+21,WiFetch,"background (4 s, v1)",9,1.0
+21,WiFetch,"real fan-in (2 s, v1)",19,0.9473684210526315
+21,WiFetch,"safety (1 s, v2)",12,0.4166666666666667
+21,Bundle-SRPT,"background (4 s, v1)",9,1.0
+21,Bundle-SRPT,"real fan-in (2 s, v1)",19,1.0
+21,Bundle-SRPT,"safety (1 s, v2)",12,0.25
+21,Airtime-SRPT,"background (4 s, v1)",9,1.0
+21,Airtime-SRPT,"real fan-in (2 s, v1)",19,1.0
+21,Airtime-SRPT,"safety (1 s, v2)",12,0.25
+21,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+21,Smith bundle-SRPT,"real fan-in (2 s, v1)",19,1.0
+21,Smith bundle-SRPT,"safety (1 s, v2)",12,0.25
+21,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+21,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",19,0.8947368421052632
+21,Value-aware SEDF-SAF,"safety (1 s, v2)",12,0.5
+22,WiFetch,"background (4 s, v1)",9,0.7777777777777778
+22,WiFetch,"real fan-in (2 s, v1)",15,0.8
+22,WiFetch,"safety (1 s, v2)",16,0.5625
+22,Bundle-SRPT,"background (4 s, v1)",9,1.0
+22,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+22,Bundle-SRPT,"safety (1 s, v2)",16,0.0625
+22,Airtime-SRPT,"background (4 s, v1)",9,1.0
+22,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+22,Airtime-SRPT,"safety (1 s, v2)",16,0.0625
+22,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+22,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,0.9333333333333333
+22,Smith bundle-SRPT,"safety (1 s, v2)",16,0.125
+22,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+22,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.3333333333333333
+22,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.4375
+23,WiFetch,"background (4 s, v1)",9,0.8888888888888888
+23,WiFetch,"real fan-in (2 s, v1)",16,0.8125
+23,WiFetch,"safety (1 s, v2)",15,0.5333333333333333
+23,Bundle-SRPT,"background (4 s, v1)",9,1.0
+23,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+23,Bundle-SRPT,"safety (1 s, v2)",15,0.26666666666666666
+23,Airtime-SRPT,"background (4 s, v1)",9,1.0
+23,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+23,Airtime-SRPT,"safety (1 s, v2)",15,0.13333333333333333
+23,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+23,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+23,Smith bundle-SRPT,"safety (1 s, v2)",15,0.2
+23,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+23,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.625
+23,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.6666666666666666
+24,WiFetch,"background (4 s, v1)",9,1.0
+24,WiFetch,"real fan-in (2 s, v1)",14,0.7857142857142857
+24,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+24,Bundle-SRPT,"background (4 s, v1)",9,1.0
+24,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+24,Bundle-SRPT,"safety (1 s, v2)",17,0.47058823529411764
+24,Airtime-SRPT,"background (4 s, v1)",9,1.0
+24,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+24,Airtime-SRPT,"safety (1 s, v2)",17,0.4117647058823529
+24,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+24,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+24,Smith bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+24,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+24,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.7142857142857143
+24,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.7647058823529411
+25,WiFetch,"background (4 s, v1)",10,1.0
+25,WiFetch,"real fan-in (2 s, v1)",10,0.7
+25,WiFetch,"safety (1 s, v2)",20,0.7
+25,Bundle-SRPT,"background (4 s, v1)",10,1.0
+25,Bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+25,Bundle-SRPT,"safety (1 s, v2)",20,0.45
+25,Airtime-SRPT,"background (4 s, v1)",10,1.0
+25,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+25,Airtime-SRPT,"safety (1 s, v2)",20,0.45
+25,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+25,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,0.9
+25,Smith bundle-SRPT,"safety (1 s, v2)",20,0.5
+25,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+25,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,0.6
+25,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.6
+26,WiFetch,"background (4 s, v1)",7,0.8571428571428571
+26,WiFetch,"real fan-in (2 s, v1)",16,0.9375
+26,WiFetch,"safety (1 s, v2)",17,0.6470588235294118
+26,Bundle-SRPT,"background (4 s, v1)",7,1.0
+26,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+26,Bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+26,Airtime-SRPT,"background (4 s, v1)",7,1.0
+26,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+26,Airtime-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+26,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+26,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+26,Smith bundle-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+26,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+26,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.8125
+26,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+27,WiFetch,"background (4 s, v1)",10,1.0
+27,WiFetch,"real fan-in (2 s, v1)",12,0.6666666666666666
+27,WiFetch,"safety (1 s, v2)",18,0.7222222222222222
+27,Bundle-SRPT,"background (4 s, v1)",10,1.0
+27,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+27,Bundle-SRPT,"safety (1 s, v2)",18,0.4444444444444444
+27,Airtime-SRPT,"background (4 s, v1)",10,1.0
+27,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+27,Airtime-SRPT,"safety (1 s, v2)",18,0.4444444444444444
+27,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+27,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+27,Smith bundle-SRPT,"safety (1 s, v2)",18,0.3888888888888889
+27,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+27,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.6666666666666666
+27,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.6666666666666666
+28,WiFetch,"background (4 s, v1)",9,1.0
+28,WiFetch,"real fan-in (2 s, v1)",18,0.7777777777777778
+28,WiFetch,"safety (1 s, v2)",13,0.5384615384615384
+28,Bundle-SRPT,"background (4 s, v1)",9,1.0
+28,Bundle-SRPT,"real fan-in (2 s, v1)",18,1.0
+28,Bundle-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+28,Airtime-SRPT,"background (4 s, v1)",9,1.0
+28,Airtime-SRPT,"real fan-in (2 s, v1)",18,1.0
+28,Airtime-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+28,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+28,Smith bundle-SRPT,"real fan-in (2 s, v1)",18,0.9444444444444444
+28,Smith bundle-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+28,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+28,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",18,0.6111111111111112
+28,Value-aware SEDF-SAF,"safety (1 s, v2)",13,0.6923076923076923
+29,WiFetch,"background (4 s, v1)",14,0.7857142857142857
+29,WiFetch,"real fan-in (2 s, v1)",14,0.8571428571428571
+29,WiFetch,"safety (1 s, v2)",12,0.6666666666666666
+29,Bundle-SRPT,"background (4 s, v1)",14,1.0
+29,Bundle-SRPT,"real fan-in (2 s, v1)",14,0.7857142857142857
+29,Bundle-SRPT,"safety (1 s, v2)",12,0.3333333333333333
+29,Airtime-SRPT,"background (4 s, v1)",14,1.0
+29,Airtime-SRPT,"real fan-in (2 s, v1)",14,0.7857142857142857
+29,Airtime-SRPT,"safety (1 s, v2)",12,0.3333333333333333
+29,Smith bundle-SRPT,"background (4 s, v1)",14,1.0
+29,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,0.8571428571428571
+29,Smith bundle-SRPT,"safety (1 s, v2)",12,0.3333333333333333
+29,Value-aware SEDF-SAF,"background (4 s, v1)",14,1.0
+29,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.42857142857142855
+29,Value-aware SEDF-SAF,"safety (1 s, v2)",12,0.5833333333333334
+30,WiFetch,"background (4 s, v1)",9,1.0
+30,WiFetch,"real fan-in (2 s, v1)",14,0.8571428571428571
+30,WiFetch,"safety (1 s, v2)",17,0.6470588235294118
+30,Bundle-SRPT,"background (4 s, v1)",9,1.0
+30,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+30,Bundle-SRPT,"safety (1 s, v2)",17,0.5882352941176471
+30,Airtime-SRPT,"background (4 s, v1)",9,1.0
+30,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+30,Airtime-SRPT,"safety (1 s, v2)",17,0.5294117647058824
+30,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+30,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+30,Smith bundle-SRPT,"safety (1 s, v2)",17,0.6470588235294118
+30,Value-aware SEDF-SAF,"background (4 s, v1)",9,0.8888888888888888
+30,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.8571428571428571
+30,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+31,WiFetch,"background (4 s, v1)",15,0.9333333333333333
+31,WiFetch,"real fan-in (2 s, v1)",11,0.8181818181818182
+31,WiFetch,"safety (1 s, v2)",14,0.5
+31,Bundle-SRPT,"background (4 s, v1)",15,1.0
+31,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+31,Bundle-SRPT,"safety (1 s, v2)",14,0.35714285714285715
+31,Airtime-SRPT,"background (4 s, v1)",15,1.0
+31,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+31,Airtime-SRPT,"safety (1 s, v2)",14,0.35714285714285715
+31,Smith bundle-SRPT,"background (4 s, v1)",15,1.0
+31,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+31,Smith bundle-SRPT,"safety (1 s, v2)",14,0.35714285714285715
+31,Value-aware SEDF-SAF,"background (4 s, v1)",15,0.9333333333333333
+31,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.2727272727272727
+31,Value-aware SEDF-SAF,"safety (1 s, v2)",14,0.5714285714285714
+32,WiFetch,"background (4 s, v1)",10,0.9
+32,WiFetch,"real fan-in (2 s, v1)",12,0.8333333333333334
+32,WiFetch,"safety (1 s, v2)",18,0.7222222222222222
+32,Bundle-SRPT,"background (4 s, v1)",10,1.0
+32,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+32,Bundle-SRPT,"safety (1 s, v2)",18,0.3888888888888889
+32,Airtime-SRPT,"background (4 s, v1)",10,1.0
+32,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+32,Airtime-SRPT,"safety (1 s, v2)",18,0.3888888888888889
+32,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+32,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+32,Smith bundle-SRPT,"safety (1 s, v2)",18,0.3888888888888889
+32,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+32,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5833333333333334
+32,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.6111111111111112
+33,WiFetch,"background (4 s, v1)",7,1.0
+33,WiFetch,"real fan-in (2 s, v1)",15,0.9333333333333333
+33,WiFetch,"safety (1 s, v2)",18,0.5
+33,Bundle-SRPT,"background (4 s, v1)",7,1.0
+33,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+33,Bundle-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+33,Airtime-SRPT,"background (4 s, v1)",7,1.0
+33,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+33,Airtime-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+33,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+33,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+33,Smith bundle-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+33,Value-aware SEDF-SAF,"background (4 s, v1)",7,0.7142857142857143
+33,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.8
+33,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.4444444444444444
+34,WiFetch,"background (4 s, v1)",12,0.9166666666666666
+34,WiFetch,"real fan-in (2 s, v1)",12,0.75
+34,WiFetch,"safety (1 s, v2)",16,0.75
+34,Bundle-SRPT,"background (4 s, v1)",12,1.0
+34,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+34,Bundle-SRPT,"safety (1 s, v2)",16,0.5
+34,Airtime-SRPT,"background (4 s, v1)",12,1.0
+34,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+34,Airtime-SRPT,"safety (1 s, v2)",16,0.5
+34,Smith bundle-SRPT,"background (4 s, v1)",12,1.0
+34,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+34,Smith bundle-SRPT,"safety (1 s, v2)",16,0.375
+34,Value-aware SEDF-SAF,"background (4 s, v1)",12,1.0
+34,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5
+34,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.8125
+35,WiFetch,"background (4 s, v1)",4,1.0
+35,WiFetch,"real fan-in (2 s, v1)",21,0.9523809523809523
+35,WiFetch,"safety (1 s, v2)",15,0.5333333333333333
+35,Bundle-SRPT,"background (4 s, v1)",4,1.0
+35,Bundle-SRPT,"real fan-in (2 s, v1)",21,1.0
+35,Bundle-SRPT,"safety (1 s, v2)",15,0.6
+35,Airtime-SRPT,"background (4 s, v1)",4,1.0
+35,Airtime-SRPT,"real fan-in (2 s, v1)",21,1.0
+35,Airtime-SRPT,"safety (1 s, v2)",15,0.4666666666666667
+35,Smith bundle-SRPT,"background (4 s, v1)",4,1.0
+35,Smith bundle-SRPT,"real fan-in (2 s, v1)",21,1.0
+35,Smith bundle-SRPT,"safety (1 s, v2)",15,0.6
+35,Value-aware SEDF-SAF,"background (4 s, v1)",4,1.0
+35,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",21,1.0
+35,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.6666666666666666
+36,WiFetch,"background (4 s, v1)",5,1.0
+36,WiFetch,"real fan-in (2 s, v1)",15,0.8
+36,WiFetch,"safety (1 s, v2)",20,0.45
+36,Bundle-SRPT,"background (4 s, v1)",5,1.0
+36,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+36,Bundle-SRPT,"safety (1 s, v2)",20,0.45
+36,Airtime-SRPT,"background (4 s, v1)",5,1.0
+36,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+36,Airtime-SRPT,"safety (1 s, v2)",20,0.45
+36,Smith bundle-SRPT,"background (4 s, v1)",5,1.0
+36,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+36,Smith bundle-SRPT,"safety (1 s, v2)",20,0.45
+36,Value-aware SEDF-SAF,"background (4 s, v1)",5,0.6
+36,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.6
+36,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.65
+37,WiFetch,"background (4 s, v1)",6,1.0
+37,WiFetch,"real fan-in (2 s, v1)",14,0.7857142857142857
+37,WiFetch,"safety (1 s, v2)",20,0.6
+37,Bundle-SRPT,"background (4 s, v1)",6,1.0
+37,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+37,Bundle-SRPT,"safety (1 s, v2)",20,0.6
+37,Airtime-SRPT,"background (4 s, v1)",6,1.0
+37,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+37,Airtime-SRPT,"safety (1 s, v2)",20,0.6
+37,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+37,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+37,Smith bundle-SRPT,"safety (1 s, v2)",20,0.6
+37,Value-aware SEDF-SAF,"background (4 s, v1)",6,1.0
+37,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,1.0
+37,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.6
+38,WiFetch,"background (4 s, v1)",8,1.0
+38,WiFetch,"real fan-in (2 s, v1)",13,0.8461538461538461
+38,WiFetch,"safety (1 s, v2)",19,0.42105263157894735
+38,Bundle-SRPT,"background (4 s, v1)",8,1.0
+38,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+38,Bundle-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+38,Airtime-SRPT,"background (4 s, v1)",8,1.0
+38,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+38,Airtime-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+38,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+38,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+38,Smith bundle-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+38,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.75
+38,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.6153846153846154
+38,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.5789473684210527
+39,WiFetch,"background (4 s, v1)",11,0.9090909090909091
+39,WiFetch,"real fan-in (2 s, v1)",19,0.7894736842105263
+39,WiFetch,"safety (1 s, v2)",10,0.5
+39,Bundle-SRPT,"background (4 s, v1)",11,1.0
+39,Bundle-SRPT,"real fan-in (2 s, v1)",19,0.9473684210526315
+39,Bundle-SRPT,"safety (1 s, v2)",10,0.1
+39,Airtime-SRPT,"background (4 s, v1)",11,1.0
+39,Airtime-SRPT,"real fan-in (2 s, v1)",19,0.9473684210526315
+39,Airtime-SRPT,"safety (1 s, v2)",10,0.1
+39,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+39,Smith bundle-SRPT,"real fan-in (2 s, v1)",19,0.9473684210526315
+39,Smith bundle-SRPT,"safety (1 s, v2)",10,0.1
+39,Value-aware SEDF-SAF,"background (4 s, v1)",11,0.9090909090909091
+39,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",19,0.5789473684210527
+39,Value-aware SEDF-SAF,"safety (1 s, v2)",10,0.4
+40,WiFetch,"background (4 s, v1)",9,1.0
+40,WiFetch,"real fan-in (2 s, v1)",15,0.8
+40,WiFetch,"safety (1 s, v2)",16,0.6875
+40,Bundle-SRPT,"background (4 s, v1)",9,1.0
+40,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+40,Bundle-SRPT,"safety (1 s, v2)",16,0.5
+40,Airtime-SRPT,"background (4 s, v1)",9,1.0
+40,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+40,Airtime-SRPT,"safety (1 s, v2)",16,0.5625
+40,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+40,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+40,Smith bundle-SRPT,"safety (1 s, v2)",16,0.5625
+40,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+40,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.7333333333333333
+40,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.625
+41,WiFetch,"background (4 s, v1)",14,1.0
+41,WiFetch,"real fan-in (2 s, v1)",11,0.6363636363636364
+41,WiFetch,"safety (1 s, v2)",15,0.6
+41,Bundle-SRPT,"background (4 s, v1)",14,1.0
+41,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+41,Bundle-SRPT,"safety (1 s, v2)",15,0.13333333333333333
+41,Airtime-SRPT,"background (4 s, v1)",14,1.0
+41,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+41,Airtime-SRPT,"safety (1 s, v2)",15,0.13333333333333333
+41,Smith bundle-SRPT,"background (4 s, v1)",14,1.0
+41,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+41,Smith bundle-SRPT,"safety (1 s, v2)",15,0.2
+41,Value-aware SEDF-SAF,"background (4 s, v1)",14,0.9285714285714286
+41,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.18181818181818182
+41,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.6666666666666666
+42,WiFetch,"background (4 s, v1)",8,1.0
+42,WiFetch,"real fan-in (2 s, v1)",16,0.8125
+42,WiFetch,"safety (1 s, v2)",16,0.5625
+42,Bundle-SRPT,"background (4 s, v1)",8,1.0
+42,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+42,Bundle-SRPT,"safety (1 s, v2)",16,0.3125
+42,Airtime-SRPT,"background (4 s, v1)",8,1.0
+42,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+42,Airtime-SRPT,"safety (1 s, v2)",16,0.3125
+42,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+42,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+42,Smith bundle-SRPT,"safety (1 s, v2)",16,0.3125
+42,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+42,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.4375
+42,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.6875
+43,WiFetch,"background (4 s, v1)",9,1.0
+43,WiFetch,"real fan-in (2 s, v1)",15,0.8
+43,WiFetch,"safety (1 s, v2)",16,0.625
+43,Bundle-SRPT,"background (4 s, v1)",9,1.0
+43,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+43,Bundle-SRPT,"safety (1 s, v2)",16,0.375
+43,Airtime-SRPT,"background (4 s, v1)",9,1.0
+43,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+43,Airtime-SRPT,"safety (1 s, v2)",16,0.375
+43,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+43,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+43,Smith bundle-SRPT,"safety (1 s, v2)",16,0.5
+43,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+43,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.6666666666666666
+43,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.5625
+44,WiFetch,"background (4 s, v1)",10,1.0
+44,WiFetch,"real fan-in (2 s, v1)",11,0.9090909090909091
+44,WiFetch,"safety (1 s, v2)",19,0.5789473684210527
+44,Bundle-SRPT,"background (4 s, v1)",10,1.0
+44,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+44,Bundle-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+44,Airtime-SRPT,"background (4 s, v1)",10,1.0
+44,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+44,Airtime-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+44,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+44,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+44,Smith bundle-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+44,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+44,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.45454545454545453
+44,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.7368421052631579
+45,WiFetch,"background (4 s, v1)",10,1.0
+45,WiFetch,"real fan-in (2 s, v1)",9,0.8888888888888888
+45,WiFetch,"safety (1 s, v2)",21,0.7142857142857143
+45,Bundle-SRPT,"background (4 s, v1)",10,1.0
+45,Bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+45,Bundle-SRPT,"safety (1 s, v2)",21,0.47619047619047616
+45,Airtime-SRPT,"background (4 s, v1)",10,1.0
+45,Airtime-SRPT,"real fan-in (2 s, v1)",9,1.0
+45,Airtime-SRPT,"safety (1 s, v2)",21,0.47619047619047616
+45,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+45,Smith bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+45,Smith bundle-SRPT,"safety (1 s, v2)",21,0.42857142857142855
+45,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+45,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",9,0.5555555555555556
+45,Value-aware SEDF-SAF,"safety (1 s, v2)",21,0.7142857142857143
+46,WiFetch,"background (4 s, v1)",14,0.9285714285714286
+46,WiFetch,"real fan-in (2 s, v1)",9,0.6666666666666666
+46,WiFetch,"safety (1 s, v2)",17,0.6470588235294118
+46,Bundle-SRPT,"background (4 s, v1)",14,1.0
+46,Bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+46,Bundle-SRPT,"safety (1 s, v2)",17,0.35294117647058826
+46,Airtime-SRPT,"background (4 s, v1)",14,1.0
+46,Airtime-SRPT,"real fan-in (2 s, v1)",9,1.0
+46,Airtime-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+46,Smith bundle-SRPT,"background (4 s, v1)",14,1.0
+46,Smith bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+46,Smith bundle-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+46,Value-aware SEDF-SAF,"background (4 s, v1)",14,1.0
+46,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",9,0.4444444444444444
+46,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+47,WiFetch,"background (4 s, v1)",7,1.0
+47,WiFetch,"real fan-in (2 s, v1)",14,0.9285714285714286
+47,WiFetch,"safety (1 s, v2)",19,0.631578947368421
+47,Bundle-SRPT,"background (4 s, v1)",7,1.0
+47,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+47,Bundle-SRPT,"safety (1 s, v2)",19,0.631578947368421
+47,Airtime-SRPT,"background (4 s, v1)",7,1.0
+47,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+47,Airtime-SRPT,"safety (1 s, v2)",19,0.631578947368421
+47,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+47,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+47,Smith bundle-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+47,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+47,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.8571428571428571
+47,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.6842105263157895
+48,WiFetch,"background (4 s, v1)",11,0.9090909090909091
+48,WiFetch,"real fan-in (2 s, v1)",10,0.7
+48,WiFetch,"safety (1 s, v2)",19,0.5789473684210527
+48,Bundle-SRPT,"background (4 s, v1)",11,1.0
+48,Bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+48,Bundle-SRPT,"safety (1 s, v2)",19,0.3684210526315789
+48,Airtime-SRPT,"background (4 s, v1)",11,1.0
+48,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+48,Airtime-SRPT,"safety (1 s, v2)",19,0.3157894736842105
+48,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+48,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+48,Smith bundle-SRPT,"safety (1 s, v2)",19,0.2631578947368421
+48,Value-aware SEDF-SAF,"background (4 s, v1)",11,0.9090909090909091
+48,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,0.2
+48,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.6842105263157895
+49,WiFetch,"background (4 s, v1)",11,1.0
+49,WiFetch,"real fan-in (2 s, v1)",16,0.875
+49,WiFetch,"safety (1 s, v2)",13,0.6153846153846154
+49,Bundle-SRPT,"background (4 s, v1)",11,1.0
+49,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+49,Bundle-SRPT,"safety (1 s, v2)",13,0.5384615384615384
+49,Airtime-SRPT,"background (4 s, v1)",11,1.0
+49,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+49,Airtime-SRPT,"safety (1 s, v2)",13,0.46153846153846156
+49,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+49,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+49,Smith bundle-SRPT,"safety (1 s, v2)",13,0.5384615384615384
+49,Value-aware SEDF-SAF,"background (4 s, v1)",11,0.9090909090909091
+49,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.75
+49,Value-aware SEDF-SAF,"safety (1 s, v2)",13,0.7692307692307693
+50,WiFetch,"background (4 s, v1)",6,1.0
+50,WiFetch,"real fan-in (2 s, v1)",17,0.6470588235294118
+50,WiFetch,"safety (1 s, v2)",17,0.47058823529411764
+50,Bundle-SRPT,"background (4 s, v1)",6,1.0
+50,Bundle-SRPT,"real fan-in (2 s, v1)",17,1.0
+50,Bundle-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+50,Airtime-SRPT,"background (4 s, v1)",6,1.0
+50,Airtime-SRPT,"real fan-in (2 s, v1)",17,1.0
+50,Airtime-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+50,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+50,Smith bundle-SRPT,"real fan-in (2 s, v1)",17,1.0
+50,Smith bundle-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+50,Value-aware SEDF-SAF,"background (4 s, v1)",6,1.0
+50,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",17,0.35294117647058826
+50,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.7647058823529411
+51,WiFetch,"background (4 s, v1)",8,0.875
+51,WiFetch,"real fan-in (2 s, v1)",16,0.875
+51,WiFetch,"safety (1 s, v2)",16,0.5
+51,Bundle-SRPT,"background (4 s, v1)",8,1.0
+51,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+51,Bundle-SRPT,"safety (1 s, v2)",16,0.375
+51,Airtime-SRPT,"background (4 s, v1)",8,1.0
+51,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+51,Airtime-SRPT,"safety (1 s, v2)",16,0.375
+51,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+51,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+51,Smith bundle-SRPT,"safety (1 s, v2)",16,0.375
+51,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.75
+51,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.625
+51,Value-aware SEDF-SAF,"safety (1 s, v2)",16,0.5625
+52,WiFetch,"background (4 s, v1)",7,1.0
+52,WiFetch,"real fan-in (2 s, v1)",13,0.6923076923076923
+52,WiFetch,"safety (1 s, v2)",20,0.65
+52,Bundle-SRPT,"background (4 s, v1)",7,1.0
+52,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+52,Bundle-SRPT,"safety (1 s, v2)",20,0.55
+52,Airtime-SRPT,"background (4 s, v1)",7,1.0
+52,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+52,Airtime-SRPT,"safety (1 s, v2)",20,0.55
+52,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+52,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+52,Smith bundle-SRPT,"safety (1 s, v2)",20,0.55
+52,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+52,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.5384615384615384
+52,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.85
+53,WiFetch,"background (4 s, v1)",8,1.0
+53,WiFetch,"real fan-in (2 s, v1)",11,0.7272727272727273
+53,WiFetch,"safety (1 s, v2)",21,0.7142857142857143
+53,Bundle-SRPT,"background (4 s, v1)",8,1.0
+53,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+53,Bundle-SRPT,"safety (1 s, v2)",21,0.7142857142857143
+53,Airtime-SRPT,"background (4 s, v1)",8,1.0
+53,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+53,Airtime-SRPT,"safety (1 s, v2)",21,0.7142857142857143
+53,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+53,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+53,Smith bundle-SRPT,"safety (1 s, v2)",21,0.7142857142857143
+53,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+53,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.45454545454545453
+53,Value-aware SEDF-SAF,"safety (1 s, v2)",21,0.7142857142857143
+54,WiFetch,"background (4 s, v1)",6,1.0
+54,WiFetch,"real fan-in (2 s, v1)",10,0.9
+54,WiFetch,"safety (1 s, v2)",24,0.5
+54,Bundle-SRPT,"background (4 s, v1)",6,1.0
+54,Bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+54,Bundle-SRPT,"safety (1 s, v2)",24,0.5416666666666666
+54,Airtime-SRPT,"background (4 s, v1)",6,1.0
+54,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+54,Airtime-SRPT,"safety (1 s, v2)",24,0.5
+54,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+54,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+54,Smith bundle-SRPT,"safety (1 s, v2)",24,0.4583333333333333
+54,Value-aware SEDF-SAF,"background (4 s, v1)",6,0.6666666666666666
+54,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,0.6
+54,Value-aware SEDF-SAF,"safety (1 s, v2)",24,0.4583333333333333
+55,WiFetch,"background (4 s, v1)",8,1.0
+55,WiFetch,"real fan-in (2 s, v1)",19,0.7894736842105263
+55,WiFetch,"safety (1 s, v2)",13,0.38461538461538464
+55,Bundle-SRPT,"background (4 s, v1)",8,1.0
+55,Bundle-SRPT,"real fan-in (2 s, v1)",19,1.0
+55,Bundle-SRPT,"safety (1 s, v2)",13,0.07692307692307693
+55,Airtime-SRPT,"background (4 s, v1)",8,1.0
+55,Airtime-SRPT,"real fan-in (2 s, v1)",19,1.0
+55,Airtime-SRPT,"safety (1 s, v2)",13,0.07692307692307693
+55,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+55,Smith bundle-SRPT,"real fan-in (2 s, v1)",19,1.0
+55,Smith bundle-SRPT,"safety (1 s, v2)",13,0.23076923076923078
+55,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+55,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",19,0.631578947368421
+55,Value-aware SEDF-SAF,"safety (1 s, v2)",13,0.6923076923076923
+56,WiFetch,"background (4 s, v1)",10,0.9
+56,WiFetch,"real fan-in (2 s, v1)",16,0.75
+56,WiFetch,"safety (1 s, v2)",14,0.5714285714285714
+56,Bundle-SRPT,"background (4 s, v1)",10,1.0
+56,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+56,Bundle-SRPT,"safety (1 s, v2)",14,0.2857142857142857
+56,Airtime-SRPT,"background (4 s, v1)",10,1.0
+56,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+56,Airtime-SRPT,"safety (1 s, v2)",14,0.2857142857142857
+56,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+56,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+56,Smith bundle-SRPT,"safety (1 s, v2)",14,0.2857142857142857
+56,Value-aware SEDF-SAF,"background (4 s, v1)",10,0.6
+56,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.4375
+56,Value-aware SEDF-SAF,"safety (1 s, v2)",14,0.6428571428571429
+57,WiFetch,"background (4 s, v1)",9,0.8888888888888888
+57,WiFetch,"real fan-in (2 s, v1)",14,0.6428571428571429
+57,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+57,Bundle-SRPT,"background (4 s, v1)",9,1.0
+57,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+57,Bundle-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+57,Airtime-SRPT,"background (4 s, v1)",9,1.0
+57,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+57,Airtime-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+57,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+57,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+57,Smith bundle-SRPT,"safety (1 s, v2)",17,0.23529411764705882
+57,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+57,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.2857142857142857
+57,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+58,WiFetch,"background (4 s, v1)",10,1.0
+58,WiFetch,"real fan-in (2 s, v1)",11,0.7272727272727273
+58,WiFetch,"safety (1 s, v2)",19,0.631578947368421
+58,Bundle-SRPT,"background (4 s, v1)",10,1.0
+58,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+58,Bundle-SRPT,"safety (1 s, v2)",19,0.3157894736842105
+58,Airtime-SRPT,"background (4 s, v1)",10,1.0
+58,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+58,Airtime-SRPT,"safety (1 s, v2)",19,0.3157894736842105
+58,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+58,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+58,Smith bundle-SRPT,"safety (1 s, v2)",19,0.3157894736842105
+58,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+58,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.18181818181818182
+58,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.631578947368421
+59,WiFetch,"background (4 s, v1)",3,1.0
+59,WiFetch,"real fan-in (2 s, v1)",11,1.0
+59,WiFetch,"safety (1 s, v2)",26,0.5769230769230769
+59,Bundle-SRPT,"background (4 s, v1)",3,1.0
+59,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+59,Bundle-SRPT,"safety (1 s, v2)",26,0.5769230769230769
+59,Airtime-SRPT,"background (4 s, v1)",3,1.0
+59,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+59,Airtime-SRPT,"safety (1 s, v2)",26,0.5769230769230769
+59,Smith bundle-SRPT,"background (4 s, v1)",3,1.0
+59,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+59,Smith bundle-SRPT,"safety (1 s, v2)",26,0.5
+59,Value-aware SEDF-SAF,"background (4 s, v1)",3,0.6666666666666666
+59,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.9090909090909091
+59,Value-aware SEDF-SAF,"safety (1 s, v2)",26,0.6923076923076923
+60,WiFetch,"background (4 s, v1)",9,1.0
+60,WiFetch,"real fan-in (2 s, v1)",12,0.8333333333333334
+60,WiFetch,"safety (1 s, v2)",19,0.5263157894736842
+60,Bundle-SRPT,"background (4 s, v1)",9,1.0
+60,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+60,Bundle-SRPT,"safety (1 s, v2)",19,0.47368421052631576
+60,Airtime-SRPT,"background (4 s, v1)",9,1.0
+60,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+60,Airtime-SRPT,"safety (1 s, v2)",19,0.42105263157894735
+60,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+60,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,0.9166666666666666
+60,Smith bundle-SRPT,"safety (1 s, v2)",19,0.42105263157894735
+60,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+60,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5833333333333334
+60,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.631578947368421
+61,WiFetch,"background (4 s, v1)",9,1.0
+61,WiFetch,"real fan-in (2 s, v1)",14,0.8571428571428571
+61,WiFetch,"safety (1 s, v2)",17,0.47058823529411764
+61,Bundle-SRPT,"background (4 s, v1)",9,1.0
+61,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+61,Bundle-SRPT,"safety (1 s, v2)",17,0.6470588235294118
+61,Airtime-SRPT,"background (4 s, v1)",9,1.0
+61,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+61,Airtime-SRPT,"safety (1 s, v2)",17,0.6470588235294118
+61,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+61,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+61,Smith bundle-SRPT,"safety (1 s, v2)",17,0.6470588235294118
+61,Value-aware SEDF-SAF,"background (4 s, v1)",9,0.7777777777777778
+61,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.42857142857142855
+61,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+62,WiFetch,"background (4 s, v1)",8,0.875
+62,WiFetch,"real fan-in (2 s, v1)",14,1.0
+62,WiFetch,"safety (1 s, v2)",18,0.6111111111111112
+62,Bundle-SRPT,"background (4 s, v1)",8,1.0
+62,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+62,Bundle-SRPT,"safety (1 s, v2)",18,0.6111111111111112
+62,Airtime-SRPT,"background (4 s, v1)",8,1.0
+62,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+62,Airtime-SRPT,"safety (1 s, v2)",18,0.6666666666666666
+62,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+62,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+62,Smith bundle-SRPT,"safety (1 s, v2)",18,0.6111111111111112
+62,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.875
+62,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,1.0
+62,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.6111111111111112
+63,WiFetch,"background (4 s, v1)",9,1.0
+63,WiFetch,"real fan-in (2 s, v1)",17,0.8235294117647058
+63,WiFetch,"safety (1 s, v2)",14,0.5
+63,Bundle-SRPT,"background (4 s, v1)",9,1.0
+63,Bundle-SRPT,"real fan-in (2 s, v1)",17,1.0
+63,Bundle-SRPT,"safety (1 s, v2)",14,0.42857142857142855
+63,Airtime-SRPT,"background (4 s, v1)",9,1.0
+63,Airtime-SRPT,"real fan-in (2 s, v1)",17,1.0
+63,Airtime-SRPT,"safety (1 s, v2)",14,0.42857142857142855
+63,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+63,Smith bundle-SRPT,"real fan-in (2 s, v1)",17,1.0
+63,Smith bundle-SRPT,"safety (1 s, v2)",14,0.42857142857142855
+63,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+63,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",17,0.7647058823529411
+63,Value-aware SEDF-SAF,"safety (1 s, v2)",14,0.5714285714285714
+64,WiFetch,"background (4 s, v1)",10,0.9
+64,WiFetch,"real fan-in (2 s, v1)",15,0.7333333333333333
+64,WiFetch,"safety (1 s, v2)",15,0.8
+64,Bundle-SRPT,"background (4 s, v1)",10,1.0
+64,Bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+64,Bundle-SRPT,"safety (1 s, v2)",15,0.4
+64,Airtime-SRPT,"background (4 s, v1)",10,1.0
+64,Airtime-SRPT,"real fan-in (2 s, v1)",15,1.0
+64,Airtime-SRPT,"safety (1 s, v2)",15,0.4
+64,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+64,Smith bundle-SRPT,"real fan-in (2 s, v1)",15,1.0
+64,Smith bundle-SRPT,"safety (1 s, v2)",15,0.4
+64,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+64,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",15,0.4666666666666667
+64,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.7333333333333333
+65,WiFetch,"background (4 s, v1)",8,0.875
+65,WiFetch,"real fan-in (2 s, v1)",12,0.75
+65,WiFetch,"safety (1 s, v2)",20,0.6
+65,Bundle-SRPT,"background (4 s, v1)",8,1.0
+65,Bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+65,Bundle-SRPT,"safety (1 s, v2)",20,0.2
+65,Airtime-SRPT,"background (4 s, v1)",8,1.0
+65,Airtime-SRPT,"real fan-in (2 s, v1)",12,1.0
+65,Airtime-SRPT,"safety (1 s, v2)",20,0.15
+65,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+65,Smith bundle-SRPT,"real fan-in (2 s, v1)",12,1.0
+65,Smith bundle-SRPT,"safety (1 s, v2)",20,0.25
+65,Value-aware SEDF-SAF,"background (4 s, v1)",8,0.375
+65,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",12,0.5833333333333334
+65,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.35
+66,WiFetch,"background (4 s, v1)",11,1.0
+66,WiFetch,"real fan-in (2 s, v1)",17,0.7647058823529411
+66,WiFetch,"safety (1 s, v2)",12,0.6666666666666666
+66,Bundle-SRPT,"background (4 s, v1)",11,1.0
+66,Bundle-SRPT,"real fan-in (2 s, v1)",17,0.9411764705882353
+66,Bundle-SRPT,"safety (1 s, v2)",12,0.4166666666666667
+66,Airtime-SRPT,"background (4 s, v1)",11,1.0
+66,Airtime-SRPT,"real fan-in (2 s, v1)",17,0.9411764705882353
+66,Airtime-SRPT,"safety (1 s, v2)",12,0.4166666666666667
+66,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+66,Smith bundle-SRPT,"real fan-in (2 s, v1)",17,0.9411764705882353
+66,Smith bundle-SRPT,"safety (1 s, v2)",12,0.4166666666666667
+66,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+66,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",17,0.47058823529411764
+66,Value-aware SEDF-SAF,"safety (1 s, v2)",12,0.8333333333333334
+67,WiFetch,"background (4 s, v1)",6,1.0
+67,WiFetch,"real fan-in (2 s, v1)",9,1.0
+67,WiFetch,"safety (1 s, v2)",25,0.64
+67,Bundle-SRPT,"background (4 s, v1)",6,1.0
+67,Bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+67,Bundle-SRPT,"safety (1 s, v2)",25,0.76
+67,Airtime-SRPT,"background (4 s, v1)",6,1.0
+67,Airtime-SRPT,"real fan-in (2 s, v1)",9,1.0
+67,Airtime-SRPT,"safety (1 s, v2)",25,0.72
+67,Smith bundle-SRPT,"background (4 s, v1)",6,1.0
+67,Smith bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+67,Smith bundle-SRPT,"safety (1 s, v2)",25,0.76
+67,Value-aware SEDF-SAF,"background (4 s, v1)",6,0.8333333333333334
+67,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",9,0.6666666666666666
+67,Value-aware SEDF-SAF,"safety (1 s, v2)",25,0.76
+68,WiFetch,"background (4 s, v1)",9,0.8888888888888888
+68,WiFetch,"real fan-in (2 s, v1)",14,0.7142857142857143
+68,WiFetch,"safety (1 s, v2)",17,0.6470588235294118
+68,Bundle-SRPT,"background (4 s, v1)",9,1.0
+68,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+68,Bundle-SRPT,"safety (1 s, v2)",17,0.35294117647058826
+68,Airtime-SRPT,"background (4 s, v1)",9,1.0
+68,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+68,Airtime-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+68,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+68,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+68,Smith bundle-SRPT,"safety (1 s, v2)",17,0.29411764705882354
+68,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+68,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.42857142857142855
+68,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.6470588235294118
+69,WiFetch,"background (4 s, v1)",7,1.0
+69,WiFetch,"real fan-in (2 s, v1)",14,0.8571428571428571
+69,WiFetch,"safety (1 s, v2)",19,0.47368421052631576
+69,Bundle-SRPT,"background (4 s, v1)",7,1.0
+69,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+69,Bundle-SRPT,"safety (1 s, v2)",19,0.631578947368421
+69,Airtime-SRPT,"background (4 s, v1)",7,1.0
+69,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+69,Airtime-SRPT,"safety (1 s, v2)",19,0.631578947368421
+69,Smith bundle-SRPT,"background (4 s, v1)",7,1.0
+69,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+69,Smith bundle-SRPT,"safety (1 s, v2)",19,0.631578947368421
+69,Value-aware SEDF-SAF,"background (4 s, v1)",7,1.0
+69,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.7857142857142857
+69,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.8947368421052632
+70,WiFetch,"background (4 s, v1)",13,0.9230769230769231
+70,WiFetch,"real fan-in (2 s, v1)",9,0.7777777777777778
+70,WiFetch,"safety (1 s, v2)",18,0.6111111111111112
+70,Bundle-SRPT,"background (4 s, v1)",13,1.0
+70,Bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+70,Bundle-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+70,Airtime-SRPT,"background (4 s, v1)",13,1.0
+70,Airtime-SRPT,"real fan-in (2 s, v1)",9,1.0
+70,Airtime-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+70,Smith bundle-SRPT,"background (4 s, v1)",13,1.0
+70,Smith bundle-SRPT,"real fan-in (2 s, v1)",9,1.0
+70,Smith bundle-SRPT,"safety (1 s, v2)",18,0.3333333333333333
+70,Value-aware SEDF-SAF,"background (4 s, v1)",13,1.0
+70,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",9,0.4444444444444444
+70,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.5555555555555556
+71,WiFetch,"background (4 s, v1)",9,0.7777777777777778
+71,WiFetch,"real fan-in (2 s, v1)",13,0.9230769230769231
+71,WiFetch,"safety (1 s, v2)",18,0.5555555555555556
+71,Bundle-SRPT,"background (4 s, v1)",9,1.0
+71,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+71,Bundle-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+71,Airtime-SRPT,"background (4 s, v1)",9,1.0
+71,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+71,Airtime-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+71,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+71,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+71,Smith bundle-SRPT,"safety (1 s, v2)",18,0.2777777777777778
+71,Value-aware SEDF-SAF,"background (4 s, v1)",9,0.8888888888888888
+71,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.6153846153846154
+71,Value-aware SEDF-SAF,"safety (1 s, v2)",18,0.5
+72,WiFetch,"background (4 s, v1)",9,0.8888888888888888
+72,WiFetch,"real fan-in (2 s, v1)",14,0.8571428571428571
+72,WiFetch,"safety (1 s, v2)",17,0.5882352941176471
+72,Bundle-SRPT,"background (4 s, v1)",9,1.0
+72,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+72,Bundle-SRPT,"safety (1 s, v2)",17,0.4117647058823529
+72,Airtime-SRPT,"background (4 s, v1)",9,1.0
+72,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+72,Airtime-SRPT,"safety (1 s, v2)",17,0.4117647058823529
+72,Smith bundle-SRPT,"background (4 s, v1)",9,1.0
+72,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+72,Smith bundle-SRPT,"safety (1 s, v2)",17,0.47058823529411764
+72,Value-aware SEDF-SAF,"background (4 s, v1)",9,1.0
+72,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.7142857142857143
+72,Value-aware SEDF-SAF,"safety (1 s, v2)",17,0.5294117647058824
+73,WiFetch,"background (4 s, v1)",11,0.8181818181818182
+73,WiFetch,"real fan-in (2 s, v1)",14,1.0
+73,WiFetch,"safety (1 s, v2)",15,0.6
+73,Bundle-SRPT,"background (4 s, v1)",11,1.0
+73,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+73,Bundle-SRPT,"safety (1 s, v2)",15,0.4
+73,Airtime-SRPT,"background (4 s, v1)",11,1.0
+73,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+73,Airtime-SRPT,"safety (1 s, v2)",15,0.3333333333333333
+73,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+73,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+73,Smith bundle-SRPT,"safety (1 s, v2)",15,0.4
+73,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+73,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.42857142857142855
+73,Value-aware SEDF-SAF,"safety (1 s, v2)",15,0.6666666666666666
+74,WiFetch,"background (4 s, v1)",11,1.0
+74,WiFetch,"real fan-in (2 s, v1)",16,0.6875
+74,WiFetch,"safety (1 s, v2)",13,0.6153846153846154
+74,Bundle-SRPT,"background (4 s, v1)",11,1.0
+74,Bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+74,Bundle-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+74,Airtime-SRPT,"background (4 s, v1)",11,1.0
+74,Airtime-SRPT,"real fan-in (2 s, v1)",16,1.0
+74,Airtime-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+74,Smith bundle-SRPT,"background (4 s, v1)",11,1.0
+74,Smith bundle-SRPT,"real fan-in (2 s, v1)",16,1.0
+74,Smith bundle-SRPT,"safety (1 s, v2)",13,0.3076923076923077
+74,Value-aware SEDF-SAF,"background (4 s, v1)",11,1.0
+74,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",16,0.4375
+74,Value-aware SEDF-SAF,"safety (1 s, v2)",13,0.6923076923076923
+75,WiFetch,"background (4 s, v1)",8,1.0
+75,WiFetch,"real fan-in (2 s, v1)",13,0.8461538461538461
+75,WiFetch,"safety (1 s, v2)",19,0.631578947368421
+75,Bundle-SRPT,"background (4 s, v1)",8,1.0
+75,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+75,Bundle-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+75,Airtime-SRPT,"background (4 s, v1)",8,1.0
+75,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+75,Airtime-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+75,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+75,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,0.9230769230769231
+75,Smith bundle-SRPT,"safety (1 s, v2)",19,0.5789473684210527
+75,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+75,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.7692307692307693
+75,Value-aware SEDF-SAF,"safety (1 s, v2)",19,0.7368421052631579
+76,WiFetch,"background (4 s, v1)",5,1.0
+76,WiFetch,"real fan-in (2 s, v1)",13,0.9230769230769231
+76,WiFetch,"safety (1 s, v2)",22,0.6818181818181818
+76,Bundle-SRPT,"background (4 s, v1)",5,1.0
+76,Bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+76,Bundle-SRPT,"safety (1 s, v2)",22,0.6363636363636364
+76,Airtime-SRPT,"background (4 s, v1)",5,1.0
+76,Airtime-SRPT,"real fan-in (2 s, v1)",13,1.0
+76,Airtime-SRPT,"safety (1 s, v2)",22,0.6818181818181818
+76,Smith bundle-SRPT,"background (4 s, v1)",5,1.0
+76,Smith bundle-SRPT,"real fan-in (2 s, v1)",13,1.0
+76,Smith bundle-SRPT,"safety (1 s, v2)",22,0.6363636363636364
+76,Value-aware SEDF-SAF,"background (4 s, v1)",5,0.8
+76,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",13,0.6923076923076923
+76,Value-aware SEDF-SAF,"safety (1 s, v2)",22,0.8181818181818182
+77,WiFetch,"background (4 s, v1)",8,1.0
+77,WiFetch,"real fan-in (2 s, v1)",11,0.9090909090909091
+77,WiFetch,"safety (1 s, v2)",21,0.5238095238095238
+77,Bundle-SRPT,"background (4 s, v1)",8,1.0
+77,Bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+77,Bundle-SRPT,"safety (1 s, v2)",21,0.6666666666666666
+77,Airtime-SRPT,"background (4 s, v1)",8,1.0
+77,Airtime-SRPT,"real fan-in (2 s, v1)",11,1.0
+77,Airtime-SRPT,"safety (1 s, v2)",21,0.6666666666666666
+77,Smith bundle-SRPT,"background (4 s, v1)",8,1.0
+77,Smith bundle-SRPT,"real fan-in (2 s, v1)",11,1.0
+77,Smith bundle-SRPT,"safety (1 s, v2)",21,0.6666666666666666
+77,Value-aware SEDF-SAF,"background (4 s, v1)",8,1.0
+77,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",11,0.9090909090909091
+77,Value-aware SEDF-SAF,"safety (1 s, v2)",21,0.5714285714285714
+78,WiFetch,"background (4 s, v1)",5,1.0
+78,WiFetch,"real fan-in (2 s, v1)",14,1.0
+78,WiFetch,"safety (1 s, v2)",21,0.6190476190476191
+78,Bundle-SRPT,"background (4 s, v1)",5,1.0
+78,Bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+78,Bundle-SRPT,"safety (1 s, v2)",21,0.5238095238095238
+78,Airtime-SRPT,"background (4 s, v1)",5,1.0
+78,Airtime-SRPT,"real fan-in (2 s, v1)",14,1.0
+78,Airtime-SRPT,"safety (1 s, v2)",21,0.47619047619047616
+78,Smith bundle-SRPT,"background (4 s, v1)",5,1.0
+78,Smith bundle-SRPT,"real fan-in (2 s, v1)",14,1.0
+78,Smith bundle-SRPT,"safety (1 s, v2)",21,0.47619047619047616
+78,Value-aware SEDF-SAF,"background (4 s, v1)",5,1.0
+78,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",14,0.6428571428571429
+78,Value-aware SEDF-SAF,"safety (1 s, v2)",21,0.7142857142857143
+79,WiFetch,"background (4 s, v1)",10,1.0
+79,WiFetch,"real fan-in (2 s, v1)",10,1.0
+79,WiFetch,"safety (1 s, v2)",20,0.5
+79,Bundle-SRPT,"background (4 s, v1)",10,1.0
+79,Bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+79,Bundle-SRPT,"safety (1 s, v2)",20,0.55
+79,Airtime-SRPT,"background (4 s, v1)",10,1.0
+79,Airtime-SRPT,"real fan-in (2 s, v1)",10,1.0
+79,Airtime-SRPT,"safety (1 s, v2)",20,0.55
+79,Smith bundle-SRPT,"background (4 s, v1)",10,1.0
+79,Smith bundle-SRPT,"real fan-in (2 s, v1)",10,1.0
+79,Smith bundle-SRPT,"safety (1 s, v2)",20,0.6
+79,Value-aware SEDF-SAF,"background (4 s, v1)",10,1.0
+79,Value-aware SEDF-SAF,"real fan-in (2 s, v1)",10,1.0
+79,Value-aware SEDF-SAF,"safety (1 s, v2)",20,0.55

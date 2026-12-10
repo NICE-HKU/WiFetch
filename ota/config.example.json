@@ -1,0 +1,48 @@
+{
+  "placement": {
+    "location": "Test room",
+    "devices": {
+      "agx": "A",
+      "nano1": "B",
+      "nano2": "C"
+    },
+    "fixed_during_batch": true
+  },
+  "host": "192.0.2.10",
+  "ports": {
+    "t1": 31000
+  },
+  "probe_port": 31400,
+  "devices": [
+    {
+      "name": "agx",
+      "host": "192.0.2.21",
+      "user": "jetson",
+      "root": "/home/jetson/wifetch",
+      "interface": "wlan0",
+      "sources": [
+        0
+      ]
+    },
+    {
+      "name": "nano1",
+      "host": "192.0.2.22",
+      "user": "jetson",
+      "root": "/home/jetson/wifetch",
+      "interface": "wlP1p1s0",
+      "sources": [
+        1
+      ]
+    },
+    {
+      "name": "nano2",
+      "host": "192.0.2.23",
+      "user": "jetson",
+      "root": "/home/jetson/wifetch",
+      "interface": "wlP1p1s0",
+      "sources": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+task_type,chance,always_a
+Quality Assessment,0.25,0.24
+Usability Assessment,0.25,0.14666666666666667
+Scene Description,0.25,0.3120567375886525
+Object Grounding,0.25,0.4266666666666667
