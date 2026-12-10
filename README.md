@@ -5,7 +5,9 @@ Zongxi Liu and Hongyang Du · The University of Hong Kong
 
 An edge model can process early observations while other devices are still transmitting. WiFetch lets the edge server authorize individual wireless writes, evaluate complementary inputs together and reserve enough time to answer. Each commit updates what the model can use and which transfers still justify their airtime and memory.
 
-[Project page](https://nice-hku.github.io/WiFetch/) · [Interactive testbed replay](https://nice-hku.github.io/WiFetch/#demo) · [Figures and data](https://nice-hku.github.io/WiFetch/data.html) · [Reproduction guide](REPRODUCE.md)
+[Interactive project page](site/README.md) · [Original figures](docs/figures/) · [Experimental data](docs/data/) · [Reproduction guide](REPRODUCE.md)
+
+To explore the story and replay, download the repository and open `docs/index.html` in a browser. [Download WiFetch](https://github.com/NICE-HKU/WiFetch/archive/refs/heads/main.zip)
 
 ## Results
 
