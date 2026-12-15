@@ -5,10 +5,11 @@
   The University of Hong Kong
 </p>
 <p align="center">
-  <a href="site/README.md">Project page</a> &nbsp;·&nbsp;
+  <a href="https://nice-hku.github.io/WiFetch/">Project page</a> &nbsp;·&nbsp;
   arXiv (coming soon) &nbsp;·&nbsp;
-  <a href="sim/wrsim/wifetch.py">Scheduler</a> &nbsp;·&nbsp;
-  <a href="site/README.md#recorded-wi-fi-replay">Wi-Fi replay</a> &nbsp;·&nbsp;
+  <a href="sim/wrsim/wifetch.py">Scheduler code</a> &nbsp;·&nbsp;
+  <a href="https://nice-hku.github.io/WiFetch/#demo">Wi-Fi replay</a> &nbsp;·&nbsp;
+  <a href="https://nice-hku.github.io/WiFetch/data.html">Figures and data</a> &nbsp;·&nbsp;
   <a href="REPRODUCE.md">Reproduction guide</a>
 </p>
 <p align="center">
@@ -19,9 +20,9 @@
 **Which observations should an edge model wait for?** Devices send observations over a shared wireless link. The model can process the first arrivals while the rest are in transit. As inference progresses, WiFetch lets the receiver choose which inputs to fetch together, when they must arrive and when to stop fetching and answer.
 
 <p align="center">
-  <a href="site/README.md#scheduler-simulation"><img src="site/wifetch.gif" width="720" alt="WiFetch reserves two inputs for A, overlaps the second write with GPU processing of the first input, then releases memory for another request."></a><br>
+  <a href="https://nice-hku.github.io/WiFetch/#scheduler"><img src="site/wifetch.gif" width="720" alt="WiFetch reserves two inputs for A, overlaps the second write with GPU processing of the first input, then releases memory for another request."></a><br>
   <em>Three requests share one uplink and one GPU. The simulation uses the scheduler deployed on the testbed.</em><br>
-  <a href="site/README.md#scheduler-simulation">Explore the interactive scheduler</a> &nbsp;·&nbsp; <a href="https://github.com/NICE-HKU/WiFetch/archive/refs/heads/main.zip">Download ZIP</a>
+  <a href="https://nice-hku.github.io/WiFetch/#scheduler">Explore the interactive scheduler</a> &nbsp;·&nbsp; <a href="https://nice-hku.github.io/WiFetch/#protocol">Step through a wireless write</a>
 </p>
 
 ## Why progressive access?
@@ -46,7 +47,7 @@ We run multi-view question answering with Qwen3-VL-8B on a shared edge GPU. On t
 
 [![Figure 16. The three Jetsons and access point in the HKU testbed, with their positions on the floor plan.](docs/figures/fig_testbed.webp)](docs/figures/fig_testbed.pdf)
 
-The [recorded replay](site/README.md#recorded-wi-fi-replay) follows five schedulers on the same arrivals and target radio schedule. Compare the bytes each delivers with the value of the answers it returns on time.
+The [recorded Wi-Fi replay](https://nice-hku.github.io/WiFetch/#demo) follows five schedulers on the same arrivals and target radio schedule. Compare the bytes each delivers with the value of the answers it returns on time.
 
 ## Results
 
@@ -87,14 +88,16 @@ memory_mb,load,method,seed,dca,wtu
 
 ## Reproduce the paper
 
-The [figure and table index](REPRODUCE.md#figure-and-table-index) maps all 19 figures and four tables to their inputs and commands. To explore the interactive page offline, open `docs/index.html` in the cloned repository.
+Explore the [experimental results](https://nice-hku.github.io/WiFetch/#results) or [compare the five schedulers](https://nice-hku.github.io/WiFetch/data.html#scores) by platform, load and memory budget. The [figure and table index](REPRODUCE.md#figure-and-table-index) maps all 19 figures and four tables to their inputs and commands.
 
 | Directory | What to look for |
 | --- | --- |
 | [sim](sim/) · [experiments](experiments/) | WiFetch, baselines, the offline optimum and experiment drivers |
 | [data](data/README.md) · [e0](e0/README.md) | AirCopBench splits, measured view utilities and GPU timings |
 | [transport](transport/README.md) · [ota](ota/README.md) | Receiver protocol, controlled live inference and Wi-Fi deployment |
-| [docs](docs/) · [site](site/README.md) | Interactive page, [original figures](docs/figures/), [measurements](docs/data/) and replay code |
+| [docs](docs/) · [site](site/) | Interactive page, [original figures](docs/figures/), [measurements](docs/data/) and replay code |
+
+For offline use, [download the repository](https://github.com/NICE-HKU/WiFetch/archive/refs/heads/main.zip), extract it and open `docs/index.html`.
 
 ## Citation
 

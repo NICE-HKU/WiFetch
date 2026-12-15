@@ -13,11 +13,11 @@ python -m experiments.tables
 
 `site/build_data.py` groups runs by platform, budget, load and scheduler. It reconstructs the ten [Fig. 18 timelines](docs/data/wifi-timeline.csv) from recorded grants and answers. The live WTU comparison gives equal weight to each of the eight setting means on a platform. [Application seeds](docs/data/application-runs.csv) · [Platform means](docs/data/mean-utility.csv)
 
-The same command runs the [three-request simulation](site/decisions.py) for the [interactive project page](site/README.md#scheduler-simulation). The 24 schedules vary input dependencies, link rate, answer deadline and memory using the deployed index-only policy. They are stored separately in `docs/data/decisions.js`.
+The same command runs the [three-request simulation](site/decisions.py) for the [interactive scheduler](https://nice-hku.github.io/WiFetch/#scheduler). The 24 schedules vary input dependencies, link rate, answer deadline and memory using the deployed index-only policy. They are stored separately in `docs/data/decisions.js`.
 
 `experiments.aggregate` computes the GPU, ablation and held-out tables from paired observations. `experiments.tables` prints all four tables at manuscript precision. [Table inputs](experiments/records/)
 
-The project page displays the original manuscript figures. The independent plotting entry point writes to `runs/figures/` and accepts a different output directory with `--out`.
+The [figures and data page](https://nice-hku.github.io/WiFetch/data.html) displays the original manuscript figures. The independent plotting entry point writes to `runs/figures/` and accepts a different output directory with `--out`.
 
 ```bash
 python -m experiments.plot
@@ -27,7 +27,7 @@ python -m experiments.plot
 
 | Paper item | Measurement or design | Data and reproduction |
 | --- | --- | --- |
-| Figs. 1–5 | Progressive access, system model, receive slots, scheduling and remote writes | [Original illustrations](docs/figures/) · [Online policy](sim/wrsim/wifetch.py) · [Write protocol](transport/t1/) · [Interactive walkthrough](site/README.md#scheduler-simulation) |
+| Figs. 1–5 | Progressive access, system model, receive slots, scheduling and remote writes | [Original illustrations](https://nice-hku.github.io/WiFetch/data.html#system-design) · [Online policy](sim/wrsim/wifetch.py) · [Write protocol](transport/t1/) · [Interactive walkthrough](https://nice-hku.github.io/WiFetch/#scheduler) |
 | Fig. 6 | Application WTU and DCA at both memory budgets | [Per-seed outcomes](docs/data/application-runs.csv) · `python -m experiments.application --memory 256 --load 1.2 --seed 0` |
 | Fig. 7 | On-time completion by task class at load 2.0, 256 MB | [Per-seed class outcomes](docs/data/application-classes.csv) · `python site/build_data.py` |
 | Fig. 8 | Accuracy by view count and camera subset | [View-count accuracy](docs/data/view-accuracy.csv) · [Comparison questions](docs/data/comparison-views.csv) · [Model measurements](e0/README.md) |
@@ -40,7 +40,7 @@ python -m experiments.plot
 | Fig. 15 | Response and receiver CPU cost on common grants | [Measured costs](docs/data/grant-replay.csv) · [Replay commands](transport/README.md#common-grant-replay) |
 | Fig. 16 | Physical deployment and device locations | [Original testbed figure](docs/figures/fig_testbed.pdf) |
 | Fig. 17 | Application WTU on shared Wi-Fi | [Run scores](docs/data/application-runs.csv) · [Class outcomes](docs/data/wireless-classes.csv) · [Deployment](ota/README.md) |
-| Fig. 18 | Link rates, cumulative distinct payload and timely answer utility | [PHY schedule](docs/data/wifi-phy.csv) · [Grant and task events](ota/recordings/trace/) · [Timeline](docs/data/wifi-timeline.csv) |
+| Fig. 18 | Link rates, cumulative distinct payload and timely answer utility | [Wi-Fi replay](https://nice-hku.github.io/WiFetch/#demo) · [PHY schedule](docs/data/wifi-phy.csv) · [Grant and task events](ota/recordings/trace/) · [Timeline](docs/data/wifi-timeline.csv) |
 | Fig. 19 | Admission estimates, utility perturbations and delayed channel observations | [Calibration and sensitivity](docs/data/sensitivity.csv) · `python -m experiments.scheduling sensitivity --load 1.2` or `--load 2.0` |
 | Table I | Online and priced policies relative to the offline optimum | [Ratios](docs/data/offline-optimum.csv) · `python -m experiments.exact_reference --seeds 100 --workers 4` |
 | Table II | Reserving GPU time for ready answers | [GPU results](docs/data/gpu-reservation.csv) · `python -m experiments.scheduling gpu --load 1.2` |

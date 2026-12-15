@@ -8,4 +8,5 @@ authors:
   - family-names: Du
     given-names: Hongyang
 license: MIT
+url: "https://nice-hku.github.io/WiFetch/"
 repository-code: "https://github.com/NICE-HKU/WiFetch"
