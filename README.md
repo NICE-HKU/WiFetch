@@ -1,4 +1,4 @@
-<h1 align="center">WiFetch: Progressive Wireless Data Access for Interactive AI</h1>
+<h1 align="center">WiFetch: Progressive Wireless Data Access<br>for Interactive&nbsp;AI</h1>
 
 <p align="center">
   <strong>Zongxi Liu &nbsp;·&nbsp; Hongyang Du</strong><br>
@@ -21,7 +21,7 @@
 <p align="center">
   <a href="site/README.md#scheduler-simulation"><img src="site/wifetch.gif" width="720" alt="WiFetch reserves two inputs for A, overlaps the second write with GPU processing of the first input, then releases memory for another request."></a><br>
   <em>Three requests share one uplink and one GPU. The simulation uses the scheduler deployed on the testbed.</em><br>
-  <a href="site/README.md#scheduler-simulation">Change the input dependencies, link rate, deadline or memory budget →</a>
+  <a href="site/README.md#scheduler-simulation">Explore the interactive scheduler</a> &nbsp;·&nbsp; <a href="https://github.com/NICE-HKU/WiFetch/archive/refs/heads/main.zip">Download ZIP</a>
 </p>
 
 ## Why progressive access?
