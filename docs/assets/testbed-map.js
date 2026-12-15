@@ -33,18 +33,16 @@
     const overlay = scene.querySelector(".route-overlay");
     const labels = scene.querySelector(".node-labels");
     const choices = root.querySelectorAll("[data-layout]");
-    const packet = svg("circle", {r: 6, class: "map-packet", visibility: "hidden"});
-    let points, routes, nodes;
+    let routes, nodes;
 
     function build(layout) {
-      points = layouts[layout];
+      const points = layouts[layout];
       scene.classList.toggle("floor-plan", layout === "plan");
       image.src = layout === "photo" ? "assets/lab-room.webp" : "assets/lab-plan.webp";
       image.alt = layout === "photo" ? "The Jetson devices and GPU host in CB806A" : "Floor plan of CB806A with the Jetsons, Wi-Fi access point and GPU host";
       routes = points.slice(0, 3).map(node => line(node.point, points[3].point, "route"));
       overlay.replaceChildren(...routes);
       if (layout === "plan") overlay.append(line(points[3].point, points[4].point, "route ethernet"));
-      overlay.append(packet);
       labels.replaceChildren();
       nodes = points.map(node => {
         const pin = svg("circle", {cx: node.point[0] * 1000, cy: node.point[1] * 750, r: 7, class: "map-pin"});
@@ -67,30 +65,21 @@
       for (const button of choices) button.setAttribute("aria-pressed", String(button.dataset.layout === layout));
     }
 
-    function draw(sources, gpuActive = false, transfer = null) {
+    function draw(sources) {
       const uplinkActive = sources.some(s => s.active);
       nodes.forEach(({label, pin, reading, grants, received}, i) => {
         const source = sources[i];
-        const hostActive = i === 3 ? uplinkActive || (points === layouts.photo && gpuActive) : gpuActive;
-        const active = source ? source.active : hostActive;
+        const active = source ? source.active : i === 3 && uplinkActive;
         label.classList.toggle("active", active);
         pin.classList.toggle("active", active);
         if (source) {
           routes[i].classList.toggle("active", active);
-          if (source.share !== undefined) routes[i].style.strokeWidth = active ? 2 + 4 * source.share : "";
-          if (source.grants !== undefined) {
-            reading.hidden = false;
-            grants.textContent = source.grants + (source.grants === 1 ? " grant" : " grants");
-            received.textContent = source.received;
-          }
+          routes[i].style.strokeWidth = active ? 2 + 4 * source.share : "";
+          reading.hidden = false;
+          grants.textContent = source.grants + (source.grants === 1 ? " grant" : " grants");
+          received.textContent = source.received;
         }
       });
-      packet.setAttribute("visibility", transfer ? "visible" : "hidden");
-      if (transfer) {
-        const a = points[transfer.source].point, b = points[3].point;
-        packet.setAttribute("cx", (a[0] + (b[0] - a[0]) * transfer.fraction) * 1000);
-        packet.setAttribute("cy", (a[1] + (b[1] - a[1]) * transfer.fraction) * 750);
-      }
     }
 
     for (const button of choices) button.addEventListener("click", () => {

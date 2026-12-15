@@ -2,7 +2,7 @@
 
 One Jetson AGX and two Jetson Nanos share a 20 MHz Wi-Fi channel. The access point connects by Ethernet to the GPU host in HKU CB806A. Each device independently selects one of five PHY settings for 1–3 seconds. Five paired seeds share task arrivals and target radio schedules across policies. [Device placement](../docs/figures/fig_testbed.pdf) · [Measured utility](../docs/figures/fig_ota.pdf)
 
-The [recorded replay](../docs/index.html#demo) runs locally without hardware. The ten grant and task traces cover five schedulers at 256 MB and 8 GB. Rebuild the per-device activity, cumulative payload and WTU with `python site/build_data.py` from the repository root. [Trace events](recordings/trace/) · [Calibrated rates](../docs/data/wifi-phy.csv)
+Open `docs/index.html` and select **Replay** for the [recorded Wi-Fi experiment](../site/README.md#recorded-wi-fi-replay). The ten grant and task traces cover five schedulers at 256 MB and 8 GB. Rebuild the per-device activity, cumulative payload and WTU with `python site/build_data.py` from the repository root. [Trace events](recordings/trace/) · [Calibrated rates](../docs/data/wifi-phy.csv)
 
 ## Live measurements
 

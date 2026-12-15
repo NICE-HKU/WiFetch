@@ -3,7 +3,7 @@
   const concept = document.querySelector(".concept");
   const notes = {
     batch: "The GPU waits for both writes. All input processing and answer generation share the time remaining after the last commit.",
-    progressive: "The GPU starts prefill at the first commit. The next write shares time with computation, leaving more time before the answer deadline."
+    progressive: "The GPU processes the first input while the second is in transit. This overlap leaves more time to answer."
   };
   const choices = concept.querySelectorAll("[data-mode-choice]");
   choices.forEach(choice => choice.addEventListener("click", () => {

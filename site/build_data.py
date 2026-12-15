@@ -11,9 +11,10 @@ from statistics import fmean, stdev
 
 from scipy.stats import t
 
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from decisions import schedules
+
 from experiments.tables import tables
 
 DATA = ROOT / "docs/data"
@@ -82,13 +83,13 @@ def application():
         }
         reference = max((method for method in means if method != "WiFetch"), key=means.get)
         overall.append(
-            dict(
-                layer=layer,
-                wifetch=means["WiFetch"],
-                baseline=reference,
-                baseline_wtu=means[reference],
-                gain_percent=100 * (means["WiFetch"] / means[reference] - 1),
-            )
+            {
+                "layer": layer,
+                "wifetch": means["WiFetch"],
+                "baseline": reference,
+                "baseline_wtu": means[reference],
+                "gain_percent": 100 * (means["WiFetch"] / means[reference] - 1),
+            }
         )
     write("mean-utility.csv", overall)
     return curves, overall
@@ -102,7 +103,7 @@ def replay():
             prefix = f"{memory}-{slug}"
             tasks = read(TRACE / f"{prefix}-tasks.csv.gz")
             grants = read(TRACE / f"{prefix}-transport_grants.csv.gz")
-            windows = [dict(grants=[0, 0, 0], bytes=[0, 0, 0], correct=0) for _ in range(END)]
+            windows = [{"grants": [0, 0, 0], "bytes": [0, 0, 0], "correct": 0} for _ in range(END)]
             for grant in grants:
                 source = int(grant["source"])
                 sent = float(grant["t_sent"])
@@ -111,7 +112,9 @@ def replay():
                 if grant["t_last_byte"]:
                     last = float(grant["t_last_byte"])
                     if 0 <= last <= END:
-                        windows[max(0, math.ceil(last) - 1)]["bytes"][source] += int(grant["unique_bytes"])
+                        windows[max(0, math.ceil(last) - 1)]["bytes"][source] += int(
+                            grant["unique_bytes"]
+                        )
             utility = [[0, 0]]
             timely = sorted(
                 (float(task["answer_time"]), float(task["u"]))
@@ -124,14 +127,14 @@ def replay():
                 value += weight
                 utility.append([when, value / len(tasks)])
             utility.append([END, value / len(tasks)])
-            series[method] = dict(activity=windows, utility=utility)
+            series[method] = {"activity": windows, "utility": utility}
             payload = correct = index = 0
             for second, window in enumerate(windows, 1):
                 payload += sum(window["bytes"])
                 correct += window["correct"]
                 while index + 1 < len(utility) and utility[index + 1][0] <= second:
                     index += 1
-                header = dict(memory_mb=memory, method=method, second=second)
+                header = {"memory_mb": memory, "method": method, "second": second}
                 timeline_rows.append(
                     dict(header, unique_bytes=payload, wtu=utility[index][1], timely_correct=correct)
                 )
@@ -153,14 +156,19 @@ def replay():
         phy[row["device"]].append(
             [float(row["start_s"]), float(row["end_s"]), float(row["calibrated_mbps"])]
         )
-    return dict(end=END, budgets=budgets, phy=phy)
+    return {"end": END, "budgets": budgets, "phy": phy}
 
 
 if __name__ == "__main__":
     curves, overall = application()
     for filename, variable, value in (
+        ("decisions.js", "wiFetchSchedules", schedules()),
         ("replay.js", "wiFetchReplay", replay()),
-        ("application.js", "wiFetchResults", dict(curves=curves, overall=overall, tables=list(tables()))),
+        (
+            "application.js",
+            "wiFetchResults",
+            {"curves": curves, "overall": overall, "tables": list(tables())},
+        ),
     ):
         (DATA / filename).write_text(
             f"window.{variable} = " + json.dumps(value, separators=(",", ":")) + ";\n", encoding="utf-8"

@@ -5,6 +5,41 @@
   const canvas = document.getElementById("cover-art");
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
+  const background = document.createElement("canvas");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const signals = [];
+  let visible = false;
+  let frame = 0;
+
+  function pulse(now) {
+    ctx.save();
+    ctx.resetTransform();
+    ctx.globalCompositeOperation = "copy";
+    ctx.drawImage(background, 0, 0);
+    ctx.restore();
+    ctx.save();
+    ctx.fillStyle = "#cefbff";
+    ctx.shadowColor = "#66edff";
+    ctx.shadowBlur = 8;
+    signals.forEach((points, i) => {
+      const t = (now / 3600 + i / 3) % 1;
+      const j = t * (points.length - 1);
+      const k = Math.floor(j);
+      const [x, y] = points[k];
+      const [dx, dy] = points[k + 1];
+      ctx.globalAlpha = Math.min(1, 5 * t, 10 * (1 - t));
+      ctx.beginPath();
+      ctx.arc(x + (dx - x) * (j - k), y + (dy - y) * (j - k), 3.05, 0, 2 * Math.PI);
+      ctx.fill();
+    });
+    ctx.restore();
+    frame = requestAnimationFrame(pulse);
+  }
+
+  function updateMotion() {
+    cancelAnimationFrame(frame);
+    if (visible && !document.hidden && !reduced.matches) frame = requestAnimationFrame(pulse);
+  }
 
   function paint() {
     const { width, height } = canvas.getBoundingClientRect();
@@ -60,6 +95,7 @@
     }
 
     // Closely spaced wavefronts narrow into the input side of the package.
+    signals.length = 0;
     for (let lane=0; lane<41; lane++) {
       const k=lane/40;
       const end=iso(-76,-57+108*k,26);
@@ -79,6 +115,7 @@
       ink.addColorStop(.78,high?"rgba(152,242,245,.88)":"rgba(75,188,213,.52)");
       ink.addColorStop(1,"rgba(78,183,211,.52)");
       shape(points,ink,null,high?1.45:.77);
+      if (lane === 0 || lane === 20 || lane === 40) signals.push(points);
     }
 
     slab(84,0,5,"#133447","#0c2435","#417485");
@@ -107,7 +144,16 @@
       const pos=iso(x,y,5.5);ctx.beginPath();ctx.ellipse(...pos,2.5,1.2,0,0,Math.PI*2);
       ctx.strokeStyle="#80aab2";ctx.lineWidth=.9;ctx.stroke();
     }
+    background.width = canvas.width;
+    background.height = canvas.height;
+    background.getContext("2d").drawImage(canvas, 0, 0);
   }
   new ResizeObserver(paint).observe(canvas);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updateMotion();
+  }).observe(canvas);
+  reduced.addEventListener("change", updateMotion);
+  document.addEventListener("visibilitychange", updateMotion);
   paint();
 })();

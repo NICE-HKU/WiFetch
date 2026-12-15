@@ -13,6 +13,8 @@
   const clock = document.getElementById("cursor-time");
   const slider = document.getElementById("run-time");
   const playButton = document.getElementById("run-play");
+  const speed = document.getElementById("run-speed");
+  const picker = document.getElementById("policy-picker");
   const takeaway = document.getElementById("run-takeaway");
   const plots = [];
   const mapMethod = document.getElementById("map-method");
@@ -63,26 +65,29 @@
     name.title = "Replay " + method.name + " on the testbed";
     name.setAttribute("aria-pressed", String(index === selectedMethod));
     row.classList.toggle("selected", index === selectedMethod);
-    name.addEventListener("click", () => {
-      if (selectedMethod === index) return;
-      selectedMethod = index;
-      for (const [i, cell] of cells.entries()) {
-        const selected = i === index;
-        cell.button.setAttribute("aria-pressed", String(selected));
-        cell.row.classList.toggle("selected", selected);
-      }
-      plots.forEach(plot => plot.draw());
-      drawMap();
-    });
+    name.addEventListener("click", () => selectPolicy(index));
     const key = document.createElement("i");
     key.className = "policy-key";
     key.style.borderTopColor = method.color;
     key.style.borderTopStyle = method.border;
     name.append(key, document.createTextNode(method.name.replace("Smith bundle", "Smith-ordered bundle")));
+    picker.add(new Option(name.textContent, String(index)));
     header.append(name);
     row.append(header);
     return {row, button: name, mb: row.insertCell(), wtu: row.insertCell()};
   });
+
+  function selectPolicy(index) {
+    selectedMethod = index;
+    picker.selectedIndex = index;
+    for (const [i, cell] of cells.entries()) {
+      cell.button.setAttribute("aria-pressed", String(i === index));
+      cell.row.classList.toggle("selected", i === index);
+    }
+    plots.forEach(plot => plot.draw());
+    drawMap();
+  }
+  picker.addEventListener("change", () => selectPolicy(picker.selectedIndex));
 
   function makePlot(id, metric, showTime) {
     const svg = document.getElementById(id);
@@ -120,7 +125,7 @@
         }
       }
       const past = svgElement("g",{"clip-path": "url(#" + id + "-past)"});
-      const order = [1,2,3,0].filter(i => i !== selectedMethod);
+      const order = methods.map((_, i) => i).filter(i => i !== selectedMethod);
       order.push(selectedMethod);
       for (const i of order) {
         const points = series[i][metric];
@@ -129,8 +134,8 @@
         const line = {d,fill:"none",stroke:methods[i].color,"stroke-width":i === selectedMethod ? 2.7 : 1.8,
           "stroke-dasharray":methods[i].dash || "none","stroke-linejoin":"round"};
         const selected = i === selectedMethod;
-        svg.append(svgElement("path",{...line,opacity:selected ? .58 : .43}));
-        past.append(svgElement("path",{...line,opacity:selected ? 1 : .80}));
+        svg.append(svgElement("path",{...line,opacity:selected ? .72 : .46}));
+        past.append(svgElement("path",{...line,opacity:selected ? 1 : .76}));
       }
       svg.append(past);
       cursor = svgElement("line",{y1:top-3,y2:plotBottom,stroke:"#5a7183","stroke-width":1,"stroke-dasharray":"2 3"});
@@ -179,7 +184,7 @@
       const size = bytes < 1000 ? bytes + " B" : kilobytes.format(bytes / 1000) + " kB";
       return {active: grants > 0 || bytes > 0, share: total ? bytes / total : 0, grants, received: size};
     }));
-    mapMethod.textContent = methods[selectedMethod].name;
+    mapMethod.textContent = picker.selectedOptions[0].text;
     activityWindow.textContent = second ? (second - 1) + "–" + second + " s" : "0 s";
     answerCount.textContent = answers[second];
     const devices = [["agx", "AGX"], ["nano1", "Nano 1"], ["nano2", "Nano 2"]];
@@ -208,7 +213,9 @@
     for (const button of document.querySelectorAll("[data-memory]")) {
       button.setAttribute("aria-pressed",String(button.dataset.memory === memory));
     }
-    takeaway.textContent = "All five runs share 1,696 arrivals and the same target radio schedule. WTU accumulates at the time each correct, on-time answer returns.";
+    takeaway.textContent = memory === "256"
+      ? "With 256 MB, the top two policies finish with nearly equal utility. Compare how much data each receives."
+      : "With 8 GB, WiFetch receives the fewest bytes and earns the highest utility in this run.";
     for (const plot of plots) plot.draw();
     setTime(second);
   }
@@ -221,11 +228,11 @@
   function play() {
     playing = true;
     if (second === end) setTime(0);
-    const initial = second, start = performance.now();
+    const initial = second, start = performance.now(), rate = Number(speed.value);
     playButton.classList.add("is-playing");
     setTime(second);
     function advance(now) {
-      const next = Math.min(end, initial + Math.floor((now-start)*.012));
+      const next = Math.min(end, initial + Math.floor((now-start)*rate/1000));
       if (second !== next) setTime(next);
       if (next < end) frame = requestAnimationFrame(advance);
       else pause();
@@ -239,6 +246,12 @@
     setTime(t);
   });
   playButton.addEventListener("click",() => playing ? pause() : play());
+  speed.addEventListener("change", () => {
+    if (playing) {
+      pause();
+      play();
+    }
+  });
   for (const button of document.querySelectorAll("[data-memory]")) {
     button.addEventListener("click",() => setBudget(button.dataset.memory));
   }

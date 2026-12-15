@@ -82,7 +82,8 @@
   .archive-nav a { font-size:.8rem; }
   .metrics div { padding-right:.35rem; }
   .metrics span { font-size:.75rem; }
-  .gallery-bar button { font-size:.79rem; padding:.3rem .48rem; }
+  .gallery-bar { display:grid; grid-template-columns:repeat(3,1fr); padding:.5rem; gap:.32rem; }
+  .gallery-bar button { font-size:.79rem; line-height:1.25; padding:.45rem .18rem; text-wrap:balance; }
 }
 @media(max-width:420px) {
   .lane { grid-template-columns:3rem 1fr; }
