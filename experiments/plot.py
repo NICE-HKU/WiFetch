@@ -1,17 +1,17 @@
 """Draw the Chapter V data figures from the completed WiFetch experiments."""
 
-from pathlib import Path
 import argparse
+from pathlib import Path
 
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
-from matplotlib.ticker import MaxNLocator
 import numpy as np
 import pandas as pd
-
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+from matplotlib.ticker import MaxNLocator
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs/data"
@@ -45,6 +45,7 @@ plt.rcParams.update(
         "xtick.major.size": 2.6,
         "ytick.major.size": 2.6,
         "pdf.fonttype": 42,
+        "savefig.dpi": 450,
     }
 )
 
@@ -58,15 +59,15 @@ def stats(frame, keys, metric):
 
 
 def style(name):
-    return dict(
-        color=COLORS[name],
-        marker=MARKERS[name],
-        ls=LINES[name],
-        mfc=COLORS[name] if name == METHODS[0] else "white",
-        ms=4.1,
-        mew=0.85,
-        lw=1.35 if name == METHODS[0] else 1.05,
-    )
+    return {
+        "color": COLORS[name],
+        "marker": MARKERS[name],
+        "ls": LINES[name],
+        "mfc": COLORS[name] if name == METHODS[0] else "white",
+        "ms": 4.1,
+        "mew": 0.85,
+        "lw": 1.35 if name == METHODS[0] else 1.05,
+    }
 
 
 def legend(fig, methods=METHODS, cols=5, **kwargs):
@@ -85,6 +86,20 @@ def legend(fig, methods=METHODS, cols=5, **kwargs):
 def grid(ax, axis="y"):
     ax.set_axisbelow(True)
     ax.grid(axis=axis, lw=0.45, color="#d9dfe1")
+
+
+def panel_label(ax, text, bottom=22):
+    """Center a panel label below its axes, reserving space for the common legend."""
+    fig = ax.figure
+    pos = ax.get_position()
+    fig.text(
+        (pos.x0 + pos.x1) / 2,
+        bottom / (72 * fig.get_figheight()),
+        text,
+        ha="center",
+        va="center",
+        fontsize=8,
+    )
 
 
 def curves(ax, data, methods=METHODS, scale=1, marker_offset=0.045):
@@ -112,7 +127,7 @@ def save(fig, name):
 
 def application_performance(data):
     fig = plt.figure(figsize=(7.16, 1.92))
-    groups = fig.add_gridspec(1, 2, left=0.070, right=0.989, bottom=0.33, top=0.86, wspace=0.26)
+    groups = fig.add_gridspec(1, 2, left=0.070, right=0.989, bottom=0.41, top=0.955, wspace=0.26)
     for group, (metric, ylabel, scale) in enumerate([("wtu", "WTU", 1), ("dca", "DCA (%)", 100)]):
         axes = groups[group].subgridspec(1, 2, wspace=0.10).subplots(sharey=True)
         axes[0].set_ylabel(ylabel)
@@ -121,39 +136,140 @@ def application_performance(data):
             rows = data.query("layer == 'simulation' and memory_mb == @mb and metric == @metric")
             curves(ax, rows, scale=scale, marker_offset=0.095)
             panel = "abcd"[2 * group + column]
-            ax.set_title(f"({panel}) {budget}")
-    fig.supxlabel("Offered wireless load", y=0.135, fontsize=plt.rcParams["axes.labelsize"])
+            ax.set_xlabel("Wireless load")
+            panel_label(ax, f"({panel}) {budget}")
     legend(fig)
     save(fig, "fig_e2e")
 
 
 def application(data):
     application_performance(data)
+    application_classes()
+
+
+@matplotlib.rc_context({"hatch.linewidth": 0.66})
+def application_classes():
     classes = pd.read_csv(DATA / "class-completion.csv")
     groups = ["safety (1 s, v2)", "real fan-in (2 s, v1)", "background (4 s, v1)"]
-    fig, ax = plt.subplots(figsize=(3.48, 2.31))
-    fig.subplots_adjust(left=0.225, right=0.97, top=0.97, bottom=0.39)
-    for off, method in zip(np.linspace(0.28, -0.28, len(METHODS)), METHODS):
+    names = ["Urgent", "Comparison", "Background"]
+    patterns = [{"facecolor": "white", "hatch": "////"}, {}, {"facecolor": "white"}]
+    fig = plt.figure(figsize=(3.5, 146 / 72))
+    ax = fig.add_axes([0.134, 0.166, 0.858, 0.702])
+    centers = [0.08, 1.03, 1.985, 3.05, 4.27]
+    for center, method in zip(centers, METHODS):
         q = classes[classes.method == method].set_index("group").loc[groups]
-        ax.errorbar(
-            100 * q["mean"],
-            np.arange(3)[::-1] + off,
-            xerr=100 * q.ci95,
-            **(style(method) | {"ls": "none", "ms": 3.7}),
-            capsize=1.4,
-            elinewidth=0.65,
-        )
-    ax.set(
-        yticks=[2, 1, 0],
-        yticklabels=["Urgent", "Comparison", "Background"],
-        ylim=(-0.48, 2.48),
-        xlim=(33, 103),
-        xticks=[40, 60, 80, 100],
-        xlabel="Tasks answered by their deadline (%)",
+        color = COLORS[method]
+        for j, (row, pattern) in enumerate(zip(q.itertuples(), patterns)):
+            x = center + (j - 1) * 0.221
+            ax.bar(
+                x,
+                100 * row.mean,
+                0.195,
+                edgecolor=color,
+                linewidth=0.77,
+                zorder=2,
+                **({"facecolor": color} | pattern),
+            )
+            if row.ci95 > 0:
+                ax.errorbar(
+                    x,
+                    100 * row.mean,
+                    yerr=100 * row.ci95,
+                    fmt="none",
+                    capsize=1.75,
+                    elinewidth=0.72,
+                    capthick=0.72,
+                    color="black",
+                    zorder=3,
+                )
+    ax.set_xticks(
+        centers,
+        [
+            "WiFetch",
+            "Bundle-\nSRPT",
+            "Airtime-\nSRPT",
+            "Smith-ordered\nbundle-SRPT",
+            "Value-aware\nSEDF-SAF",
+        ],
     )
-    grid(ax, "x")
-    legend(fig, cols=2, fontsize=6.7, labelspacing=0.22)
+    ax.set(yticks=np.arange(0, 101, 20), ylim=(0, 106), xlim=(-0.44, 4.86))
+    ax.set_ylabel("On-time answer rate (%)", labelpad=2.6)
+    ax.set_axisbelow(True)
+    ax.grid(axis="y", color="#d9dfe1", lw=0.42, zorder=0)
+    ax.tick_params(axis="y", length=2.7, width=0.6, labelsize=7.4, pad=2.6)
+    ax.tick_params(axis="x", length=0, pad=4)
+    key = [Patch(edgecolor="black", linewidth=0.65, **({"facecolor": "black"} | p)) for p in patterns]
+    fig.legend(
+        key,
+        names,
+        ncol=3,
+        loc="upper center",
+        bbox_to_anchor=(0.555, 1.004),
+        handlelength=1.52,
+        handleheight=0.83,
+        fontsize=7.6,
+        columnspacing=1.3,
+        handletextpad=0.48,
+    )
     save(fig, "fig_classes")
+
+
+def view_accuracy():
+    accuracy = pd.read_csv(DATA / "view-accuracy.csv")
+    controls = pd.read_csv(DATA / "view-controls.csv").set_index("task_type")
+    comparison = pd.read_csv(DATA / "comparison-views.csv")
+    fig, axes = plt.subplots(1, 5, figsize=(7.16, 1.89), sharey=True)
+    fig.subplots_adjust(left=0.064, right=0.99, top=0.945, bottom=0.42, wspace=0.21)
+    tasks = ["Quality Assessment", "Usability Assessment", "Scene Description", "Object Grounding"]
+    sources = ["Real 2-drone", "Sim 3-drone", "Sim 5-drone", "Sim 6-drone"]
+    for i, task in enumerate(tasks):
+        ax = axes[i]
+        for source, marker, color in zip(sources, "os^D", ["#0072B2", "#E69F00", "#009E73", "#CC79A7"]):
+            q = accuracy[(accuracy.task_type == task) & (accuracy.source == source)].sort_values("k")
+            ax.errorbar(
+                q.k,
+                q.acc,
+                yerr=[q.acc - q.ci_lo, q.ci_hi - q.acc],
+                color=color,
+                marker=marker,
+                label=source,
+                lw=1,
+                ms=3,
+                capsize=1.5,
+                elinewidth=0.7,
+            )
+        ax.axhline(controls.loc[task, "always_a"], color=".5", ls=":", lw=0.8, label="Always option A")
+        ax.set(xlim=(-0.25, 6.25), xticks=range(7), xlabel="Committed views $k$")
+        panel_label(ax, f"({'abcd'[i]}) {task.capitalize()}")
+    axes[0].set_ylabel("Accuracy")
+    ax = axes[4]
+    ax.bar(range(4), comparison.acc, color=["#C9C9C9", "#E69F00", "#009E73", "#0072B2"], width=0.65)
+    ax.errorbar(
+        range(4),
+        comparison.acc,
+        yerr=[comparison.acc - comparison.ci_lo, comparison.ci_hi - comparison.acc],
+        fmt="none",
+        ecolor=".15",
+        lw=0.7,
+        capsize=1.5,
+    )
+    ax.set(xticks=range(4), xticklabels=["None", "UAV1", "UAV2", "Both"], xlabel="Views given")
+    ax.tick_params(axis="x", labelsize=7)
+    panel_label(ax, "(e) Scene comparison")
+    for ax in axes:
+        ax.axhline(0.25, color=".4", ls="--", lw=0.65, label="Chance (25%)")
+        ax.set(ylim=(0, 1), yticks=np.linspace(0, 1, 6))
+        grid(ax)
+    fig.legend(
+        *axes[0].get_legend_handles_labels(),
+        ncol=6,
+        loc="lower center",
+        columnspacing=1.2,
+        handlelength=1.8,
+        handletextpad=0.45,
+        fontsize=7,
+    )
+    save(fig, "fig_e0")
 
 
 def sequencing():
@@ -161,8 +277,8 @@ def sequencing():
     groups = pd.read_csv(DATA / "task-membership.csv")
     stages = pd.read_csv(DATA / "progressive-latency.csv")
     feasible = pd.read_csv(DATA / "stage-deadlines.csv").set_index("rule")
-    fig, axes = plt.subplots(1, 2, figsize=(3.49, 1.99))
-    fig.subplots_adjust(left=0.115, right=0.985, top=0.88, bottom=0.41, wspace=0.49)
+    fig, axes = plt.subplots(1, 2, figsize=(3.49, 2.01))
+    fig.subplots_adjust(left=0.118, right=0.975, top=0.952, bottom=0.475, wspace=0.49)
 
     ax = axes[0]
     for policy, color, label in [
@@ -183,7 +299,8 @@ def sequencing():
                 elinewidth=0.6,
                 label=f"{label}, {suffix}",
             )
-    ax.set(xscale="log", title="(a) Rate variation", xlabel="Rate ratio", ylabel="Completed (%)")
+    ax.set(xscale="log", xlabel="Rate ratio", ylabel="Completed (%)")
+    panel_label(ax, "(a) Rate variation", bottom=34)
     ax.set_xticks([1, 4, 16, 64], ["1", "4", "16", "64"])
 
     ax = axes[1]
@@ -206,7 +323,8 @@ def sequencing():
         )
     m = np.sort(groups.m.unique())
     ax.plot(m, 100 * 2.0 ** (-m), ls=":", color="0.22", label=r"$2^{-m}$")
-    ax.set(xticks=m, ylim=(-2, 56), title="(b) Task membership", xlabel="Required views")
+    ax.set(xticks=m, ylim=(-2, 56), xlabel="Required views")
+    panel_label(ax, "(b) Task membership", bottom=34)
     for ax in axes:
         grid(ax)
         handles, labels = ax.get_legend_handles_labels()
@@ -221,19 +339,20 @@ def sequencing():
             handles,
             labels,
             loc="upper center",
-            bbox_to_anchor=(0.5, -0.50),
+            bbox_to_anchor=(0.5, -0.61),
             ncol=2,
-            fontsize=5.95,
-            handlelength=1.0,
-            columnspacing=0.5,
-            handletextpad=0.25,
+            fontsize=6.6,
+            handlelength=1.15,
+            columnspacing=0.6,
+            handletextpad=0.3,
             labelspacing=0.3,
             borderpad=0,
+            borderaxespad=0,
         )
     save(fig, "fig_membership")
 
-    fig, axes = plt.subplots(1, 2, figsize=(3.49, 1.62))
-    fig.subplots_adjust(left=0.115, right=0.985, top=0.86, bottom=0.26, wspace=0.61)
+    fig, axes = plt.subplots(1, 2, figsize=(3.49, 1.65))
+    fig.subplots_adjust(left=0.115, right=0.985, top=0.95, bottom=0.34, wspace=0.61)
     ax = axes[0]
     for name, label, color, marker in [
         ("reduction_norm", r"$\Delta F\,/\,\sum_{\ell<m} g_\ell$", COLORS[METHODS[0]], "o"),
@@ -251,13 +370,8 @@ def sequencing():
             elinewidth=0.6,
             label=label,
         )
-    ax.set(
-        xscale="log",
-        ylim=(-0.04, 1.09),
-        title="(a) Early commits",
-        xlabel="GPU time / airtime",
-        ylabel="Fraction",
-    )
+    ax.set(xscale="log", ylim=(-0.04, 1.09), xlabel="GPU time / airtime", ylabel="Fraction")
+    panel_label(ax, "(a) Early commits", bottom=6)
     ax.set_xticks([0.05, 0.2, 1, 5], [".05", ".2", "1", "5"])
 
     ax.legend(loc="lower left", fontsize=6.3, labelspacing=0.3, handlelength=1.4, borderpad=0.2)
@@ -267,7 +381,8 @@ def sequencing():
         range(4), vals, color=[COLORS[METHODS[4]], "#56B4E9", COLORS[METHODS[1]], COLORS[METHODS[2]]]
     )
     ax.bar_label(bars, fmt="%.1f", fontsize=6.2, padding=1)
-    ax.set(title="(b) Feasible sets", ylabel="All deadlines met (%)", ylim=(0, 118))
+    ax.set(ylabel="All deadlines met (%)", ylim=(0, 118))
+    panel_label(ax, "(b) Feasible sets", bottom=6)
     ax.set_xticks(range(4), ["SEDF-\nSAF", "EDF", "Bundle\nSRPT", "Airtime\nSRPT"], fontsize=6.0)
     for ax in axes:
         grid(ax)
@@ -280,11 +395,12 @@ def admission():
     mixed = stats(pd.read_csv(DATA / "mixed-workload.csv"), ["method", "load"], "dca")
     common = stats(pd.read_csv(DATA / "common-information.csv"), ["method", "load"], "dca")
     fig, axes = plt.subplots(1, 4, figsize=(7.16, 1.98))
-    fig.subplots_adjust(left=0.061, right=0.99, top=0.86, bottom=0.35, wspace=0.35)
+    fig.subplots_adjust(left=0.061, right=0.99, top=0.95, bottom=0.40, wspace=0.35)
     panels = [(common, "(a) All-real, 8 GB"), (mixed, "(b) Mixed, 8 GB"), (tight, "(c) Mixed, 256 MB")]
     for ax, (rows, title) in zip(axes, panels):
         curves(ax, rows, METHODS[:3], scale=100)
-        ax.set(title=title, xlabel="Wireless load", ylim=(28, 64), yticks=[30, 40, 50, 60])
+        ax.set(xlabel="Wireless load", ylim=(28, 64), yticks=[30, 40, 50, 60])
+        panel_label(ax, title)
     axes[0].set_ylabel("DCA (%)")
     timing = stats(raw.query("family == 'A'"), ["method", "timing"], "dca")
     ax = axes[3]
@@ -298,8 +414,8 @@ def admission():
             elinewidth=0.75,
             **style(method),
         )
+    panel_label(ax, "(d) Mixed, 256 MB")
     ax.set(
-        title="(d) Mixed, 256 MB",
         xticks=[0, 1],
         xticklabels=["8B", "2B"],
         xlim=(-0.3, 1.3),
@@ -321,7 +437,7 @@ def stopping():
     )
     rules = ["Adaptive", "Stop after one", "Try second"]
     fig, axes = plt.subplots(1, 3, figsize=(7.16, 1.91))
-    fig.subplots_adjust(left=0.08, right=0.986, top=0.86, bottom=0.34, wspace=0.40)
+    fig.subplots_adjust(left=0.08, right=0.986, top=0.95, bottom=0.41, wspace=0.40)
     for ax, metric, title, ylabel, scale in zip(
         axes,
         ["wtu", "scene_dca", "air_ms"],
@@ -340,8 +456,8 @@ def stopping():
                 elinewidth=0.7,
                 label=name,
             )
+        panel_label(ax, title)
         ax.set(
-            title=title,
             ylabel=ylabel,
             xlabel="Wireless load",
             xlim=(-0.15, 1.15),
@@ -355,16 +471,16 @@ def stopping():
 
 
 def decision_and_sensitivity():
-    profiles = pd.concat([pd.read_csv(DATA / "scheduler-cost.csv"), pd.read_csv(DATA / "sensitivity.csv")])
+    profiles = pd.read_csv(DATA / "scheduler-cost.csv")
     app = pd.read_csv(DATA / "index-admission.csv")
     app["load"] = app.point.str.split("|", regex=False).str[-1].astype(float)
     fig, (cpu, wtu) = plt.subplots(1, 2, figsize=(3.49, 1.78))
-    fig.subplots_adjust(left=0.15, right=0.985, top=0.87, bottom=0.35, wspace=0.66)
+    fig.subplots_adjust(left=0.15, right=0.98, top=0.95, bottom=0.435, wspace=0.66)
     for name, measured, label, i in [
         ("WiFetch", "Epoch median", "Full", 0),
         ("WiFetch (index-only)", "Index-only median", "Index-only", 1),
     ]:
-        q = profiles[(profiles.panel == "d") & (profiles.series == measured)].sort_values("x")
+        q = profiles[profiles.series == measured].sort_values("x")
         cpu.plot(q.x, q.estimate, label=label, **style(METHODS[i]))
         q = app[app.method == name].sort_values("load")
         wtu.errorbar(
@@ -375,13 +491,12 @@ def decision_and_sensitivity():
             elinewidth=0.65,
             **style(METHODS[i]),
         )
-    cpu.set(
-        xscale="log", yscale="log", xlabel="Active tasks", ylabel="Median epoch (ms)", title="(a) CPU time"
-    )
+    cpu.set(xscale="log", yscale="log", xlabel="Active tasks", ylabel="Median epoch (ms)")
+    panel_label(cpu, "(a) CPU time")
     cpu.set_xticks([10, 20, 40, 80], ["10", "20", "40", "80"])
     cpu.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+    panel_label(wtu, "(b) Application utility")
     wtu.set(
-        title="(b) Application utility",
         xlabel="Wireless load",
         ylabel="WTU",
         xlim=(1.05, 2.65),
@@ -393,8 +508,9 @@ def decision_and_sensitivity():
     fig.legend(*cpu.get_legend_handles_labels(), loc="lower center", ncol=2)
     save(fig, "fig_decision")
 
-    fig, (cal, utility, channel) = plt.subplots(1, 3, figsize=(7.16, 2.13))
-    fig.subplots_adjust(left=0.07, right=0.985, top=0.86, bottom=0.32, wspace=0.40)
+    profiles = pd.read_csv(DATA / "sensitivity.csv")
+    fig, (cal, utility, channel) = plt.subplots(1, 3, figsize=(7.16, 2.05))
+    fig.subplots_adjust(left=0.07, right=0.985, top=0.95, bottom=0.385, wspace=0.40)
     for (metric, scenario), q in profiles[(profiles.panel == "a") & (profiles.n >= 20)].groupby(
         ["series", "scenario"]
     ):
@@ -411,7 +527,8 @@ def decision_and_sensitivity():
             label=metric if mixed else None,
         )
     cal.plot([0, 1], [0, 1], ":", color=".4", lw=0.8)
-    cal.set(xlabel="Predicted at admission", ylabel="Observed", title="(a) Admission estimates")
+    cal.set(xlabel="Predicted at admission", ylabel="Observed")
+    panel_label(cal, "(a) Admission estimates")
     cal.legend(fontsize=6.2, loc="upper left", handletextpad=0.25, labelspacing=0.2)
     for ax, panel, title, xlabel in [
         (utility, "b", "(b) Utility estimates", "Utility scale + noise"),
@@ -434,7 +551,8 @@ def decision_and_sensitivity():
                 capsize=1,
                 elinewidth=0.55,
             )
-        ax.set(title=title, xlabel=xlabel, ylabel="WTU", ylim=(0.06, 0.64))
+        ax.set(xlabel=xlabel, ylabel="WTU", ylim=(0.06, 0.64))
+        panel_label(ax, title)
     utility.set_xticks(range(5), ["Exact", ".5", ".8", "1", "1.25"])
     channel.set_xticks([0, 1, 2, 5])
     for ax in (cal, utility, channel):
@@ -452,20 +570,21 @@ def decision_and_sensitivity():
 
 
 def transport():
-    path = DATA / "grant-replay.csv"
-    data = pd.read_csv(path).set_index("metric")
-    fig, axes = plt.subplots(1, 2, figsize=(3.49, 1.56), layout="constrained")
+    data = pd.read_csv(DATA / "grant-replay.csv").set_index("metric")
+    fig, axes = plt.subplots(1, 2, figsize=(3.49, 1.53))
+    fig.subplots_adjust(left=0.136, right=0.99, wspace=0.50, top=0.97, bottom=0.34)
     for ax, metric, title, unit in zip(
         axes,
         ["control lag p90 (ms)", "receive-path busy time (s/GB)"],
         ["(a) Grant response", "(b) Receiver CPU"],
         ["P90 delay (ms)", "CPU time (s/GB)"],
     ):
-        values = [float(data.loc[metric, key]) for key in ["t1", "quic", "quic_paced"]]
+        values = data.loc[metric, ["t1", "quic", "quic_paced"]]
         bars = ax.bar(range(3), values, width=0.65, color=[COLORS[METHODS[i]] for i in (0, 3, 2)])
-        ax.bar_label(bars, fmt="%.1f", fontsize=6.4, padding=2)
-        ax.set(ylim=(0, max(values) * 1.23), title=title, ylabel=unit)
-        ax.set_xticks(range(3), ["WiFetch", "QUIC", "Paced\nQUIC"], fontsize=6.6)
+        ax.bar_label(bars, fmt="%.1f", fontsize=7, padding=2)
+        ax.set(ylim=(0, max(values) * 1.23), ylabel=unit)
+        ax.set_xticks(range(3), ["WiFetch", "QUIC", "Paced\nQUIC"], fontsize=7)
+        panel_label(ax, title, bottom=6)
         grid(ax)
     save(fig, "fig_transport")
 
@@ -473,138 +592,156 @@ def transport():
 def controlled(data):
     wtus = data[(data.layer.isin(["matched simulation", "live T1"])) & (data.metric == "wtu")]
     paired = wtus.pivot(index=["method", "memory_mb", "load"], columns="layer", values="mean").reset_index()
-    fig, (ax, detail) = plt.subplots(1, 2, figsize=(7.16, 2.77), gridspec_kw={"width_ratios": [1, 1.05]})
-    fig.subplots_adjust(left=0.08, right=0.985, top=0.89, bottom=0.32, wspace=0.69)
-    ax.plot([0.1, 0.7], [0.1, 0.7], ls="--", color=".49", lw=0.85, zorder=0)
-    for (method, mb), q in paired.groupby(["method", "memory_mb"]):
+    fig, (ax, detail) = plt.subplots(1, 2, figsize=(3.5, 2.02), width_ratios=[1.1, 1])
+    fig.subplots_adjust(left=0.119, right=0.98, top=0.87, bottom=0.275, wspace=0.68)
+    ax.plot([0.1, 0.7], [0.1, 0.7], ls="--", color=".42", lw=0.8, zorder=0)
+    for (mb, label), marker, color in zip(BUDGETS.items(), ["o", "^"], ["#29688C", "#C86018"]):
+        q = paired[paired.memory_mb == mb]
         ax.scatter(
             q["matched simulation"],
             q["live T1"],
-            marker=MARKERS[method],
-            s=24,
-            facecolors=COLORS[method] if mb == 256 else "none",
-            edgecolors=COLORS[method],
-            linewidth=0.9,
+            marker=marker,
+            s=14,
+            color=color,
+            edgecolors="white",
+            linewidth=0.3,
+            label=label,
         )
     ax.set(
         xlim=(0.10, 0.70),
         ylim=(0.10, 0.70),
         xticks=[0.1, 0.3, 0.5, 0.7],
         yticks=[0.1, 0.3, 0.5, 0.7],
-        xlabel="Matched simulation WTU",
+        xlabel="Simulated WTU",
         ylabel="Measured WTU",
-        title="(a) All loads and both budgets",
     )
     ax.set_aspect("equal", adjustable="box")
     grid(ax, "both")
+    panel_label(ax, "(a) All configurations", bottom=6)
+    ax.legend(
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.015),
+        ncol=2,
+        borderaxespad=0,
+        columnspacing=1,
+        handletextpad=0.3,
+        handlelength=1,
+    )
     for i, method in enumerate(METHODS[::-1]):
         q = (
             wtus[(wtus.memory_mb == 256) & (wtus.load == 2) & (wtus.method == method)]
             .set_index("layer")
             .loc[["matched simulation", "live T1"]]
         )
-        detail.plot(q["mean"], [i + 0.12, i - 0.12], color=COLORS[method], lw=0.9)
+        detail.plot(q["mean"], [i + 0.15, i - 0.15], color=COLORS[method], lw=0.75)
         for j, (_, row) in enumerate(q.iterrows()):
             detail.errorbar(
                 row["mean"],
-                i + 0.12 - j * 0.24,
+                i + 0.15 - j * 0.30,
                 xerr=row.ci95,
-                marker=MARKERS[method],
+                marker="o",
                 mfc="white" if j == 0 else COLORS[method],
                 mec=COLORS[method],
                 color=COLORS[method],
                 ls="none",
-                ms=4.5,
-                capsize=1.7,
+                ms=3.6,
+                mew=0.8,
+                capsize=1.4,
                 elinewidth=0.75,
             )
+    labels = [LABELS[m].replace(" ", "\n", 1) for m in reversed(METHODS)]
     detail.set(
         yticks=range(5),
-        yticklabels=[LABELS[method] for method in reversed(METHODS)],
-        ylim=(-0.48, 4.48),
+        yticklabels=labels,
+        ylim=(-0.53, 4.53),
         xlabel="WTU",
-        title="(b) Load 2.0, 256 MB",
+        xlim=(0.14, 0.36),
+        xticks=[0.15, 0.25, 0.35],
     )
+    detail.tick_params(axis="y", length=0, pad=3)
+    plt.setp(detail.get_yticklabels(), linespacing=0.98)
+    detail.spines["left"].set_visible(False)
     grid(detail, "x")
-    for panel, labels in [(ax, ("256 MB", "8 GB")), (detail, ("Measured", "Simulated"))]:
-        symbols = [
-            Line2D([], [], ls="none", marker="o", ms=4, color=".30", mfc=fill, label=label)
-            for label, fill in zip(labels, [".30", "white"])
-        ]
-        if panel is ax:
-            symbols.append(Line2D([], [], ls="--", lw=0.9, color=".49", label="Equality"))
-        panel.legend(
-            handles=symbols,
-            ncol=len(symbols),
-            loc="upper center",
-            bbox_to_anchor=(0.5, -0.23),
-            fontsize=6.6,
-            handlelength=1.2,
-            columnspacing=0.8,
-        )
-    legend(fig)
+    panel_label(detail, "(b) Load 2.0, 256 MB", bottom=6)
+    symbols = [
+        Line2D([], [], ls="none", marker="o", ms=3.6, color=".25", mfc=fill, label=label)
+        for label, fill in [("Simulated", "white"), ("Measured", ".25")]
+    ]
+    detail.legend(
+        handles=symbols,
+        ncol=2,
+        loc="lower center",
+        bbox_to_anchor=(0.45, 1.015),
+        borderaxespad=0,
+        handlelength=1,
+        handletextpad=0.3,
+        columnspacing=0.8,
+    )
     save(fig, "fig_live_sim")
 
 
 def wireless(data):
-    fig, axes = plt.subplots(1, 2, figsize=(7.16, 2.14), sharey=True)
-    fig.subplots_adjust(left=0.079, right=0.985, top=0.86, bottom=0.31, wspace=0.13)
-    for ax, (mb, title) in zip(axes, BUDGETS.items()):
+    fig, axes = plt.subplots(1, 2, figsize=(7.16, 1.99), sharey=True)
+    fig.subplots_adjust(left=0.079, right=0.985, top=0.95, bottom=0.40, wspace=0.13)
+    for ax, panel, (mb, title) in zip(axes, "ab", BUDGETS.items()):
         curves(ax, data.query("layer == 'Wi-Fi' and metric == 'wtu' and memory_mb == @mb"))
-        ax.set(title=title + " task memory", xlabel="Offered wireless load")
+        ax.set_xlabel("Offered wireless load")
+        panel_label(ax, f"({panel}) {title}")
     axes[0].set_ylabel("Measured WTU")
     legend(fig)
     save(fig, "fig_ota")
 
 
 def timeline():
-    slug = ["wifetch", "bundle-srpt", "airtime-srpt", "smith", "value-aware"]
-    fig = plt.figure(figsize=(7.16, 3.72))
-    spec = fig.add_gridspec(
-        3,
-        2,
-        height_ratios=[0.36, 1, 1],
-        left=0.11,
-        right=0.975,
-        bottom=0.17,
-        top=0.84,
-        wspace=0.16,
-        hspace=0.28,
-    )
+    trace = ROOT / "ota/recordings/trace"
+    slugs = dict(zip(METHODS, ["wifetch", "bundle-srpt", "airtime-srpt", "smith", "value-aware"]))
+    all_runs = pd.read_csv(DATA / "application-runs.csv")
+    runs = all_runs.query("layer == 'Wi-Fi' and seed == 1 and load == 1.2")
+    fig = plt.figure(figsize=(7.16, 3.42))
+    spec = fig.add_gridspec(2, 2, left=0.081, right=0.978, bottom=0.23, top=0.776, wspace=0.18, hspace=0.19)
+    ticks = [0, 30, 60, 90, 120, 155]
     rates = pd.read_csv(DATA / "wifi-phy.csv")
     cmap = plt.get_cmap("cividis")
     norm = plt.Normalize(rates.calibrated_mbps.min(), rates.calibrated_mbps.max())
+    radio = fig.add_axes([0.081, 0.873, 0.746, 0.115])
+    for y, device in enumerate(["nano2", "nano1", "agx"]):
+        group = rates[rates.device == device]
+        radio.broken_barh(
+            list(zip(group.start_s, group.end_s - group.start_s)),
+            (y - 0.46, 0.92),
+            facecolors=cmap(norm(group.calibrated_mbps)),
+            linewidth=0,
+        )
+    radio.set(xlim=(0, 155), ylim=(-0.5, 2.5), yticks=[2, 1, 0], yticklabels=["AGX", "Nano 1", "Nano 2"])
+    radio.set_xticks(ticks, [f"{t} s" for t in ticks])
+    radio.tick_params(axis="y", length=0, pad=4)
+    radio.tick_params(axis="x", length=2, pad=2)
+    radio.spines[["left", "bottom"]].set_visible(False)
     scale = fig.colorbar(
         plt.cm.ScalarMappable(norm, cmap),
-        cax=fig.add_axes([0.42, 0.946, 0.17, 0.018]),
+        cax=fig.add_axes([0.86, 0.909, 0.115, 0.021]),
         orientation="horizontal",
         ticks=[norm.vmin, norm.vmax],
         format="%.1f",
     )
-    scale.ax.tick_params(labelsize=6.4, pad=1, length=2)
-    fig.text(0.402, 0.955, "Calibrated uplink rate (Mbit/s)", ha="right", va="center", fontsize=7)
-    # A single time scale spans the rate strip and the traces in each column.
+    scale.outline.set_linewidth(0.4)
+    scale.ax.tick_params(labelsize=7, pad=1.5, length=2)
+    scale.ax.set_title("Rate (Mbit/s)", fontsize=7.6, pad=4)
     for col, (mb, title) in enumerate(BUDGETS.items()):
-        radio, payload, utility = [fig.add_subplot(spec[row, col]) for row in range(3)]
-        radio.set_title(title + " task memory")
-        for i, (_, group) in enumerate(rates.groupby("device", sort=True)):
-            radio.broken_barh(
-                list(zip(group.start_s, group.end_s - group.start_s)),
-                (2 - i - 0.47, 0.94),
-                facecolors=cmap(norm(group.calibrated_mbps)),
-                linewidth=0,
-            )
-        radio.set(
-            ylim=(-0.5, 2.5), yticks=[2, 1, 0], yticklabels=["AGX", "Nano 1", "Nano 2"] if col == 0 else []
-        )
-        radio.tick_params(length=0, labelsize=6.1)
-        for method, run_slug in zip(METHODS, slug):
-            trace = ROOT / "ota/recordings/trace"
-            tasks = pd.read_csv(trace / f"{mb}-{run_slug}-tasks.csv.gz")
+        payload, utility = [fig.add_subplot(spec[row, col]) for row in range(2)]
+        for method in runs.loc[runs.memory_mb == mb, "method"]:
+            prefix = f"{mb}-{slugs[method]}"
+            tasks = pd.read_csv(trace / f"{prefix}-tasks.csv.gz")
             answers = tasks[tasks.u > 0].sort_values("answer_time")
-            grants = pd.read_csv(trace / f"{mb}-{run_slug}-transport_grants.csv.gz")
+            grants = pd.read_csv(trace / f"{prefix}-transport_grants.csv.gz")
             delivered = grants[grants.t_last_byte.between(0, 155)].sort_values("t_last_byte")
-            line = dict(color=COLORS[method], ls=LINES[method], lw=1.5 if method == METHODS[0] else 1.05)
+            priority = method in (METHODS[0], METHODS[4])
+            line = {
+                "color": COLORS[method],
+                "ls": LINES[method],
+                "lw": 1.4 if priority else 0.87,
+                "zorder": 3 if priority else 2,
+            }
             for ax, times, amounts in [
                 (payload, delivered.t_last_byte, delivered.unique_bytes / 1e6),
                 (utility, answers.answer_time, answers.u / len(tasks)),
@@ -612,70 +749,29 @@ def timeline():
                 t = np.r_[0, times, 155]
                 y = np.r_[0, amounts.cumsum(), amounts.sum()]
                 ax.step(t, y, where="post", **line)
-                samples = np.array([30, 60, 90, 120]) + METHODS.index(method)
+                samples = np.array([30, 60, 90, 120]) + 3 * (METHODS.index(method) - 2)
                 ax.plot(
                     samples,
                     y[np.searchsorted(t, samples, side="right") - 1],
-                    **(style(method) | {"ls": "none", "ms": 3}),
+                    **(style(method) | {"ls": "none", "ms": 3.2, "zorder": 4}),
                 )
-        for ax in (radio, payload, utility):
-            ax.set_xlim(0, 155)
-            ax.set_xticks([0, 30, 60, 90, 120, 155])
-        radio.tick_params(bottom=False, labelbottom=False)
-        payload.tick_params(labelbottom=False)
-        for ax, limit, label in [(payload, 105, "Payload (MB)"), (utility, 0.24, "WTU")]:
-            ax.set_ylim(0, limit)
+        for ax in (payload, utility):
+            ax.set(xlim=(0, 155), xticks=ticks)
             grid(ax)
-            if col == 0:
-                ax.set_ylabel(label)
-            else:
-                ax.tick_params(labelleft=False)
+        payload.tick_params(labelbottom=False)
+        payload.set(
+            ylim=(0, 45 if col == 0 else 105), yticks=[0, 15, 30, 45] if col == 0 else [0, 35, 70, 105]
+        )
+        utility.set(ylim=(0, 0.24), yticks=[0, 0.08, 0.16, 0.24])
+        if col == 0:
+            payload.set_ylabel("Payload (MB)")
+            utility.set_ylabel("WTU")
+            payload.yaxis.set_label_coords(-0.116, 0.5)
+            utility.yaxis.set_label_coords(-0.116, 0.5)
         utility.set_xlabel("Time (s)")
+        panel_label(utility, f"({'ab'[col]}) {title}")
     legend(fig)
     save(fig, "fig_timeline")
-
-
-def view_accuracy():
-    OI = ["#0072B2", "#E69F00", "#009E73", "#D55E00"]
-    d = pd.read_csv(DATA / "view-accuracy.csv")
-    b = pd.read_csv(DATA / "view-controls.csv")
-    f = pd.read_csv(DATA / "comparison-views.csv")
-    fig, axs = plt.subplots(1, 5, figsize=(7.16, 1.85))
-    fig.subplots_adjust(bottom=0.32, top=0.86, right=0.99)
-    fig.subplots_adjust(wspace=0.27, left=0.055)
-    types = ["Quality Assessment", "Usability Assessment", "Scene Description", "Object Grounding"]
-    sources = ["Real 2-drone", "Sim 3-drone", "Sim 5-drone", "Sim 6-drone"]
-    for i, typ in enumerate(types):
-        ax = axs[i]
-        ax.set_title(f"({chr(97 + i)}) {typ.lower()}")
-        for j, source in enumerate(sources):
-            q = d[(d.task_type == typ) & (d.source == source)].sort_values("k")
-            ax.errorbar(
-                q.k,
-                q.acc,
-                yerr=[q.acc - q.ci_lo, q.ci_hi - q.acc],
-                color=OI[j],
-                marker=["o", "s", "^", "D"][j],
-                label=source,
-            )
-        ax.axhline(0.25, color=".4", ls="--", lw=0.65, label="Chance (25%)")
-        ax.axhline(
-            b[b.task_type == typ].always_a.iloc[0], color=".5", ls=":", lw=0.8, label="Always option A"
-        )
-        ax.set(ylim=(0, 1), xlim=(-0.25, 6.25), xticks=range(7), xlabel="Committed views $k$")
-        if i == 0:
-            ax.set_ylabel("Accuracy")
-        else:
-            ax.set_yticklabels([])
-    ax = axs[4]
-    ax.set_title("(e) Scene comparison")
-    ax.bar(range(4), f.acc, color=["#C9C9C9", OI[1], OI[2], OI[0]], width=0.65)
-    ax.errorbar(range(4), f.acc, yerr=[f.acc - f.ci_lo, f.ci_hi - f.acc], fmt="none", ecolor=".15", lw=0.65)
-    ax.axhline(0.25, color=".4", ls="--", lw=0.65)
-    ax.set(xticks=range(4), xticklabels=["None", "UAV1", "UAV2", "Both"], ylim=(0, 1), xlabel="Views given")
-    handles, labels = axs[0].get_legend_handles_labels()
-    fig.legend(handles, labels, ncol=6, loc="lower center", fontsize=6.2)
-    save(fig, "fig_e0")
 
 
 if __name__ == "__main__":
