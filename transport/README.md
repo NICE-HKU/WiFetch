@@ -12,7 +12,7 @@ Condition names combine task memory in MB with ten times the offered load. The 2
 
 ## Common-grant replay
 
-Figure 15 replays the same T1 grant sequence on loopback under all three transports. Run each command from the repository root on the CUDA host.
+Figure 16 replays the same T1 grant sequence on loopback under all three transports. Run each command from the repository root on the CUDA host.
 
 ```bash
 python -m transport.measure.run_loopback --transport t1 --mode replay --grants transport/results/loopback_t1_closed_L08_grants.jsonl --backend cuda

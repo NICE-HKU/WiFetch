@@ -1,10 +1,10 @@
-"""Recompute Tables II–IV from paired seeds and held-out question groups."""
+"""Recompute Figure 8 and Tables II and III from the recorded runs."""
 
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
+from experiments.figure8 import summarize
 
 ROOT = Path(__file__).resolve().parents[1]
 RECORDS = ROOT / "experiments/records"
@@ -44,60 +44,7 @@ def ablation():
     return deltas.reset_index()
 
 
-def heldout():
-    raw = pd.read_csv(RECORDS / "heldout.csv.gz")
-    rng = np.random.default_rng(20261110)
-    means, intervals = [], []
-    for (timing, load), cell in raw.groupby(["timing", "load"], sort=True):
-        records = {method: subset.reset_index(drop=True) for method, subset in cell.groupby("method")}
-        wifetch = records["WiFetch"]
-        for method in ("WiFetch", "Bundle-SRPT"):
-            seeds = records[method].groupby("seed").reward.mean()
-            means.append(
-                dict(
-                    timing=timing,
-                    load=load,
-                    method=method.replace("Bundle", "bundle"),
-                    n_seeds=len(seeds),
-                    dca_weighted=seeds.mean(),
-                )
-            )
-        # The paired study resamples groups separately for each baseline and metric.
-        for baseline in ("Bundle-SRPT", "Smith bundle-SRPT", "Value-aware SEDF-SAF"):
-            pair = records[baseline]
-            for weighted in (True, False):
-                differences = wifetch.reward - pair.reward
-                if not weighted:
-                    differences = differences / wifetch.weight
-                per_seed = differences.groupby(wifetch.seed).mean()
-                groups = differences.groupby(wifetch.group, sort=True).agg(["sum", "count"])
-                n = len(groups)
-                draws = rng.multinomial(n, np.full(n, 1 / n), size=2000)
-                boot = (draws @ groups["sum"].to_numpy()) / (draws @ groups["count"].to_numpy())
-                if weighted and baseline == "Bundle-SRPT":
-                    ci = 1.96 * per_seed.sem()
-                    lo, hi = np.percentile(boot, [2.5, 97.5])
-                    intervals.append(
-                        dict(
-                            timing=timing,
-                            load=load,
-                            A="WiFetch",
-                            B="bundle-SRPT",
-                            seed_ci_lo=per_seed.mean() - ci,
-                            seed_ci_hi=per_seed.mean() + ci,
-                            group_ci_lo=lo,
-                            group_ci_hi=hi,
-                        )
-                    )
-    return pd.DataFrame(means), pd.DataFrame(intervals)
-
-
 if __name__ == "__main__":
-    fitted, intervals = heldout()
-    for name, frame in (
-        ("gpu-reservation", reservation()),
-        ("ablation", ablation()),
-        ("heldout-means", fitted),
-        ("heldout-intervals", intervals),
-    ):
+    summarize(RECORDS, DATA)
+    for name, frame in (("gpu-reservation", reservation()), ("ablation", ablation())):
         frame.to_csv(DATA / f"{name}.csv", index=False, lineterminator="\n")

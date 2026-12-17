@@ -1,4 +1,4 @@
-"""Post-commit continuation policies for Figure 11."""
+"""Post-commit continuation policies for Figure 12."""
 
 import argparse
 import csv

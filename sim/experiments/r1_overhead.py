@@ -1,4 +1,4 @@
-"""Single-thread measurements of a scheduling epoch (Figure 13)."""
+"""Single-thread measurements of a scheduling epoch (Figure 14)."""
 
 from __future__ import annotations
 

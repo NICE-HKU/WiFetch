@@ -1,4 +1,4 @@
-"""Profile the same scheduler and burst workload as Figure 13 on the local CPU."""
+"""Profile the same scheduler and burst workload as Figure 14 on the local CPU."""
 import csv
 
 from pathlib import Path

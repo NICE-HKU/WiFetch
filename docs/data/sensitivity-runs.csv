@@ -1,0 +1,3201 @@
+setting,method,seed,sigma,lag_slots,lag_ms,wtu,dca
+age1,Airtime-SRPT,0,0,12,48,0.55,0.5
+age1,Bundle-SRPT,0,0,12,48,0.6,0.525
+age1,Smith bundle-SRPT,0,0,12,48,0.65,0.55
+age1,Value-aware SEDF-SAF,0,0,12,48,0.63125,0.45625
+age1,WiFetch,0,0,12,48,0.70625,0.55625
+age2,Airtime-SRPT,0,0,25,100,0.625,0.55
+age2,Bundle-SRPT,0,0,25,100,0.575,0.525
+age2,Smith bundle-SRPT,0,0,25,100,0.575,0.525
+age2,Value-aware SEDF-SAF,0,0,25,100,0.65,0.475
+age2,WiFetch,0,0,25,100,0.63125,0.50625
+age5,Airtime-SRPT,0,0,62,248,0.59375,0.51875
+age5,Bundle-SRPT,0,0,62,248,0.54375,0.49375
+age5,Smith bundle-SRPT,0,0,62,248,0.54375,0.49375
+age5,Value-aware SEDF-SAF,0,0,62,248,0.65,0.475
+age5,WiFetch,0,0,62,248,0.6625,0.5125
+reference,Airtime-SRPT,0,0,0,0,0.68125,0.55625
+reference,Bundle-SRPT,0,0,0,0,0.68125,0.55625
+reference,Smith bundle-SRPT,0,0,0,0,0.63125,0.53125
+reference,Value-aware SEDF-SAF,0,0,0,0,0.65,0.475
+reference,WiFetch,0,0,0,0,0.7,0.55
+sigma05,Airtime-SRPT,0,0.05,0,0,0.675,0.55
+sigma05,Bundle-SRPT,0,0.05,0,0,0.675,0.55
+sigma05,Smith bundle-SRPT,0,0.05,0,0,0.575,0.5
+sigma05,Value-aware SEDF-SAF,0,0.05,0,0,0.575,0.45
+sigma05,WiFetch,0,0.05,0,0,0.68125,0.53125
+sigma10,Airtime-SRPT,0,0.1,0,0,0.675,0.55
+sigma10,Bundle-SRPT,0,0.1,0,0,0.675,0.55
+sigma10,Smith bundle-SRPT,0,0.1,0,0,0.575,0.5
+sigma10,Value-aware SEDF-SAF,0,0.1,0,0,0.5125,0.4125
+sigma10,WiFetch,0,0.1,0,0,0.60625,0.48125
+sigma15,Airtime-SRPT,0,0.15,0,0,0.65,0.55
+sigma15,Bundle-SRPT,0,0.15,0,0,0.65,0.55
+sigma15,Smith bundle-SRPT,0,0.15,0,0,0.575,0.5
+sigma15,Value-aware SEDF-SAF,0,0.15,0,0,0.50625,0.35625
+sigma15,WiFetch,0,0.15,0,0,0.50625,0.40625
+sigma20,Airtime-SRPT,0,0.2,0,0,0.525,0.475
+sigma20,Bundle-SRPT,0,0.2,0,0,0.525,0.475
+sigma20,Smith bundle-SRPT,0,0.2,0,0,0.475,0.45
+sigma20,Value-aware SEDF-SAF,0,0.2,0,0,0.4875,0.3875
+sigma20,WiFetch,0,0.2,0,0,0.53125,0.43125
+age1,Airtime-SRPT,1,0,12,48,0.7875,0.5625
+age1,Bundle-SRPT,1,0,12,48,0.7875,0.5625
+age1,Smith bundle-SRPT,1,0,12,48,0.7375,0.5375
+age1,Value-aware SEDF-SAF,1,0,12,48,0.73125,0.50625
+age1,WiFetch,1,0,12,48,0.7,0.525
+age2,Airtime-SRPT,1,0,25,100,0.7875,0.5625
+age2,Bundle-SRPT,1,0,25,100,0.7875,0.5625
+age2,Smith bundle-SRPT,1,0,25,100,0.6875,0.5125
+age2,Value-aware SEDF-SAF,1,0,25,100,0.73125,0.50625
+age2,WiFetch,1,0,25,100,0.6625,0.4875
+age5,Airtime-SRPT,1,0,62,248,0.75625,0.55625
+age5,Bundle-SRPT,1,0,62,248,0.75625,0.55625
+age5,Smith bundle-SRPT,1,0,62,248,0.75625,0.55625
+age5,Value-aware SEDF-SAF,1,0,62,248,0.68125,0.48125
+age5,WiFetch,1,0,62,248,0.625,0.475
+reference,Airtime-SRPT,1,0,0,0,0.7375,0.5375
+reference,Bundle-SRPT,1,0,0,0,0.7875,0.5625
+reference,Smith bundle-SRPT,1,0,0,0,0.7875,0.5625
+reference,Value-aware SEDF-SAF,1,0,0,0,0.73125,0.50625
+reference,WiFetch,1,0,0,0,0.6625,0.4875
+sigma05,Airtime-SRPT,1,0.05,0,0,0.75625,0.55625
+sigma05,Bundle-SRPT,1,0.05,0,0,0.75625,0.55625
+sigma05,Smith bundle-SRPT,1,0.05,0,0,0.75625,0.55625
+sigma05,Value-aware SEDF-SAF,1,0.05,0,0,0.74375,0.51875
+sigma05,WiFetch,1,0.05,0,0,0.63125,0.48125
+sigma10,Airtime-SRPT,1,0.1,0,0,0.73125,0.53125
+sigma10,Bundle-SRPT,1,0.1,0,0,0.68125,0.50625
+sigma10,Smith bundle-SRPT,1,0.1,0,0,0.73125,0.53125
+sigma10,Value-aware SEDF-SAF,1,0.1,0,0,0.6625,0.4625
+sigma10,WiFetch,1,0.1,0,0,0.65625,0.48125
+sigma15,Airtime-SRPT,1,0.15,0,0,0.73125,0.53125
+sigma15,Bundle-SRPT,1,0.15,0,0,0.73125,0.53125
+sigma15,Smith bundle-SRPT,1,0.15,0,0,0.73125,0.53125
+sigma15,Value-aware SEDF-SAF,1,0.15,0,0,0.6875,0.4875
+sigma15,WiFetch,1,0.15,0,0,0.65625,0.48125
+sigma20,Airtime-SRPT,1,0.2,0,0,0.68125,0.50625
+sigma20,Bundle-SRPT,1,0.2,0,0,0.73125,0.53125
+sigma20,Smith bundle-SRPT,1,0.2,0,0,0.68125,0.50625
+sigma20,Value-aware SEDF-SAF,1,0.2,0,0,0.69375,0.49375
+sigma20,WiFetch,1,0.2,0,0,0.60625,0.45625
+age1,Airtime-SRPT,2,0,12,48,0.6,0.475
+age1,Bundle-SRPT,2,0,12,48,0.6,0.475
+age1,Smith bundle-SRPT,2,0,12,48,0.6,0.475
+age1,Value-aware SEDF-SAF,2,0,12,48,0.45625,0.35625
+age1,WiFetch,2,0,12,48,0.50625,0.40625
+age2,Airtime-SRPT,2,0,25,100,0.58125,0.45625
+age2,Bundle-SRPT,2,0,25,100,0.53125,0.43125
+age2,Smith bundle-SRPT,2,0,25,100,0.58125,0.45625
+age2,Value-aware SEDF-SAF,2,0,25,100,0.50625,0.38125
+age2,WiFetch,2,0,25,100,0.4625,0.3875
+age5,Airtime-SRPT,2,0,62,248,0.58125,0.45625
+age5,Bundle-SRPT,2,0,62,248,0.53125,0.43125
+age5,Smith bundle-SRPT,2,0,62,248,0.53125,0.43125
+age5,Value-aware SEDF-SAF,2,0,62,248,0.50625,0.38125
+age5,WiFetch,2,0,62,248,0.50625,0.40625
+reference,Airtime-SRPT,2,0,0,0,0.6,0.475
+reference,Bundle-SRPT,2,0,0,0,0.6,0.475
+reference,Smith bundle-SRPT,2,0,0,0,0.6,0.475
+reference,Value-aware SEDF-SAF,2,0,0,0,0.45625,0.35625
+reference,WiFetch,2,0,0,0,0.51875,0.41875
+sigma05,Airtime-SRPT,2,0.05,0,0,0.55,0.425
+sigma05,Bundle-SRPT,2,0.05,0,0,0.55,0.425
+sigma05,Smith bundle-SRPT,2,0.05,0,0,0.55,0.425
+sigma05,Value-aware SEDF-SAF,2,0.05,0,0,0.50625,0.33125
+sigma05,WiFetch,2,0.05,0,0,0.525,0.425
+sigma10,Airtime-SRPT,2,0.1,0,0,0.55,0.425
+sigma10,Bundle-SRPT,2,0.1,0,0,0.55,0.425
+sigma10,Smith bundle-SRPT,2,0.1,0,0,0.55,0.425
+sigma10,Value-aware SEDF-SAF,2,0.1,0,0,0.45625,0.30625
+sigma10,WiFetch,2,0.1,0,0,0.5125,0.4125
+sigma15,Airtime-SRPT,2,0.15,0,0,0.55,0.425
+sigma15,Bundle-SRPT,2,0.15,0,0,0.55,0.425
+sigma15,Smith bundle-SRPT,2,0.15,0,0,0.55,0.425
+sigma15,Value-aware SEDF-SAF,2,0.15,0,0,0.50625,0.33125
+sigma15,WiFetch,2,0.15,0,0,0.50625,0.38125
+sigma20,Airtime-SRPT,2,0.2,0,0,0.55,0.425
+sigma20,Bundle-SRPT,2,0.2,0,0,0.55,0.425
+sigma20,Smith bundle-SRPT,2,0.2,0,0,0.55,0.425
+sigma20,Value-aware SEDF-SAF,2,0.2,0,0,0.50625,0.33125
+sigma20,WiFetch,2,0.2,0,0,0.5375,0.4125
+age1,Airtime-SRPT,3,0,12,48,0.73125,0.50625
+age1,Bundle-SRPT,3,0,12,48,0.73125,0.50625
+age1,Smith bundle-SRPT,3,0,12,48,0.78125,0.53125
+age1,Value-aware SEDF-SAF,3,0,12,48,0.7,0.45
+age1,WiFetch,3,0,12,48,0.725,0.5
+age2,Airtime-SRPT,3,0,25,100,0.73125,0.50625
+age2,Bundle-SRPT,3,0,25,100,0.73125,0.50625
+age2,Smith bundle-SRPT,3,0,25,100,0.78125,0.53125
+age2,Value-aware SEDF-SAF,3,0,25,100,0.7,0.45
+age2,WiFetch,3,0,25,100,0.7375,0.5125
+age5,Airtime-SRPT,3,0,62,248,0.73125,0.50625
+age5,Bundle-SRPT,3,0,62,248,0.73125,0.50625
+age5,Smith bundle-SRPT,3,0,62,248,0.78125,0.53125
+age5,Value-aware SEDF-SAF,3,0,62,248,0.61875,0.39375
+age5,WiFetch,3,0,62,248,0.725,0.5
+reference,Airtime-SRPT,3,0,0,0,0.7875,0.5375
+reference,Bundle-SRPT,3,0,0,0,0.7875,0.5375
+reference,Smith bundle-SRPT,3,0,0,0,0.7875,0.5375
+reference,Value-aware SEDF-SAF,3,0,0,0,0.725,0.475
+reference,WiFetch,3,0,0,0,0.7625,0.5125
+sigma05,Airtime-SRPT,3,0.05,0,0,0.7875,0.5375
+sigma05,Bundle-SRPT,3,0.05,0,0,0.7875,0.5375
+sigma05,Smith bundle-SRPT,3,0.05,0,0,0.7875,0.5375
+sigma05,Value-aware SEDF-SAF,3,0.05,0,0,0.725,0.475
+sigma05,WiFetch,3,0.05,0,0,0.8125,0.5375
+sigma10,Airtime-SRPT,3,0.1,0,0,0.73125,0.50625
+sigma10,Bundle-SRPT,3,0.1,0,0,0.73125,0.50625
+sigma10,Smith bundle-SRPT,3,0.1,0,0,0.73125,0.50625
+sigma10,Value-aware SEDF-SAF,3,0.1,0,0,0.7,0.45
+sigma10,WiFetch,3,0.1,0,0,0.78125,0.50625
+sigma15,Airtime-SRPT,3,0.15,0,0,0.73125,0.50625
+sigma15,Bundle-SRPT,3,0.15,0,0,0.73125,0.50625
+sigma15,Smith bundle-SRPT,3,0.15,0,0,0.83125,0.55625
+sigma15,Value-aware SEDF-SAF,3,0.15,0,0,0.7125,0.4375
+sigma15,WiFetch,3,0.15,0,0,0.6375,0.4375
+sigma20,Airtime-SRPT,3,0.2,0,0,0.73125,0.50625
+sigma20,Bundle-SRPT,3,0.2,0,0,0.78125,0.53125
+sigma20,Smith bundle-SRPT,3,0.2,0,0,0.78125,0.53125
+sigma20,Value-aware SEDF-SAF,3,0.2,0,0,0.65625,0.43125
+sigma20,WiFetch,3,0.2,0,0,0.5875,0.4125
+age1,Airtime-SRPT,4,0,12,48,0.3875,0.3125
+age1,Bundle-SRPT,4,0,12,48,0.4375,0.3375
+age1,Smith bundle-SRPT,4,0,12,48,0.4875,0.3625
+age1,Value-aware SEDF-SAF,4,0,12,48,0.4,0.275
+age1,WiFetch,4,0,12,48,0.5375,0.3875
+age2,Airtime-SRPT,4,0,25,100,0.4375,0.3375
+age2,Bundle-SRPT,4,0,25,100,0.4875,0.3625
+age2,Smith bundle-SRPT,4,0,25,100,0.4875,0.3625
+age2,Value-aware SEDF-SAF,4,0,25,100,0.4,0.275
+age2,WiFetch,4,0,25,100,0.5375,0.3875
+age5,Airtime-SRPT,4,0,62,248,0.4875,0.3625
+age5,Bundle-SRPT,4,0,62,248,0.4875,0.3625
+age5,Smith bundle-SRPT,4,0,62,248,0.4875,0.3625
+age5,Value-aware SEDF-SAF,4,0,62,248,0.475,0.325
+age5,WiFetch,4,0,62,248,0.5375,0.3875
+reference,Airtime-SRPT,4,0,0,0,0.4875,0.3625
+reference,Bundle-SRPT,4,0,0,0,0.4875,0.3625
+reference,Smith bundle-SRPT,4,0,0,0,0.4375,0.3375
+reference,Value-aware SEDF-SAF,4,0,0,0,0.4,0.275
+reference,WiFetch,4,0,0,0,0.5375,0.3875
+sigma05,Airtime-SRPT,4,0.05,0,0,0.4875,0.3625
+sigma05,Bundle-SRPT,4,0.05,0,0,0.4875,0.3625
+sigma05,Smith bundle-SRPT,4,0.05,0,0,0.4375,0.3375
+sigma05,Value-aware SEDF-SAF,4,0.05,0,0,0.45,0.3
+sigma05,WiFetch,4,0.05,0,0,0.53125,0.38125
+sigma10,Airtime-SRPT,4,0.1,0,0,0.46875,0.36875
+sigma10,Bundle-SRPT,4,0.1,0,0,0.51875,0.39375
+sigma10,Smith bundle-SRPT,4,0.1,0,0,0.44375,0.34375
+sigma10,Value-aware SEDF-SAF,4,0.1,0,0,0.45625,0.30625
+sigma10,WiFetch,4,0.1,0,0,0.5375,0.3875
+sigma15,Airtime-SRPT,4,0.15,0,0,0.4625,0.3625
+sigma15,Bundle-SRPT,4,0.15,0,0,0.5125,0.3875
+sigma15,Smith bundle-SRPT,4,0.15,0,0,0.5375,0.4125
+sigma15,Value-aware SEDF-SAF,4,0.15,0,0,0.41875,0.29375
+sigma15,WiFetch,4,0.15,0,0,0.5125,0.3625
+sigma20,Airtime-SRPT,4,0.2,0,0,0.4625,0.3625
+sigma20,Bundle-SRPT,4,0.2,0,0,0.5125,0.3875
+sigma20,Smith bundle-SRPT,4,0.2,0,0,0.5375,0.4125
+sigma20,Value-aware SEDF-SAF,4,0.2,0,0,0.4875,0.3375
+sigma20,WiFetch,4,0.2,0,0,0.5125,0.3625
+age1,Airtime-SRPT,5,0,12,48,0.39375,0.34375
+age1,Bundle-SRPT,5,0,12,48,0.39375,0.34375
+age1,Smith bundle-SRPT,5,0,12,48,0.39375,0.34375
+age1,Value-aware SEDF-SAF,5,0,12,48,0.58125,0.40625
+age1,WiFetch,5,0,12,48,0.55625,0.40625
+age2,Airtime-SRPT,5,0,25,100,0.38125,0.33125
+age2,Bundle-SRPT,5,0,25,100,0.38125,0.33125
+age2,Smith bundle-SRPT,5,0,25,100,0.38125,0.33125
+age2,Value-aware SEDF-SAF,5,0,25,100,0.58125,0.40625
+age2,WiFetch,5,0,25,100,0.65625,0.45625
+age5,Airtime-SRPT,5,0,62,248,0.41875,0.34375
+age5,Bundle-SRPT,5,0,62,248,0.41875,0.34375
+age5,Smith bundle-SRPT,5,0,62,248,0.46875,0.36875
+age5,Value-aware SEDF-SAF,5,0,62,248,0.61875,0.41875
+age5,WiFetch,5,0,62,248,0.65625,0.45625
+reference,Airtime-SRPT,5,0,0,0,0.38125,0.33125
+reference,Bundle-SRPT,5,0,0,0,0.38125,0.33125
+reference,Smith bundle-SRPT,5,0,0,0,0.38125,0.33125
+reference,Value-aware SEDF-SAF,5,0,0,0,0.53125,0.38125
+reference,WiFetch,5,0,0,0,0.55625,0.40625
+sigma05,Airtime-SRPT,5,0.05,0,0,0.38125,0.33125
+sigma05,Bundle-SRPT,5,0.05,0,0,0.38125,0.33125
+sigma05,Smith bundle-SRPT,5,0.05,0,0,0.38125,0.33125
+sigma05,Value-aware SEDF-SAF,5,0.05,0,0,0.53125,0.38125
+sigma05,WiFetch,5,0.05,0,0,0.45625,0.35625
+sigma10,Airtime-SRPT,5,0.1,0,0,0.39375,0.34375
+sigma10,Bundle-SRPT,5,0.1,0,0,0.39375,0.34375
+sigma10,Smith bundle-SRPT,5,0.1,0,0,0.39375,0.34375
+sigma10,Value-aware SEDF-SAF,5,0.1,0,0,0.53125,0.38125
+sigma10,WiFetch,5,0.1,0,0,0.53125,0.40625
+sigma15,Airtime-SRPT,5,0.15,0,0,0.39375,0.34375
+sigma15,Bundle-SRPT,5,0.15,0,0,0.39375,0.34375
+sigma15,Smith bundle-SRPT,5,0.15,0,0,0.39375,0.34375
+sigma15,Value-aware SEDF-SAF,5,0.15,0,0,0.53125,0.38125
+sigma15,WiFetch,5,0.15,0,0,0.54375,0.41875
+sigma20,Airtime-SRPT,5,0.2,0,0,0.45625,0.38125
+sigma20,Bundle-SRPT,5,0.2,0,0,0.45625,0.38125
+sigma20,Smith bundle-SRPT,5,0.2,0,0,0.38125,0.33125
+sigma20,Value-aware SEDF-SAF,5,0.2,0,0,0.55625,0.40625
+sigma20,WiFetch,5,0.2,0,0,0.56875,0.41875
+age1,Airtime-SRPT,6,0,12,48,0.4875,0.3625
+age1,Bundle-SRPT,6,0,12,48,0.5375,0.3875
+age1,Smith bundle-SRPT,6,0,12,48,0.5375,0.3875
+age1,Value-aware SEDF-SAF,6,0,12,48,0.6125,0.4125
+age1,WiFetch,6,0,12,48,0.64375,0.44375
+age2,Airtime-SRPT,6,0,25,100,0.56875,0.41875
+age2,Bundle-SRPT,6,0,25,100,0.56875,0.41875
+age2,Smith bundle-SRPT,6,0,25,100,0.56875,0.41875
+age2,Value-aware SEDF-SAF,6,0,25,100,0.61875,0.41875
+age2,WiFetch,6,0,25,100,0.64375,0.44375
+age5,Airtime-SRPT,6,0,62,248,0.5625,0.4125
+age5,Bundle-SRPT,6,0,62,248,0.5625,0.4125
+age5,Smith bundle-SRPT,6,0,62,248,0.6125,0.4375
+age5,Value-aware SEDF-SAF,6,0,62,248,0.6125,0.4125
+age5,WiFetch,6,0,62,248,0.59375,0.41875
+reference,Airtime-SRPT,6,0,0,0,0.56875,0.41875
+reference,Bundle-SRPT,6,0,0,0,0.61875,0.44375
+reference,Smith bundle-SRPT,6,0,0,0,0.56875,0.41875
+reference,Value-aware SEDF-SAF,6,0,0,0,0.61875,0.41875
+reference,WiFetch,6,0,0,0,0.5375,0.3875
+sigma05,Airtime-SRPT,6,0.05,0,0,0.56875,0.41875
+sigma05,Bundle-SRPT,6,0.05,0,0,0.56875,0.41875
+sigma05,Smith bundle-SRPT,6,0.05,0,0,0.56875,0.41875
+sigma05,Value-aware SEDF-SAF,6,0.05,0,0,0.64375,0.44375
+sigma05,WiFetch,6,0.05,0,0,0.5875,0.4125
+sigma10,Airtime-SRPT,6,0.1,0,0,0.55,0.425
+sigma10,Bundle-SRPT,6,0.1,0,0,0.6,0.45
+sigma10,Smith bundle-SRPT,6,0.1,0,0,0.6,0.45
+sigma10,Value-aware SEDF-SAF,6,0.1,0,0,0.58125,0.40625
+sigma10,WiFetch,6,0.1,0,0,0.625,0.45
+sigma15,Airtime-SRPT,6,0.15,0,0,0.55,0.425
+sigma15,Bundle-SRPT,6,0.15,0,0,0.6,0.45
+sigma15,Smith bundle-SRPT,6,0.15,0,0,0.6,0.45
+sigma15,Value-aware SEDF-SAF,6,0.15,0,0,0.58125,0.40625
+sigma15,WiFetch,6,0.15,0,0,0.5625,0.4125
+sigma20,Airtime-SRPT,6,0.2,0,0,0.55,0.425
+sigma20,Bundle-SRPT,6,0.2,0,0,0.6,0.45
+sigma20,Smith bundle-SRPT,6,0.2,0,0,0.6,0.45
+sigma20,Value-aware SEDF-SAF,6,0.2,0,0,0.58125,0.40625
+sigma20,WiFetch,6,0.2,0,0,0.6375,0.4625
+age1,Airtime-SRPT,7,0,12,48,0.3625,0.2875
+age1,Bundle-SRPT,7,0,12,48,0.3625,0.2875
+age1,Smith bundle-SRPT,7,0,12,48,0.4125,0.3125
+age1,Value-aware SEDF-SAF,7,0,12,48,0.41875,0.26875
+age1,WiFetch,7,0,12,48,0.4125,0.3125
+age2,Airtime-SRPT,7,0,25,100,0.35625,0.28125
+age2,Bundle-SRPT,7,0,25,100,0.35625,0.28125
+age2,Smith bundle-SRPT,7,0,25,100,0.40625,0.30625
+age2,Value-aware SEDF-SAF,7,0,25,100,0.41875,0.26875
+age2,WiFetch,7,0,25,100,0.45,0.325
+age5,Airtime-SRPT,7,0,62,248,0.3125,0.2625
+age5,Bundle-SRPT,7,0,62,248,0.3625,0.2875
+age5,Smith bundle-SRPT,7,0,62,248,0.4125,0.3125
+age5,Value-aware SEDF-SAF,7,0,62,248,0.41875,0.26875
+age5,WiFetch,7,0,62,248,0.41875,0.29375
+reference,Airtime-SRPT,7,0,0,0,0.4125,0.3125
+reference,Bundle-SRPT,7,0,0,0,0.4125,0.3125
+reference,Smith bundle-SRPT,7,0,0,0,0.4125,0.3125
+reference,Value-aware SEDF-SAF,7,0,0,0,0.41875,0.26875
+reference,WiFetch,7,0,0,0,0.425,0.325
+sigma05,Airtime-SRPT,7,0.05,0,0,0.43125,0.33125
+sigma05,Bundle-SRPT,7,0.05,0,0,0.43125,0.33125
+sigma05,Smith bundle-SRPT,7,0.05,0,0,0.43125,0.33125
+sigma05,Value-aware SEDF-SAF,7,0.05,0,0,0.44375,0.29375
+sigma05,WiFetch,7,0.05,0,0,0.3875,0.2875
+sigma10,Airtime-SRPT,7,0.1,0,0,0.43125,0.33125
+sigma10,Bundle-SRPT,7,0.1,0,0,0.43125,0.33125
+sigma10,Smith bundle-SRPT,7,0.1,0,0,0.43125,0.33125
+sigma10,Value-aware SEDF-SAF,7,0.1,0,0,0.44375,0.29375
+sigma10,WiFetch,7,0.1,0,0,0.36875,0.26875
+sigma15,Airtime-SRPT,7,0.15,0,0,0.41875,0.31875
+sigma15,Bundle-SRPT,7,0.15,0,0,0.41875,0.31875
+sigma15,Smith bundle-SRPT,7,0.15,0,0,0.41875,0.31875
+sigma15,Value-aware SEDF-SAF,7,0.15,0,0,0.44375,0.29375
+sigma15,WiFetch,7,0.15,0,0,0.3875,0.2875
+sigma20,Airtime-SRPT,7,0.2,0,0,0.35625,0.28125
+sigma20,Bundle-SRPT,7,0.2,0,0,0.35625,0.28125
+sigma20,Smith bundle-SRPT,7,0.2,0,0,0.35625,0.28125
+sigma20,Value-aware SEDF-SAF,7,0.2,0,0,0.45,0.3
+sigma20,WiFetch,7,0.2,0,0,0.33125,0.25625
+age1,Airtime-SRPT,8,0,12,48,0.45,0.375
+age1,Bundle-SRPT,8,0,12,48,0.45,0.375
+age1,Smith bundle-SRPT,8,0,12,48,0.5,0.4
+age1,Value-aware SEDF-SAF,8,0,12,48,0.6,0.4
+age1,WiFetch,8,0,12,48,0.61875,0.41875
+age2,Airtime-SRPT,8,0,25,100,0.44375,0.36875
+age2,Bundle-SRPT,8,0,25,100,0.44375,0.36875
+age2,Smith bundle-SRPT,8,0,25,100,0.49375,0.39375
+age2,Value-aware SEDF-SAF,8,0,25,100,0.575,0.375
+age2,WiFetch,8,0,25,100,0.625,0.425
+age5,Airtime-SRPT,8,0,62,248,0.425,0.35
+age5,Bundle-SRPT,8,0,62,248,0.425,0.35
+age5,Smith bundle-SRPT,8,0,62,248,0.425,0.35
+age5,Value-aware SEDF-SAF,8,0,62,248,0.6,0.4
+age5,WiFetch,8,0,62,248,0.56875,0.39375
+reference,Airtime-SRPT,8,0,0,0,0.49375,0.39375
+reference,Bundle-SRPT,8,0,0,0,0.49375,0.39375
+reference,Smith bundle-SRPT,8,0,0,0,0.49375,0.39375
+reference,Value-aware SEDF-SAF,8,0,0,0,0.575,0.375
+reference,WiFetch,8,0,0,0,0.61875,0.41875
+sigma05,Airtime-SRPT,8,0.05,0,0,0.46875,0.39375
+sigma05,Bundle-SRPT,8,0.05,0,0,0.46875,0.39375
+sigma05,Smith bundle-SRPT,8,0.05,0,0,0.46875,0.39375
+sigma05,Value-aware SEDF-SAF,8,0.05,0,0,0.6,0.4
+sigma05,WiFetch,8,0.05,0,0,0.61875,0.41875
+sigma10,Airtime-SRPT,8,0.1,0,0,0.46875,0.39375
+sigma10,Bundle-SRPT,8,0.1,0,0,0.46875,0.39375
+sigma10,Smith bundle-SRPT,8,0.1,0,0,0.46875,0.39375
+sigma10,Value-aware SEDF-SAF,8,0.1,0,0,0.6,0.425
+sigma10,WiFetch,8,0.1,0,0,0.55625,0.38125
+sigma15,Airtime-SRPT,8,0.15,0,0,0.5,0.4
+sigma15,Bundle-SRPT,8,0.15,0,0,0.5,0.4
+sigma15,Smith bundle-SRPT,8,0.15,0,0,0.5,0.4
+sigma15,Value-aware SEDF-SAF,8,0.15,0,0,0.6,0.425
+sigma15,WiFetch,8,0.15,0,0,0.58125,0.40625
+sigma20,Airtime-SRPT,8,0.2,0,0,0.31875,0.31875
+sigma20,Bundle-SRPT,8,0.2,0,0,0.36875,0.34375
+sigma20,Smith bundle-SRPT,8,0.2,0,0,0.36875,0.34375
+sigma20,Value-aware SEDF-SAF,8,0.2,0,0,0.54375,0.39375
+sigma20,WiFetch,8,0.2,0,0,0.5,0.35
+age1,Airtime-SRPT,9,0,12,48,0.38125,0.33125
+age1,Bundle-SRPT,9,0,12,48,0.38125,0.33125
+age1,Smith bundle-SRPT,9,0,12,48,0.43125,0.35625
+age1,Value-aware SEDF-SAF,9,0,12,48,0.43125,0.30625
+age1,WiFetch,9,0,12,48,0.46875,0.36875
+age2,Airtime-SRPT,9,0,25,100,0.4,0.35
+age2,Bundle-SRPT,9,0,25,100,0.45,0.375
+age2,Smith bundle-SRPT,9,0,25,100,0.4,0.35
+age2,Value-aware SEDF-SAF,9,0,25,100,0.425,0.3
+age2,WiFetch,9,0,25,100,0.4125,0.3375
+age5,Airtime-SRPT,9,0,62,248,0.45625,0.38125
+age5,Bundle-SRPT,9,0,62,248,0.45625,0.38125
+age5,Smith bundle-SRPT,9,0,62,248,0.45625,0.38125
+age5,Value-aware SEDF-SAF,9,0,62,248,0.425,0.3
+age5,WiFetch,9,0,62,248,0.44375,0.36875
+reference,Airtime-SRPT,9,0,0,0,0.375,0.325
+reference,Bundle-SRPT,9,0,0,0,0.375,0.325
+reference,Smith bundle-SRPT,9,0,0,0,0.375,0.325
+reference,Value-aware SEDF-SAF,9,0,0,0,0.45,0.325
+reference,WiFetch,9,0,0,0,0.4625,0.3625
+sigma05,Airtime-SRPT,9,0.05,0,0,0.3875,0.3375
+sigma05,Bundle-SRPT,9,0.05,0,0,0.4375,0.3625
+sigma05,Smith bundle-SRPT,9,0.05,0,0,0.4375,0.3625
+sigma05,Value-aware SEDF-SAF,9,0.05,0,0,0.44375,0.34375
+sigma05,WiFetch,9,0.05,0,0,0.425,0.35
+sigma10,Airtime-SRPT,9,0.1,0,0,0.41875,0.36875
+sigma10,Bundle-SRPT,9,0.1,0,0,0.41875,0.36875
+sigma10,Smith bundle-SRPT,9,0.1,0,0,0.46875,0.39375
+sigma10,Value-aware SEDF-SAF,9,0.1,0,0,0.41875,0.31875
+sigma10,WiFetch,9,0.1,0,0,0.45625,0.38125
+sigma15,Airtime-SRPT,9,0.15,0,0,0.54375,0.44375
+sigma15,Bundle-SRPT,9,0.15,0,0,0.49375,0.41875
+sigma15,Smith bundle-SRPT,9,0.15,0,0,0.4875,0.4125
+sigma15,Value-aware SEDF-SAF,9,0.15,0,0,0.4875,0.3625
+sigma15,WiFetch,9,0.15,0,0,0.39375,0.34375
+sigma20,Airtime-SRPT,9,0.2,0,0,0.5375,0.4375
+sigma20,Bundle-SRPT,9,0.2,0,0,0.5375,0.4375
+sigma20,Smith bundle-SRPT,9,0.2,0,0,0.50625,0.40625
+sigma20,Value-aware SEDF-SAF,9,0.2,0,0,0.45625,0.33125
+sigma20,WiFetch,9,0.2,0,0,0.3625,0.3125
+age1,Airtime-SRPT,10,0,12,48,0.51875,0.41875
+age1,Bundle-SRPT,10,0,12,48,0.56875,0.44375
+age1,Smith bundle-SRPT,10,0,12,48,0.54375,0.41875
+age1,Value-aware SEDF-SAF,10,0,12,48,0.65625,0.43125
+age1,WiFetch,10,0,12,48,0.7375,0.5375
+age2,Airtime-SRPT,10,0,25,100,0.5,0.4
+age2,Bundle-SRPT,10,0,25,100,0.55,0.425
+age2,Smith bundle-SRPT,10,0,25,100,0.575,0.45
+age2,Value-aware SEDF-SAF,10,0,25,100,0.65625,0.43125
+age2,WiFetch,10,0,25,100,0.73125,0.53125
+age5,Airtime-SRPT,10,0,62,248,0.55,0.425
+age5,Bundle-SRPT,10,0,62,248,0.56875,0.44375
+age5,Smith bundle-SRPT,10,0,62,248,0.575,0.45
+age5,Value-aware SEDF-SAF,10,0,62,248,0.60625,0.40625
+age5,WiFetch,10,0,62,248,0.68125,0.50625
+reference,Airtime-SRPT,10,0,0,0,0.54375,0.41875
+reference,Bundle-SRPT,10,0,0,0,0.575,0.45
+reference,Smith bundle-SRPT,10,0,0,0,0.64375,0.46875
+reference,Value-aware SEDF-SAF,10,0,0,0,0.65625,0.43125
+reference,WiFetch,10,0,0,0,0.68125,0.50625
+sigma05,Airtime-SRPT,10,0.05,0,0,0.54375,0.41875
+sigma05,Bundle-SRPT,10,0.05,0,0,0.55,0.425
+sigma05,Smith bundle-SRPT,10,0.05,0,0,0.6,0.45
+sigma05,Value-aware SEDF-SAF,10,0.05,0,0,0.6125,0.4125
+sigma05,WiFetch,10,0.05,0,0,0.73125,0.53125
+sigma10,Airtime-SRPT,10,0.1,0,0,0.54375,0.41875
+sigma10,Bundle-SRPT,10,0.1,0,0,0.55,0.425
+sigma10,Smith bundle-SRPT,10,0.1,0,0,0.64375,0.46875
+sigma10,Value-aware SEDF-SAF,10,0.1,0,0,0.6625,0.4375
+sigma10,WiFetch,10,0.1,0,0,0.73125,0.53125
+sigma15,Airtime-SRPT,10,0.15,0,0,0.54375,0.41875
+sigma15,Bundle-SRPT,10,0.15,0,0,0.55,0.425
+sigma15,Smith bundle-SRPT,10,0.15,0,0,0.59375,0.44375
+sigma15,Value-aware SEDF-SAF,10,0.15,0,0,0.6625,0.4375
+sigma15,WiFetch,10,0.15,0,0,0.68125,0.50625
+sigma20,Airtime-SRPT,10,0.2,0,0,0.61875,0.46875
+sigma20,Bundle-SRPT,10,0.2,0,0,0.61875,0.46875
+sigma20,Smith bundle-SRPT,10,0.2,0,0,0.66875,0.49375
+sigma20,Value-aware SEDF-SAF,10,0.2,0,0,0.75625,0.53125
+sigma20,WiFetch,10,0.2,0,0,0.68125,0.50625
+age1,Airtime-SRPT,11,0,12,48,0.43125,0.33125
+age1,Bundle-SRPT,11,0,12,48,0.43125,0.33125
+age1,Smith bundle-SRPT,11,0,12,48,0.38125,0.30625
+age1,Value-aware SEDF-SAF,11,0,12,48,0.45,0.3
+age1,WiFetch,11,0,12,48,0.5,0.375
+age2,Airtime-SRPT,11,0,25,100,0.425,0.325
+age2,Bundle-SRPT,11,0,25,100,0.425,0.325
+age2,Smith bundle-SRPT,11,0,25,100,0.425,0.325
+age2,Value-aware SEDF-SAF,11,0,25,100,0.44375,0.29375
+age2,WiFetch,11,0,25,100,0.5,0.375
+age5,Airtime-SRPT,11,0,62,248,0.45625,0.35625
+age5,Bundle-SRPT,11,0,62,248,0.40625,0.33125
+age5,Smith bundle-SRPT,11,0,62,248,0.45625,0.35625
+age5,Value-aware SEDF-SAF,11,0,62,248,0.45,0.3
+age5,WiFetch,11,0,62,248,0.54375,0.39375
+reference,Airtime-SRPT,11,0,0,0,0.45,0.35
+reference,Bundle-SRPT,11,0,0,0,0.45,0.35
+reference,Smith bundle-SRPT,11,0,0,0,0.4,0.325
+reference,Value-aware SEDF-SAF,11,0,0,0,0.44375,0.29375
+reference,WiFetch,11,0,0,0,0.5125,0.3875
+sigma05,Airtime-SRPT,11,0.05,0,0,0.45,0.35
+sigma05,Bundle-SRPT,11,0.05,0,0,0.45,0.35
+sigma05,Smith bundle-SRPT,11,0.05,0,0,0.4,0.325
+sigma05,Value-aware SEDF-SAF,11,0.05,0,0,0.44375,0.29375
+sigma05,WiFetch,11,0.05,0,0,0.55,0.4
+sigma10,Airtime-SRPT,11,0.1,0,0,0.45625,0.35625
+sigma10,Bundle-SRPT,11,0.1,0,0,0.45625,0.35625
+sigma10,Smith bundle-SRPT,11,0.1,0,0,0.40625,0.33125
+sigma10,Value-aware SEDF-SAF,11,0.1,0,0,0.475,0.325
+sigma10,WiFetch,11,0.1,0,0,0.575,0.425
+sigma15,Airtime-SRPT,11,0.15,0,0,0.46875,0.36875
+sigma15,Bundle-SRPT,11,0.15,0,0,0.46875,0.36875
+sigma15,Smith bundle-SRPT,11,0.15,0,0,0.41875,0.34375
+sigma15,Value-aware SEDF-SAF,11,0.15,0,0,0.51875,0.36875
+sigma15,WiFetch,11,0.15,0,0,0.5875,0.4375
+sigma20,Airtime-SRPT,11,0.2,0,0,0.51875,0.39375
+sigma20,Bundle-SRPT,11,0.2,0,0,0.51875,0.39375
+sigma20,Smith bundle-SRPT,11,0.2,0,0,0.46875,0.36875
+sigma20,Value-aware SEDF-SAF,11,0.2,0,0,0.5375,0.3875
+sigma20,WiFetch,11,0.2,0,0,0.56875,0.41875
+age1,Airtime-SRPT,12,0,12,48,0.51875,0.41875
+age1,Bundle-SRPT,12,0,12,48,0.51875,0.41875
+age1,Smith bundle-SRPT,12,0,12,48,0.525,0.425
+age1,Value-aware SEDF-SAF,12,0,12,48,0.5875,0.4375
+age1,WiFetch,12,0,12,48,0.59375,0.44375
+age2,Airtime-SRPT,12,0,25,100,0.51875,0.41875
+age2,Bundle-SRPT,12,0,25,100,0.51875,0.41875
+age2,Smith bundle-SRPT,12,0,25,100,0.625,0.475
+age2,Value-aware SEDF-SAF,12,0,25,100,0.5875,0.4375
+age2,WiFetch,12,0,25,100,0.59375,0.44375
+age5,Airtime-SRPT,12,0,62,248,0.51875,0.41875
+age5,Bundle-SRPT,12,0,62,248,0.56875,0.44375
+age5,Smith bundle-SRPT,12,0,62,248,0.66875,0.49375
+age5,Value-aware SEDF-SAF,12,0,62,248,0.5875,0.4375
+age5,WiFetch,12,0,62,248,0.54375,0.41875
+reference,Airtime-SRPT,12,0,0,0,0.525,0.425
+reference,Bundle-SRPT,12,0,0,0,0.51875,0.41875
+reference,Smith bundle-SRPT,12,0,0,0,0.625,0.475
+reference,Value-aware SEDF-SAF,12,0,0,0,0.5125,0.3875
+reference,WiFetch,12,0,0,0,0.61875,0.46875
+sigma05,Airtime-SRPT,12,0.05,0,0,0.525,0.425
+sigma05,Bundle-SRPT,12,0.05,0,0,0.51875,0.41875
+sigma05,Smith bundle-SRPT,12,0.05,0,0,0.625,0.475
+sigma05,Value-aware SEDF-SAF,12,0.05,0,0,0.5125,0.3875
+sigma05,WiFetch,12,0.05,0,0,0.4625,0.3875
+sigma10,Airtime-SRPT,12,0.1,0,0,0.53125,0.43125
+sigma10,Bundle-SRPT,12,0.1,0,0,0.63125,0.48125
+sigma10,Smith bundle-SRPT,12,0.1,0,0,0.58125,0.45625
+sigma10,Value-aware SEDF-SAF,12,0.1,0,0,0.65625,0.45625
+sigma10,WiFetch,12,0.1,0,0,0.6375,0.4875
+sigma15,Airtime-SRPT,12,0.15,0,0,0.53125,0.43125
+sigma15,Bundle-SRPT,12,0.15,0,0,0.63125,0.48125
+sigma15,Smith bundle-SRPT,12,0.15,0,0,0.53125,0.43125
+sigma15,Value-aware SEDF-SAF,12,0.15,0,0,0.60625,0.43125
+sigma15,WiFetch,12,0.15,0,0,0.6375,0.4875
+sigma20,Airtime-SRPT,12,0.2,0,0,0.53125,0.43125
+sigma20,Bundle-SRPT,12,0.2,0,0,0.63125,0.48125
+sigma20,Smith bundle-SRPT,12,0.2,0,0,0.53125,0.43125
+sigma20,Value-aware SEDF-SAF,12,0.2,0,0,0.60625,0.43125
+sigma20,WiFetch,12,0.2,0,0,0.6375,0.4875
+age1,Airtime-SRPT,13,0,12,48,0.3375,0.3375
+age1,Bundle-SRPT,13,0,12,48,0.34375,0.34375
+age1,Smith bundle-SRPT,13,0,12,48,0.35625,0.35625
+age1,Value-aware SEDF-SAF,13,0,12,48,0.41875,0.34375
+age1,WiFetch,13,0,12,48,0.5,0.425
+age2,Airtime-SRPT,13,0,25,100,0.33125,0.33125
+age2,Bundle-SRPT,13,0,25,100,0.35,0.35
+age2,Smith bundle-SRPT,13,0,25,100,0.325,0.325
+age2,Value-aware SEDF-SAF,13,0,25,100,0.41875,0.34375
+age2,WiFetch,13,0,25,100,0.53125,0.43125
+age5,Airtime-SRPT,13,0,62,248,0.31875,0.31875
+age5,Bundle-SRPT,13,0,62,248,0.325,0.325
+age5,Smith bundle-SRPT,13,0,62,248,0.3,0.3
+age5,Value-aware SEDF-SAF,13,0,62,248,0.39375,0.31875
+age5,WiFetch,13,0,62,248,0.54375,0.44375
+reference,Airtime-SRPT,13,0,0,0,0.34375,0.34375
+reference,Bundle-SRPT,13,0,0,0,0.34375,0.34375
+reference,Smith bundle-SRPT,13,0,0,0,0.34375,0.34375
+reference,Value-aware SEDF-SAF,13,0,0,0,0.39375,0.31875
+reference,WiFetch,13,0,0,0,0.525,0.425
+sigma05,Airtime-SRPT,13,0.05,0,0,0.35,0.35
+sigma05,Bundle-SRPT,13,0.05,0,0,0.3375,0.3375
+sigma05,Smith bundle-SRPT,13,0.05,0,0,0.3375,0.3375
+sigma05,Value-aware SEDF-SAF,13,0.05,0,0,0.39375,0.31875
+sigma05,WiFetch,13,0.05,0,0,0.525,0.425
+sigma10,Airtime-SRPT,13,0.1,0,0,0.29375,0.29375
+sigma10,Bundle-SRPT,13,0.1,0,0,0.2875,0.2875
+sigma10,Smith bundle-SRPT,13,0.1,0,0,0.26875,0.26875
+sigma10,Value-aware SEDF-SAF,13,0.1,0,0,0.44375,0.34375
+sigma10,WiFetch,13,0.1,0,0,0.48125,0.38125
+sigma15,Airtime-SRPT,13,0.15,0,0,0.29375,0.29375
+sigma15,Bundle-SRPT,13,0.15,0,0,0.2875,0.2875
+sigma15,Smith bundle-SRPT,13,0.15,0,0,0.31875,0.29375
+sigma15,Value-aware SEDF-SAF,13,0.15,0,0,0.35625,0.25625
+sigma15,WiFetch,13,0.15,0,0,0.45,0.35
+sigma20,Airtime-SRPT,13,0.2,0,0,0.275,0.275
+sigma20,Bundle-SRPT,13,0.2,0,0,0.275,0.275
+sigma20,Smith bundle-SRPT,13,0.2,0,0,0.3125,0.2875
+sigma20,Value-aware SEDF-SAF,13,0.2,0,0,0.43125,0.33125
+sigma20,WiFetch,13,0.2,0,0,0.475,0.375
+age1,Airtime-SRPT,14,0,12,48,0.26875,0.24375
+age1,Bundle-SRPT,14,0,12,48,0.26875,0.24375
+age1,Smith bundle-SRPT,14,0,12,48,0.26875,0.24375
+age1,Value-aware SEDF-SAF,14,0,12,48,0.55,0.35
+age1,WiFetch,14,0,12,48,0.5,0.35
+age2,Airtime-SRPT,14,0,25,100,0.29375,0.26875
+age2,Bundle-SRPT,14,0,25,100,0.29375,0.26875
+age2,Smith bundle-SRPT,14,0,25,100,0.29375,0.26875
+age2,Value-aware SEDF-SAF,14,0,25,100,0.5,0.325
+age2,WiFetch,14,0,25,100,0.4875,0.3625
+age5,Airtime-SRPT,14,0,62,248,0.24375,0.24375
+age5,Bundle-SRPT,14,0,62,248,0.24375,0.24375
+age5,Smith bundle-SRPT,14,0,62,248,0.24375,0.24375
+age5,Value-aware SEDF-SAF,14,0,62,248,0.5,0.325
+age5,WiFetch,14,0,62,248,0.45,0.325
+reference,Airtime-SRPT,14,0,0,0,0.26875,0.24375
+reference,Bundle-SRPT,14,0,0,0,0.26875,0.24375
+reference,Smith bundle-SRPT,14,0,0,0,0.26875,0.24375
+reference,Value-aware SEDF-SAF,14,0,0,0,0.55,0.35
+reference,WiFetch,14,0,0,0,0.5125,0.3625
+sigma05,Airtime-SRPT,14,0.05,0,0,0.26875,0.24375
+sigma05,Bundle-SRPT,14,0.05,0,0,0.26875,0.24375
+sigma05,Smith bundle-SRPT,14,0.05,0,0,0.26875,0.24375
+sigma05,Value-aware SEDF-SAF,14,0.05,0,0,0.575,0.35
+sigma05,WiFetch,14,0.05,0,0,0.4875,0.3375
+sigma10,Airtime-SRPT,14,0.1,0,0,0.29375,0.26875
+sigma10,Bundle-SRPT,14,0.1,0,0,0.29375,0.26875
+sigma10,Smith bundle-SRPT,14,0.1,0,0,0.29375,0.26875
+sigma10,Value-aware SEDF-SAF,14,0.1,0,0,0.6125,0.3875
+sigma10,WiFetch,14,0.1,0,0,0.5375,0.3875
+sigma15,Airtime-SRPT,14,0.15,0,0,0.34375,0.29375
+sigma15,Bundle-SRPT,14,0.15,0,0,0.34375,0.29375
+sigma15,Smith bundle-SRPT,14,0.15,0,0,0.34375,0.29375
+sigma15,Value-aware SEDF-SAF,14,0.15,0,0,0.54375,0.34375
+sigma15,WiFetch,14,0.15,0,0,0.5375,0.3875
+sigma20,Airtime-SRPT,14,0.2,0,0,0.34375,0.29375
+sigma20,Bundle-SRPT,14,0.2,0,0,0.34375,0.29375
+sigma20,Smith bundle-SRPT,14,0.2,0,0,0.34375,0.29375
+sigma20,Value-aware SEDF-SAF,14,0.2,0,0,0.51875,0.31875
+sigma20,WiFetch,14,0.2,0,0,0.5375,0.3875
+age1,Airtime-SRPT,15,0,12,48,0.425,0.375
+age1,Bundle-SRPT,15,0,12,48,0.425,0.375
+age1,Smith bundle-SRPT,15,0,12,48,0.375,0.35
+age1,Value-aware SEDF-SAF,15,0,12,48,0.49375,0.36875
+age1,WiFetch,15,0,12,48,0.5,0.4
+age2,Airtime-SRPT,15,0,25,100,0.3875,0.3375
+age2,Bundle-SRPT,15,0,25,100,0.3875,0.3375
+age2,Smith bundle-SRPT,15,0,25,100,0.3375,0.3125
+age2,Value-aware SEDF-SAF,15,0,25,100,0.38125,0.28125
+age2,WiFetch,15,0,25,100,0.475,0.375
+age5,Airtime-SRPT,15,0,62,248,0.375,0.325
+age5,Bundle-SRPT,15,0,62,248,0.375,0.325
+age5,Smith bundle-SRPT,15,0,62,248,0.35,0.325
+age5,Value-aware SEDF-SAF,15,0,62,248,0.39375,0.29375
+age5,WiFetch,15,0,62,248,0.45,0.35
+reference,Airtime-SRPT,15,0,0,0,0.3875,0.3375
+reference,Bundle-SRPT,15,0,0,0,0.3875,0.3375
+reference,Smith bundle-SRPT,15,0,0,0,0.3375,0.3125
+reference,Value-aware SEDF-SAF,15,0,0,0,0.38125,0.28125
+reference,WiFetch,15,0,0,0,0.55,0.425
+sigma05,Airtime-SRPT,15,0.05,0,0,0.4125,0.3625
+sigma05,Bundle-SRPT,15,0.05,0,0,0.4125,0.3625
+sigma05,Smith bundle-SRPT,15,0.05,0,0,0.3625,0.3375
+sigma05,Value-aware SEDF-SAF,15,0.05,0,0,0.44375,0.31875
+sigma05,WiFetch,15,0.05,0,0,0.5375,0.4125
+sigma10,Airtime-SRPT,15,0.1,0,0,0.4125,0.3625
+sigma10,Bundle-SRPT,15,0.1,0,0,0.4125,0.3625
+sigma10,Smith bundle-SRPT,15,0.1,0,0,0.3625,0.3375
+sigma10,Value-aware SEDF-SAF,15,0.1,0,0,0.54375,0.39375
+sigma10,WiFetch,15,0.1,0,0,0.49375,0.36875
+sigma15,Airtime-SRPT,15,0.15,0,0,0.4125,0.3625
+sigma15,Bundle-SRPT,15,0.15,0,0,0.4125,0.3625
+sigma15,Smith bundle-SRPT,15,0.15,0,0,0.3625,0.3375
+sigma15,Value-aware SEDF-SAF,15,0.15,0,0,0.475,0.35
+sigma15,WiFetch,15,0.15,0,0,0.5125,0.3875
+sigma20,Airtime-SRPT,15,0.2,0,0,0.4625,0.3875
+sigma20,Bundle-SRPT,15,0.2,0,0,0.4625,0.3875
+sigma20,Smith bundle-SRPT,15,0.2,0,0,0.4125,0.3625
+sigma20,Value-aware SEDF-SAF,15,0.2,0,0,0.4875,0.3625
+sigma20,WiFetch,15,0.2,0,0,0.4625,0.3375
+age1,Airtime-SRPT,16,0,12,48,0.41875,0.34375
+age1,Bundle-SRPT,16,0,12,48,0.41875,0.34375
+age1,Smith bundle-SRPT,16,0,12,48,0.36875,0.31875
+age1,Value-aware SEDF-SAF,16,0,12,48,0.44375,0.34375
+age1,WiFetch,16,0,12,48,0.325,0.275
+age2,Airtime-SRPT,16,0,25,100,0.39375,0.31875
+age2,Bundle-SRPT,16,0,25,100,0.39375,0.31875
+age2,Smith bundle-SRPT,16,0,25,100,0.39375,0.31875
+age2,Value-aware SEDF-SAF,16,0,25,100,0.41875,0.31875
+age2,WiFetch,16,0,25,100,0.31875,0.26875
+age5,Airtime-SRPT,16,0,62,248,0.36875,0.29375
+age5,Bundle-SRPT,16,0,62,248,0.36875,0.29375
+age5,Smith bundle-SRPT,16,0,62,248,0.36875,0.29375
+age5,Value-aware SEDF-SAF,16,0,62,248,0.39375,0.29375
+age5,WiFetch,16,0,62,248,0.35,0.3
+reference,Airtime-SRPT,16,0,0,0,0.41875,0.34375
+reference,Bundle-SRPT,16,0,0,0,0.41875,0.34375
+reference,Smith bundle-SRPT,16,0,0,0,0.41875,0.34375
+reference,Value-aware SEDF-SAF,16,0,0,0,0.44375,0.34375
+reference,WiFetch,16,0,0,0,0.325,0.275
+sigma05,Airtime-SRPT,16,0.05,0,0,0.41875,0.34375
+sigma05,Bundle-SRPT,16,0.05,0,0,0.41875,0.34375
+sigma05,Smith bundle-SRPT,16,0.05,0,0,0.41875,0.34375
+sigma05,Value-aware SEDF-SAF,16,0.05,0,0,0.44375,0.34375
+sigma05,WiFetch,16,0.05,0,0,0.3,0.25
+sigma10,Airtime-SRPT,16,0.1,0,0,0.39375,0.31875
+sigma10,Bundle-SRPT,16,0.1,0,0,0.39375,0.31875
+sigma10,Smith bundle-SRPT,16,0.1,0,0,0.39375,0.31875
+sigma10,Value-aware SEDF-SAF,16,0.1,0,0,0.44375,0.34375
+sigma10,WiFetch,16,0.1,0,0,0.34375,0.29375
+sigma15,Airtime-SRPT,16,0.15,0,0,0.39375,0.31875
+sigma15,Bundle-SRPT,16,0.15,0,0,0.39375,0.31875
+sigma15,Smith bundle-SRPT,16,0.15,0,0,0.39375,0.31875
+sigma15,Value-aware SEDF-SAF,16,0.15,0,0,0.44375,0.34375
+sigma15,WiFetch,16,0.15,0,0,0.275,0.25
+sigma20,Airtime-SRPT,16,0.2,0,0,0.3625,0.2875
+sigma20,Bundle-SRPT,16,0.2,0,0,0.3625,0.2875
+sigma20,Smith bundle-SRPT,16,0.2,0,0,0.3625,0.2875
+sigma20,Value-aware SEDF-SAF,16,0.2,0,0,0.4125,0.3125
+sigma20,WiFetch,16,0.2,0,0,0.4125,0.3125
+age1,Airtime-SRPT,17,0,12,48,0.45625,0.35625
+age1,Bundle-SRPT,17,0,12,48,0.45625,0.35625
+age1,Smith bundle-SRPT,17,0,12,48,0.45625,0.35625
+age1,Value-aware SEDF-SAF,17,0,12,48,0.65625,0.43125
+age1,WiFetch,17,0,12,48,0.53125,0.38125
+age2,Airtime-SRPT,17,0,25,100,0.48125,0.35625
+age2,Bundle-SRPT,17,0,25,100,0.43125,0.33125
+age2,Smith bundle-SRPT,17,0,25,100,0.48125,0.35625
+age2,Value-aware SEDF-SAF,17,0,25,100,0.50625,0.30625
+age2,WiFetch,17,0,25,100,0.55,0.4
+age5,Airtime-SRPT,17,0,62,248,0.43125,0.33125
+age5,Bundle-SRPT,17,0,62,248,0.43125,0.33125
+age5,Smith bundle-SRPT,17,0,62,248,0.38125,0.30625
+age5,Value-aware SEDF-SAF,17,0,62,248,0.58125,0.38125
+age5,WiFetch,17,0,62,248,0.55,0.375
+reference,Airtime-SRPT,17,0,0,0,0.43125,0.33125
+reference,Bundle-SRPT,17,0,0,0,0.48125,0.35625
+reference,Smith bundle-SRPT,17,0,0,0,0.43125,0.33125
+reference,Value-aware SEDF-SAF,17,0,0,0,0.58125,0.38125
+reference,WiFetch,17,0,0,0,0.56875,0.41875
+sigma05,Airtime-SRPT,17,0.05,0,0,0.50625,0.38125
+sigma05,Bundle-SRPT,17,0.05,0,0,0.50625,0.38125
+sigma05,Smith bundle-SRPT,17,0.05,0,0,0.50625,0.38125
+sigma05,Value-aware SEDF-SAF,17,0.05,0,0,0.575,0.4
+sigma05,WiFetch,17,0.05,0,0,0.49375,0.36875
+sigma10,Airtime-SRPT,17,0.1,0,0,0.4875,0.3625
+sigma10,Bundle-SRPT,17,0.1,0,0,0.3875,0.3125
+sigma10,Smith bundle-SRPT,17,0.1,0,0,0.4875,0.3625
+sigma10,Value-aware SEDF-SAF,17,0.1,0,0,0.60625,0.40625
+sigma10,WiFetch,17,0.1,0,0,0.4125,0.3125
+sigma15,Airtime-SRPT,17,0.15,0,0,0.3875,0.3125
+sigma15,Bundle-SRPT,17,0.15,0,0,0.4875,0.3625
+sigma15,Smith bundle-SRPT,17,0.15,0,0,0.4875,0.3625
+sigma15,Value-aware SEDF-SAF,17,0.15,0,0,0.60625,0.40625
+sigma15,WiFetch,17,0.15,0,0,0.50625,0.38125
+sigma20,Airtime-SRPT,17,0.2,0,0,0.3875,0.3125
+sigma20,Bundle-SRPT,17,0.2,0,0,0.4875,0.3625
+sigma20,Smith bundle-SRPT,17,0.2,0,0,0.4375,0.3375
+sigma20,Value-aware SEDF-SAF,17,0.2,0,0,0.58125,0.40625
+sigma20,WiFetch,17,0.2,0,0,0.4625,0.3375
+age1,Airtime-SRPT,18,0,12,48,0.2625,0.2625
+age1,Bundle-SRPT,18,0,12,48,0.3125,0.2875
+age1,Smith bundle-SRPT,18,0,12,48,0.3125,0.2875
+age1,Value-aware SEDF-SAF,18,0,12,48,0.4375,0.3375
+age1,WiFetch,18,0,12,48,0.48125,0.38125
+age2,Airtime-SRPT,18,0,25,100,0.26875,0.26875
+age2,Bundle-SRPT,18,0,25,100,0.26875,0.26875
+age2,Smith bundle-SRPT,18,0,25,100,0.26875,0.26875
+age2,Value-aware SEDF-SAF,18,0,25,100,0.39375,0.31875
+age2,WiFetch,18,0,25,100,0.5375,0.4125
+age5,Airtime-SRPT,18,0,62,248,0.26875,0.26875
+age5,Bundle-SRPT,18,0,62,248,0.31875,0.29375
+age5,Smith bundle-SRPT,18,0,62,248,0.31875,0.29375
+age5,Value-aware SEDF-SAF,18,0,62,248,0.39375,0.31875
+age5,WiFetch,18,0,62,248,0.475,0.375
+reference,Airtime-SRPT,18,0,0,0,0.2625,0.2625
+reference,Bundle-SRPT,18,0,0,0,0.3125,0.2875
+reference,Smith bundle-SRPT,18,0,0,0,0.3125,0.2875
+reference,Value-aware SEDF-SAF,18,0,0,0,0.3875,0.3125
+reference,WiFetch,18,0,0,0,0.525,0.4
+sigma05,Airtime-SRPT,18,0.05,0,0,0.3125,0.2875
+sigma05,Bundle-SRPT,18,0.05,0,0,0.3125,0.2875
+sigma05,Smith bundle-SRPT,18,0.05,0,0,0.3125,0.2875
+sigma05,Value-aware SEDF-SAF,18,0.05,0,0,0.4375,0.3375
+sigma05,WiFetch,18,0.05,0,0,0.48125,0.38125
+sigma10,Airtime-SRPT,18,0.1,0,0,0.3125,0.2875
+sigma10,Bundle-SRPT,18,0.1,0,0,0.3125,0.2875
+sigma10,Smith bundle-SRPT,18,0.1,0,0,0.3125,0.2875
+sigma10,Value-aware SEDF-SAF,18,0.1,0,0,0.4375,0.3375
+sigma10,WiFetch,18,0.1,0,0,0.40625,0.33125
+sigma15,Airtime-SRPT,18,0.15,0,0,0.3125,0.2875
+sigma15,Bundle-SRPT,18,0.15,0,0,0.3125,0.2875
+sigma15,Smith bundle-SRPT,18,0.15,0,0,0.3625,0.3125
+sigma15,Value-aware SEDF-SAF,18,0.15,0,0,0.3375,0.2875
+sigma15,WiFetch,18,0.15,0,0,0.43125,0.35625
+sigma20,Airtime-SRPT,18,0.2,0,0,0.3625,0.3125
+sigma20,Bundle-SRPT,18,0.2,0,0,0.26875,0.26875
+sigma20,Smith bundle-SRPT,18,0.2,0,0,0.26875,0.26875
+sigma20,Value-aware SEDF-SAF,18,0.2,0,0,0.36875,0.31875
+sigma20,WiFetch,18,0.2,0,0,0.4375,0.3625
+age1,Airtime-SRPT,19,0,12,48,0.5,0.45
+age1,Bundle-SRPT,19,0,12,48,0.5,0.45
+age1,Smith bundle-SRPT,19,0,12,48,0.5,0.45
+age1,Value-aware SEDF-SAF,19,0,12,48,0.54375,0.39375
+age1,WiFetch,19,0,12,48,0.63125,0.48125
+age2,Airtime-SRPT,19,0,25,100,0.50625,0.43125
+age2,Bundle-SRPT,19,0,25,100,0.50625,0.43125
+age2,Smith bundle-SRPT,19,0,25,100,0.50625,0.43125
+age2,Value-aware SEDF-SAF,19,0,25,100,0.49375,0.36875
+age2,WiFetch,19,0,25,100,0.53125,0.43125
+age5,Airtime-SRPT,19,0,62,248,0.53125,0.45625
+age5,Bundle-SRPT,19,0,62,248,0.53125,0.45625
+age5,Smith bundle-SRPT,19,0,62,248,0.53125,0.45625
+age5,Value-aware SEDF-SAF,19,0,62,248,0.51875,0.39375
+age5,WiFetch,19,0,62,248,0.60625,0.48125
+reference,Airtime-SRPT,19,0,0,0,0.475,0.425
+reference,Bundle-SRPT,19,0,0,0,0.475,0.425
+reference,Smith bundle-SRPT,19,0,0,0,0.525,0.45
+reference,Value-aware SEDF-SAF,19,0,0,0,0.49375,0.36875
+reference,WiFetch,19,0,0,0,0.63125,0.48125
+sigma05,Airtime-SRPT,19,0.05,0,0,0.475,0.425
+sigma05,Bundle-SRPT,19,0.05,0,0,0.475,0.425
+sigma05,Smith bundle-SRPT,19,0.05,0,0,0.525,0.45
+sigma05,Value-aware SEDF-SAF,19,0.05,0,0,0.56875,0.44375
+sigma05,WiFetch,19,0.05,0,0,0.55,0.45
+sigma10,Airtime-SRPT,19,0.1,0,0,0.45625,0.40625
+sigma10,Bundle-SRPT,19,0.1,0,0,0.45625,0.40625
+sigma10,Smith bundle-SRPT,19,0.1,0,0,0.50625,0.43125
+sigma10,Value-aware SEDF-SAF,19,0.1,0,0,0.51875,0.41875
+sigma10,WiFetch,19,0.1,0,0,0.60625,0.48125
+sigma15,Airtime-SRPT,19,0.15,0,0,0.475,0.425
+sigma15,Bundle-SRPT,19,0.15,0,0,0.475,0.425
+sigma15,Smith bundle-SRPT,19,0.15,0,0,0.525,0.45
+sigma15,Value-aware SEDF-SAF,19,0.15,0,0,0.51875,0.41875
+sigma15,WiFetch,19,0.15,0,0,0.5,0.4
+sigma20,Airtime-SRPT,19,0.2,0,0,0.525,0.45
+sigma20,Bundle-SRPT,19,0.2,0,0,0.525,0.45
+sigma20,Smith bundle-SRPT,19,0.2,0,0,0.525,0.45
+sigma20,Value-aware SEDF-SAF,19,0.2,0,0,0.5125,0.4125
+sigma20,WiFetch,19,0.2,0,0,0.4875,0.3875
+age1,Airtime-SRPT,20,0,12,48,0.325,0.275
+age1,Bundle-SRPT,20,0,12,48,0.325,0.275
+age1,Smith bundle-SRPT,20,0,12,48,0.325,0.275
+age1,Value-aware SEDF-SAF,20,0,12,48,0.45,0.3
+age1,WiFetch,20,0,12,48,0.5,0.35
+age2,Airtime-SRPT,20,0,25,100,0.35,0.3
+age2,Bundle-SRPT,20,0,25,100,0.35,0.3
+age2,Smith bundle-SRPT,20,0,25,100,0.35,0.3
+age2,Value-aware SEDF-SAF,20,0,25,100,0.4,0.225
+age2,WiFetch,20,0,25,100,0.525,0.375
+age5,Airtime-SRPT,20,0,62,248,0.4125,0.3375
+age5,Bundle-SRPT,20,0,62,248,0.4125,0.3375
+age5,Smith bundle-SRPT,20,0,62,248,0.4125,0.3375
+age5,Value-aware SEDF-SAF,20,0,62,248,0.4625,0.3125
+age5,WiFetch,20,0,62,248,0.475,0.35
+reference,Airtime-SRPT,20,0,0,0,0.35,0.3
+reference,Bundle-SRPT,20,0,0,0,0.35,0.3
+reference,Smith bundle-SRPT,20,0,0,0,0.35,0.3
+reference,Value-aware SEDF-SAF,20,0,0,0,0.45,0.3
+reference,WiFetch,20,0,0,0,0.475,0.35
+sigma05,Airtime-SRPT,20,0.05,0,0,0.3,0.275
+sigma05,Bundle-SRPT,20,0.05,0,0,0.3,0.275
+sigma05,Smith bundle-SRPT,20,0.05,0,0,0.3,0.275
+sigma05,Value-aware SEDF-SAF,20,0.05,0,0,0.425,0.3
+sigma05,WiFetch,20,0.05,0,0,0.475,0.35
+sigma10,Airtime-SRPT,20,0.1,0,0,0.3,0.275
+sigma10,Bundle-SRPT,20,0.1,0,0,0.3,0.275
+sigma10,Smith bundle-SRPT,20,0.1,0,0,0.3,0.275
+sigma10,Value-aware SEDF-SAF,20,0.1,0,0,0.45,0.3
+sigma10,WiFetch,20,0.1,0,0,0.475,0.35
+sigma15,Airtime-SRPT,20,0.15,0,0,0.3,0.275
+sigma15,Bundle-SRPT,20,0.15,0,0,0.3,0.275
+sigma15,Smith bundle-SRPT,20,0.15,0,0,0.3,0.275
+sigma15,Value-aware SEDF-SAF,20,0.15,0,0,0.425,0.3
+sigma15,WiFetch,20,0.15,0,0,0.35,0.275
+sigma20,Airtime-SRPT,20,0.2,0,0,0.3,0.275
+sigma20,Bundle-SRPT,20,0.2,0,0,0.275,0.25
+sigma20,Smith bundle-SRPT,20,0.2,0,0,0.275,0.25
+sigma20,Value-aware SEDF-SAF,20,0.2,0,0,0.325,0.225
+sigma20,WiFetch,20,0.2,0,0,0.3625,0.2875
+age1,Airtime-SRPT,21,0,12,48,0.425,0.4
+age1,Bundle-SRPT,21,0,12,48,0.425,0.4
+age1,Smith bundle-SRPT,21,0,12,48,0.425,0.4
+age1,Value-aware SEDF-SAF,21,0,12,48,0.39375,0.36875
+age1,WiFetch,21,0,12,48,0.39375,0.36875
+age2,Airtime-SRPT,21,0,25,100,0.425,0.4
+age2,Bundle-SRPT,21,0,25,100,0.425,0.4
+age2,Smith bundle-SRPT,21,0,25,100,0.425,0.4
+age2,Value-aware SEDF-SAF,21,0,25,100,0.40625,0.35625
+age2,WiFetch,21,0,25,100,0.39375,0.36875
+age5,Airtime-SRPT,21,0,62,248,0.425,0.4
+age5,Bundle-SRPT,21,0,62,248,0.425,0.4
+age5,Smith bundle-SRPT,21,0,62,248,0.425,0.4
+age5,Value-aware SEDF-SAF,21,0,62,248,0.39375,0.34375
+age5,WiFetch,21,0,62,248,0.41875,0.39375
+reference,Airtime-SRPT,21,0,0,0,0.425,0.4
+reference,Bundle-SRPT,21,0,0,0,0.425,0.4
+reference,Smith bundle-SRPT,21,0,0,0,0.425,0.4
+reference,Value-aware SEDF-SAF,21,0,0,0,0.39375,0.36875
+reference,WiFetch,21,0,0,0,0.39375,0.36875
+sigma05,Airtime-SRPT,21,0.05,0,0,0.425,0.4
+sigma05,Bundle-SRPT,21,0.05,0,0,0.425,0.4
+sigma05,Smith bundle-SRPT,21,0.05,0,0,0.425,0.4
+sigma05,Value-aware SEDF-SAF,21,0.05,0,0,0.475,0.425
+sigma05,WiFetch,21,0.05,0,0,0.375,0.35
+sigma10,Airtime-SRPT,21,0.1,0,0,0.425,0.4
+sigma10,Bundle-SRPT,21,0.1,0,0,0.425,0.4
+sigma10,Smith bundle-SRPT,21,0.1,0,0,0.425,0.4
+sigma10,Value-aware SEDF-SAF,21,0.1,0,0,0.475,0.425
+sigma10,WiFetch,21,0.1,0,0,0.4,0.375
+sigma15,Airtime-SRPT,21,0.15,0,0,0.4,0.4
+sigma15,Bundle-SRPT,21,0.15,0,0,0.4,0.4
+sigma15,Smith bundle-SRPT,21,0.15,0,0,0.4,0.4
+sigma15,Value-aware SEDF-SAF,21,0.15,0,0,0.35625,0.33125
+sigma15,WiFetch,21,0.15,0,0,0.40625,0.38125
+sigma20,Airtime-SRPT,21,0.2,0,0,0.38125,0.38125
+sigma20,Bundle-SRPT,21,0.2,0,0,0.38125,0.38125
+sigma20,Smith bundle-SRPT,21,0.2,0,0,0.35625,0.35625
+sigma20,Value-aware SEDF-SAF,21,0.2,0,0,0.35625,0.33125
+sigma20,WiFetch,21,0.2,0,0,0.38125,0.35625
+age1,Airtime-SRPT,22,0,12,48,0.33125,0.33125
+age1,Bundle-SRPT,22,0,12,48,0.33125,0.33125
+age1,Smith bundle-SRPT,22,0,12,48,0.33125,0.33125
+age1,Value-aware SEDF-SAF,22,0,12,48,0.4875,0.3625
+age1,WiFetch,22,0,12,48,0.5875,0.4625
+age2,Airtime-SRPT,22,0,25,100,0.33125,0.33125
+age2,Bundle-SRPT,22,0,25,100,0.33125,0.33125
+age2,Smith bundle-SRPT,22,0,25,100,0.33125,0.33125
+age2,Value-aware SEDF-SAF,22,0,25,100,0.4875,0.3625
+age2,WiFetch,22,0,25,100,0.5125,0.4125
+age5,Airtime-SRPT,22,0,62,248,0.34375,0.34375
+age5,Bundle-SRPT,22,0,62,248,0.34375,0.34375
+age5,Smith bundle-SRPT,22,0,62,248,0.34375,0.34375
+age5,Value-aware SEDF-SAF,22,0,62,248,0.5,0.375
+age5,WiFetch,22,0,62,248,0.56875,0.44375
+reference,Airtime-SRPT,22,0,0,0,0.33125,0.33125
+reference,Bundle-SRPT,22,0,0,0,0.33125,0.33125
+reference,Smith bundle-SRPT,22,0,0,0,0.33125,0.33125
+reference,Value-aware SEDF-SAF,22,0,0,0,0.4875,0.3625
+reference,WiFetch,22,0,0,0,0.5875,0.4625
+sigma05,Airtime-SRPT,22,0.05,0,0,0.33125,0.33125
+sigma05,Bundle-SRPT,22,0.05,0,0,0.33125,0.33125
+sigma05,Smith bundle-SRPT,22,0.05,0,0,0.33125,0.33125
+sigma05,Value-aware SEDF-SAF,22,0.05,0,0,0.4875,0.3375
+sigma05,WiFetch,22,0.05,0,0,0.575,0.425
+sigma10,Airtime-SRPT,22,0.1,0,0,0.30625,0.30625
+sigma10,Bundle-SRPT,22,0.1,0,0,0.30625,0.30625
+sigma10,Smith bundle-SRPT,22,0.1,0,0,0.30625,0.30625
+sigma10,Value-aware SEDF-SAF,22,0.1,0,0,0.4625,0.3125
+sigma10,WiFetch,22,0.1,0,0,0.375,0.3
+sigma15,Airtime-SRPT,22,0.15,0,0,0.30625,0.30625
+sigma15,Bundle-SRPT,22,0.15,0,0,0.30625,0.30625
+sigma15,Smith bundle-SRPT,22,0.15,0,0,0.30625,0.30625
+sigma15,Value-aware SEDF-SAF,22,0.15,0,0,0.3625,0.2625
+sigma15,WiFetch,22,0.15,0,0,0.375,0.3
+sigma20,Airtime-SRPT,22,0.2,0,0,0.35625,0.30625
+sigma20,Bundle-SRPT,22,0.2,0,0,0.35625,0.30625
+sigma20,Smith bundle-SRPT,22,0.2,0,0,0.33125,0.28125
+sigma20,Value-aware SEDF-SAF,22,0.2,0,0,0.35,0.225
+sigma20,WiFetch,22,0.2,0,0,0.45,0.325
+age1,Airtime-SRPT,23,0,12,48,0.50625,0.43125
+age1,Bundle-SRPT,23,0,12,48,0.50625,0.43125
+age1,Smith bundle-SRPT,23,0,12,48,0.50625,0.43125
+age1,Value-aware SEDF-SAF,23,0,12,48,0.4625,0.3875
+age1,WiFetch,23,0,12,48,0.4875,0.4125
+age2,Airtime-SRPT,23,0,25,100,0.43125,0.38125
+age2,Bundle-SRPT,23,0,25,100,0.48125,0.40625
+age2,Smith bundle-SRPT,23,0,25,100,0.48125,0.40625
+age2,Value-aware SEDF-SAF,23,0,25,100,0.4125,0.3375
+age2,WiFetch,23,0,25,100,0.475,0.4
+age5,Airtime-SRPT,23,0,62,248,0.39375,0.36875
+age5,Bundle-SRPT,23,0,62,248,0.44375,0.39375
+age5,Smith bundle-SRPT,23,0,62,248,0.44375,0.39375
+age5,Value-aware SEDF-SAF,23,0,62,248,0.45,0.375
+age5,WiFetch,23,0,62,248,0.45,0.375
+reference,Airtime-SRPT,23,0,0,0,0.45625,0.40625
+reference,Bundle-SRPT,23,0,0,0,0.50625,0.43125
+reference,Smith bundle-SRPT,23,0,0,0,0.50625,0.43125
+reference,Value-aware SEDF-SAF,23,0,0,0,0.4375,0.3625
+reference,WiFetch,23,0,0,0,0.4875,0.4125
+sigma05,Airtime-SRPT,23,0.05,0,0,0.45625,0.40625
+sigma05,Bundle-SRPT,23,0.05,0,0,0.45625,0.40625
+sigma05,Smith bundle-SRPT,23,0.05,0,0,0.50625,0.43125
+sigma05,Value-aware SEDF-SAF,23,0.05,0,0,0.3875,0.3375
+sigma05,WiFetch,23,0.05,0,0,0.425,0.35
+sigma10,Airtime-SRPT,23,0.1,0,0,0.4375,0.3875
+sigma10,Bundle-SRPT,23,0.1,0,0,0.41875,0.36875
+sigma10,Smith bundle-SRPT,23,0.1,0,0,0.5375,0.4375
+sigma10,Value-aware SEDF-SAF,23,0.1,0,0,0.325,0.275
+sigma10,WiFetch,23,0.1,0,0,0.45625,0.38125
+sigma15,Airtime-SRPT,23,0.15,0,0,0.4375,0.3875
+sigma15,Bundle-SRPT,23,0.15,0,0,0.4375,0.3875
+sigma15,Smith bundle-SRPT,23,0.15,0,0,0.4375,0.3875
+sigma15,Value-aware SEDF-SAF,23,0.15,0,0,0.29375,0.24375
+sigma15,WiFetch,23,0.15,0,0,0.43125,0.35625
+sigma20,Airtime-SRPT,23,0.2,0,0,0.38125,0.35625
+sigma20,Bundle-SRPT,23,0.2,0,0,0.4125,0.3625
+sigma20,Smith bundle-SRPT,23,0.2,0,0,0.43125,0.38125
+sigma20,Value-aware SEDF-SAF,23,0.2,0,0,0.4125,0.3375
+sigma20,WiFetch,23,0.2,0,0,0.4375,0.3625
+age1,Airtime-SRPT,24,0,12,48,0.4,0.325
+age1,Bundle-SRPT,24,0,12,48,0.4,0.325
+age1,Smith bundle-SRPT,24,0,12,48,0.4,0.325
+age1,Value-aware SEDF-SAF,24,0,12,48,0.4375,0.3375
+age1,WiFetch,24,0,12,48,0.3625,0.2875
+age2,Airtime-SRPT,24,0,25,100,0.3,0.275
+age2,Bundle-SRPT,24,0,25,100,0.35,0.3
+age2,Smith bundle-SRPT,24,0,25,100,0.3,0.275
+age2,Value-aware SEDF-SAF,24,0,25,100,0.4375,0.3375
+age2,WiFetch,24,0,25,100,0.3625,0.2875
+age5,Airtime-SRPT,24,0,62,248,0.36875,0.31875
+age5,Bundle-SRPT,24,0,62,248,0.36875,0.31875
+age5,Smith bundle-SRPT,24,0,62,248,0.36875,0.31875
+age5,Value-aware SEDF-SAF,24,0,62,248,0.4625,0.3375
+age5,WiFetch,24,0,62,248,0.3375,0.2625
+reference,Airtime-SRPT,24,0,0,0,0.325,0.275
+reference,Bundle-SRPT,24,0,0,0,0.325,0.275
+reference,Smith bundle-SRPT,24,0,0,0,0.425,0.325
+reference,Value-aware SEDF-SAF,24,0,0,0,0.4375,0.3125
+reference,WiFetch,24,0,0,0,0.3625,0.2875
+sigma05,Airtime-SRPT,24,0.05,0,0,0.34375,0.29375
+sigma05,Bundle-SRPT,24,0.05,0,0,0.34375,0.29375
+sigma05,Smith bundle-SRPT,24,0.05,0,0,0.29375,0.26875
+sigma05,Value-aware SEDF-SAF,24,0.05,0,0,0.41875,0.31875
+sigma05,WiFetch,24,0.05,0,0,0.36875,0.29375
+sigma10,Airtime-SRPT,24,0.1,0,0,0.34375,0.29375
+sigma10,Bundle-SRPT,24,0.1,0,0,0.34375,0.29375
+sigma10,Smith bundle-SRPT,24,0.1,0,0,0.34375,0.29375
+sigma10,Value-aware SEDF-SAF,24,0.1,0,0,0.41875,0.31875
+sigma10,WiFetch,24,0.1,0,0,0.4375,0.3375
+sigma15,Airtime-SRPT,24,0.15,0,0,0.31875,0.29375
+sigma15,Bundle-SRPT,24,0.15,0,0,0.36875,0.31875
+sigma15,Smith bundle-SRPT,24,0.15,0,0,0.36875,0.31875
+sigma15,Value-aware SEDF-SAF,24,0.15,0,0,0.36875,0.26875
+sigma15,WiFetch,24,0.15,0,0,0.4375,0.3375
+sigma20,Airtime-SRPT,24,0.2,0,0,0.39375,0.34375
+sigma20,Bundle-SRPT,24,0.2,0,0,0.44375,0.36875
+sigma20,Smith bundle-SRPT,24,0.2,0,0,0.34375,0.31875
+sigma20,Value-aware SEDF-SAF,24,0.2,0,0,0.41875,0.31875
+sigma20,WiFetch,24,0.2,0,0,0.3625,0.3125
+age1,Airtime-SRPT,25,0,12,48,0.625,0.45
+age1,Bundle-SRPT,25,0,12,48,0.625,0.45
+age1,Smith bundle-SRPT,25,0,12,48,0.625,0.45
+age1,Value-aware SEDF-SAF,25,0,12,48,0.65625,0.43125
+age1,WiFetch,25,0,12,48,0.69375,0.46875
+age2,Airtime-SRPT,25,0,25,100,0.625,0.45
+age2,Bundle-SRPT,25,0,25,100,0.625,0.45
+age2,Smith bundle-SRPT,25,0,25,100,0.625,0.45
+age2,Value-aware SEDF-SAF,25,0,25,100,0.68125,0.45625
+age2,WiFetch,25,0,25,100,0.775,0.525
+age5,Airtime-SRPT,25,0,62,248,0.625,0.45
+age5,Bundle-SRPT,25,0,62,248,0.625,0.45
+age5,Smith bundle-SRPT,25,0,62,248,0.625,0.45
+age5,Value-aware SEDF-SAF,25,0,62,248,0.65625,0.43125
+age5,WiFetch,25,0,62,248,0.775,0.525
+reference,Airtime-SRPT,25,0,0,0,0.625,0.45
+reference,Bundle-SRPT,25,0,0,0,0.625,0.45
+reference,Smith bundle-SRPT,25,0,0,0,0.725,0.5
+reference,Value-aware SEDF-SAF,25,0,0,0,0.68125,0.45625
+reference,WiFetch,25,0,0,0,0.69375,0.46875
+sigma05,Airtime-SRPT,25,0.05,0,0,0.6375,0.4625
+sigma05,Bundle-SRPT,25,0.05,0,0,0.6375,0.4625
+sigma05,Smith bundle-SRPT,25,0.05,0,0,0.7375,0.5125
+sigma05,Value-aware SEDF-SAF,25,0.05,0,0,0.66875,0.46875
+sigma05,WiFetch,25,0.05,0,0,0.7125,0.4875
+sigma10,Airtime-SRPT,25,0.1,0,0,0.6375,0.4625
+sigma10,Bundle-SRPT,25,0.1,0,0,0.6375,0.4625
+sigma10,Smith bundle-SRPT,25,0.1,0,0,0.6375,0.4625
+sigma10,Value-aware SEDF-SAF,25,0.1,0,0,0.66875,0.46875
+sigma10,WiFetch,25,0.1,0,0,0.74375,0.51875
+sigma15,Airtime-SRPT,25,0.15,0,0,0.66875,0.49375
+sigma15,Bundle-SRPT,25,0.15,0,0,0.66875,0.49375
+sigma15,Smith bundle-SRPT,25,0.15,0,0,0.65,0.475
+sigma15,Value-aware SEDF-SAF,25,0.15,0,0,0.6,0.425
+sigma15,WiFetch,25,0.15,0,0,0.6875,0.4875
+sigma20,Airtime-SRPT,25,0.2,0,0,0.65,0.475
+sigma20,Bundle-SRPT,25,0.2,0,0,0.65,0.475
+sigma20,Smith bundle-SRPT,25,0.2,0,0,0.63125,0.45625
+sigma20,Value-aware SEDF-SAF,25,0.2,0,0,0.6,0.425
+sigma20,WiFetch,25,0.2,0,0,0.6375,0.4625
+age1,Airtime-SRPT,26,0,12,48,0.5,0.4
+age1,Bundle-SRPT,26,0,12,48,0.5,0.4
+age1,Smith bundle-SRPT,26,0,12,48,0.4,0.35
+age1,Value-aware SEDF-SAF,26,0,12,48,0.49375,0.36875
+age1,WiFetch,26,0,12,48,0.55,0.4
+age2,Airtime-SRPT,26,0,25,100,0.525,0.4
+age2,Bundle-SRPT,26,0,25,100,0.525,0.4
+age2,Smith bundle-SRPT,26,0,25,100,0.525,0.4
+age2,Value-aware SEDF-SAF,26,0,25,100,0.49375,0.36875
+age2,WiFetch,26,0,25,100,0.55,0.4
+age5,Airtime-SRPT,26,0,62,248,0.475,0.375
+age5,Bundle-SRPT,26,0,62,248,0.475,0.375
+age5,Smith bundle-SRPT,26,0,62,248,0.525,0.4
+age5,Value-aware SEDF-SAF,26,0,62,248,0.5375,0.3875
+age5,WiFetch,26,0,62,248,0.5,0.375
+reference,Airtime-SRPT,26,0,0,0,0.53125,0.40625
+reference,Bundle-SRPT,26,0,0,0,0.53125,0.40625
+reference,Smith bundle-SRPT,26,0,0,0,0.53125,0.40625
+reference,Value-aware SEDF-SAF,26,0,0,0,0.55,0.4
+reference,WiFetch,26,0,0,0,0.55,0.4
+sigma05,Airtime-SRPT,26,0.05,0,0,0.45625,0.38125
+sigma05,Bundle-SRPT,26,0.05,0,0,0.45625,0.38125
+sigma05,Smith bundle-SRPT,26,0.05,0,0,0.50625,0.40625
+sigma05,Value-aware SEDF-SAF,26,0.05,0,0,0.53125,0.38125
+sigma05,WiFetch,26,0.05,0,0,0.575,0.425
+sigma10,Airtime-SRPT,26,0.1,0,0,0.45625,0.38125
+sigma10,Bundle-SRPT,26,0.1,0,0,0.45625,0.38125
+sigma10,Smith bundle-SRPT,26,0.1,0,0,0.50625,0.40625
+sigma10,Value-aware SEDF-SAF,26,0.1,0,0,0.53125,0.38125
+sigma10,WiFetch,26,0.1,0,0,0.48125,0.33125
+sigma15,Airtime-SRPT,26,0.15,0,0,0.44375,0.36875
+sigma15,Bundle-SRPT,26,0.15,0,0,0.44375,0.36875
+sigma15,Smith bundle-SRPT,26,0.15,0,0,0.49375,0.39375
+sigma15,Value-aware SEDF-SAF,26,0.15,0,0,0.5125,0.3625
+sigma15,WiFetch,26,0.15,0,0,0.4875,0.3375
+sigma20,Airtime-SRPT,26,0.2,0,0,0.4625,0.3875
+sigma20,Bundle-SRPT,26,0.2,0,0,0.4625,0.3875
+sigma20,Smith bundle-SRPT,26,0.2,0,0,0.4625,0.3875
+sigma20,Value-aware SEDF-SAF,26,0.2,0,0,0.49375,0.34375
+sigma20,WiFetch,26,0.2,0,0,0.5,0.35
+age1,Airtime-SRPT,27,0,12,48,0.55,0.425
+age1,Bundle-SRPT,27,0,12,48,0.55,0.425
+age1,Smith bundle-SRPT,27,0,12,48,0.6,0.45
+age1,Value-aware SEDF-SAF,27,0,12,48,0.5875,0.4125
+age1,WiFetch,27,0,12,48,0.6125,0.4375
+age2,Airtime-SRPT,27,0,25,100,0.54375,0.41875
+age2,Bundle-SRPT,27,0,25,100,0.54375,0.41875
+age2,Smith bundle-SRPT,27,0,25,100,0.54375,0.41875
+age2,Value-aware SEDF-SAF,27,0,25,100,0.60625,0.43125
+age2,WiFetch,27,0,25,100,0.61875,0.44375
+age5,Airtime-SRPT,27,0,62,248,0.51875,0.39375
+age5,Bundle-SRPT,27,0,62,248,0.56875,0.41875
+age5,Smith bundle-SRPT,27,0,62,248,0.56875,0.41875
+age5,Value-aware SEDF-SAF,27,0,62,248,0.60625,0.43125
+age5,WiFetch,27,0,62,248,0.5875,0.4375
+reference,Airtime-SRPT,27,0,0,0,0.56875,0.41875
+reference,Bundle-SRPT,27,0,0,0,0.56875,0.41875
+reference,Smith bundle-SRPT,27,0,0,0,0.51875,0.39375
+reference,Value-aware SEDF-SAF,27,0,0,0,0.60625,0.43125
+reference,WiFetch,27,0,0,0,0.6375,0.4625
+sigma05,Airtime-SRPT,27,0.05,0,0,0.56875,0.41875
+sigma05,Bundle-SRPT,27,0.05,0,0,0.56875,0.41875
+sigma05,Smith bundle-SRPT,27,0.05,0,0,0.51875,0.39375
+sigma05,Value-aware SEDF-SAF,27,0.05,0,0,0.5625,0.4125
+sigma05,WiFetch,27,0.05,0,0,0.59375,0.44375
+sigma10,Airtime-SRPT,27,0.1,0,0,0.56875,0.41875
+sigma10,Bundle-SRPT,27,0.1,0,0,0.56875,0.41875
+sigma10,Smith bundle-SRPT,27,0.1,0,0,0.46875,0.36875
+sigma10,Value-aware SEDF-SAF,27,0.1,0,0,0.6125,0.4375
+sigma10,WiFetch,27,0.1,0,0,0.6625,0.4875
+sigma15,Airtime-SRPT,27,0.15,0,0,0.4625,0.3875
+sigma15,Bundle-SRPT,27,0.15,0,0,0.44375,0.36875
+sigma15,Smith bundle-SRPT,27,0.15,0,0,0.44375,0.36875
+sigma15,Value-aware SEDF-SAF,27,0.15,0,0,0.5875,0.4375
+sigma15,WiFetch,27,0.15,0,0,0.59375,0.44375
+sigma20,Airtime-SRPT,27,0.2,0,0,0.4875,0.3875
+sigma20,Bundle-SRPT,27,0.2,0,0,0.53125,0.40625
+sigma20,Smith bundle-SRPT,27,0.2,0,0,0.50625,0.40625
+sigma20,Value-aware SEDF-SAF,27,0.2,0,0,0.5875,0.4125
+sigma20,WiFetch,27,0.2,0,0,0.6,0.425
+age1,Airtime-SRPT,28,0,12,48,0.3875,0.3375
+age1,Bundle-SRPT,28,0,12,48,0.3375,0.3125
+age1,Smith bundle-SRPT,28,0,12,48,0.3875,0.3375
+age1,Value-aware SEDF-SAF,28,0,12,48,0.5375,0.3875
+age1,WiFetch,28,0,12,48,0.4875,0.3625
+age2,Airtime-SRPT,28,0,25,100,0.3625,0.3375
+age2,Bundle-SRPT,28,0,25,100,0.3625,0.3375
+age2,Smith bundle-SRPT,28,0,25,100,0.3625,0.3375
+age2,Value-aware SEDF-SAF,28,0,25,100,0.4375,0.3375
+age2,WiFetch,28,0,25,100,0.43125,0.35625
+age5,Airtime-SRPT,28,0,62,248,0.4,0.35
+age5,Bundle-SRPT,28,0,62,248,0.4,0.35
+age5,Smith bundle-SRPT,28,0,62,248,0.35,0.325
+age5,Value-aware SEDF-SAF,28,0,62,248,0.55,0.4
+age5,WiFetch,28,0,62,248,0.4875,0.3625
+reference,Airtime-SRPT,28,0,0,0,0.35625,0.33125
+reference,Bundle-SRPT,28,0,0,0,0.35625,0.33125
+reference,Smith bundle-SRPT,28,0,0,0,0.35625,0.33125
+reference,Value-aware SEDF-SAF,28,0,0,0,0.48125,0.35625
+reference,WiFetch,28,0,0,0,0.55625,0.43125
+sigma05,Airtime-SRPT,28,0.05,0,0,0.31875,0.29375
+sigma05,Bundle-SRPT,28,0.05,0,0,0.31875,0.29375
+sigma05,Smith bundle-SRPT,28,0.05,0,0,0.31875,0.29375
+sigma05,Value-aware SEDF-SAF,28,0.05,0,0,0.49375,0.36875
+sigma05,WiFetch,28,0.05,0,0,0.49375,0.36875
+sigma10,Airtime-SRPT,28,0.1,0,0,0.2875,0.2625
+sigma10,Bundle-SRPT,28,0.1,0,0,0.3375,0.2875
+sigma10,Smith bundle-SRPT,28,0.1,0,0,0.3375,0.2875
+sigma10,Value-aware SEDF-SAF,28,0.1,0,0,0.4375,0.3125
+sigma10,WiFetch,28,0.1,0,0,0.4875,0.3625
+sigma15,Airtime-SRPT,28,0.15,0,0,0.3375,0.2875
+sigma15,Bundle-SRPT,28,0.15,0,0,0.3375,0.2875
+sigma15,Smith bundle-SRPT,28,0.15,0,0,0.3375,0.2875
+sigma15,Value-aware SEDF-SAF,28,0.15,0,0,0.3625,0.2875
+sigma15,WiFetch,28,0.15,0,0,0.4875,0.3625
+sigma20,Airtime-SRPT,28,0.2,0,0,0.3375,0.2875
+sigma20,Bundle-SRPT,28,0.2,0,0,0.3375,0.2875
+sigma20,Smith bundle-SRPT,28,0.2,0,0,0.3375,0.2875
+sigma20,Value-aware SEDF-SAF,28,0.2,0,0,0.3625,0.2875
+sigma20,WiFetch,28,0.2,0,0,0.4625,0.3375
+age1,Airtime-SRPT,29,0,12,48,0.36875,0.34375
+age1,Bundle-SRPT,29,0,12,48,0.36875,0.34375
+age1,Smith bundle-SRPT,29,0,12,48,0.36875,0.34375
+age1,Value-aware SEDF-SAF,29,0,12,48,0.41875,0.31875
+age1,WiFetch,29,0,12,48,0.51875,0.41875
+age2,Airtime-SRPT,29,0,25,100,0.375,0.35
+age2,Bundle-SRPT,29,0,25,100,0.375,0.35
+age2,Smith bundle-SRPT,29,0,25,100,0.35,0.325
+age2,Value-aware SEDF-SAF,29,0,25,100,0.45,0.35
+age2,WiFetch,29,0,25,100,0.55,0.425
+age5,Airtime-SRPT,29,0,62,248,0.35,0.325
+age5,Bundle-SRPT,29,0,62,248,0.35,0.325
+age5,Smith bundle-SRPT,29,0,62,248,0.375,0.35
+age5,Value-aware SEDF-SAF,29,0,62,248,0.35,0.275
+age5,WiFetch,29,0,62,248,0.5,0.4
+reference,Airtime-SRPT,29,0,0,0,0.36875,0.34375
+reference,Bundle-SRPT,29,0,0,0,0.36875,0.34375
+reference,Smith bundle-SRPT,29,0,0,0,0.39375,0.36875
+reference,Value-aware SEDF-SAF,29,0,0,0,0.46875,0.36875
+reference,WiFetch,29,0,0,0,0.54375,0.44375
+sigma05,Airtime-SRPT,29,0.05,0,0,0.38125,0.35625
+sigma05,Bundle-SRPT,29,0.05,0,0,0.38125,0.35625
+sigma05,Smith bundle-SRPT,29,0.05,0,0,0.38125,0.35625
+sigma05,Value-aware SEDF-SAF,29,0.05,0,0,0.43125,0.33125
+sigma05,WiFetch,29,0.05,0,0,0.575,0.45
+sigma10,Airtime-SRPT,29,0.1,0,0,0.35625,0.33125
+sigma10,Bundle-SRPT,29,0.1,0,0,0.35625,0.33125
+sigma10,Smith bundle-SRPT,29,0.1,0,0,0.35625,0.33125
+sigma10,Value-aware SEDF-SAF,29,0.1,0,0,0.48125,0.38125
+sigma10,WiFetch,29,0.1,0,0,0.5,0.4
+sigma15,Airtime-SRPT,29,0.15,0,0,0.40625,0.35625
+sigma15,Bundle-SRPT,29,0.15,0,0,0.40625,0.35625
+sigma15,Smith bundle-SRPT,29,0.15,0,0,0.40625,0.35625
+sigma15,Value-aware SEDF-SAF,29,0.15,0,0,0.43125,0.35625
+sigma15,WiFetch,29,0.15,0,0,0.50625,0.40625
+sigma20,Airtime-SRPT,29,0.2,0,0,0.40625,0.35625
+sigma20,Bundle-SRPT,29,0.2,0,0,0.40625,0.35625
+sigma20,Smith bundle-SRPT,29,0.2,0,0,0.40625,0.35625
+sigma20,Value-aware SEDF-SAF,29,0.2,0,0,0.375,0.275
+sigma20,WiFetch,29,0.2,0,0,0.50625,0.40625
+age1,Airtime-SRPT,30,0,12,48,0.55625,0.43125
+age1,Bundle-SRPT,30,0,12,48,0.60625,0.45625
+age1,Smith bundle-SRPT,30,0,12,48,0.60625,0.45625
+age1,Value-aware SEDF-SAF,30,0,12,48,0.66875,0.46875
+age1,WiFetch,30,0,12,48,0.73125,0.50625
+age2,Airtime-SRPT,30,0,25,100,0.60625,0.45625
+age2,Bundle-SRPT,30,0,25,100,0.60625,0.45625
+age2,Smith bundle-SRPT,30,0,25,100,0.55625,0.43125
+age2,Value-aware SEDF-SAF,30,0,25,100,0.66875,0.46875
+age2,WiFetch,30,0,25,100,0.73125,0.50625
+age5,Airtime-SRPT,30,0,62,248,0.60625,0.45625
+age5,Bundle-SRPT,30,0,62,248,0.65625,0.48125
+age5,Smith bundle-SRPT,30,0,62,248,0.55625,0.43125
+age5,Value-aware SEDF-SAF,30,0,62,248,0.66875,0.46875
+age5,WiFetch,30,0,62,248,0.71875,0.49375
+reference,Airtime-SRPT,30,0,0,0,0.55625,0.43125
+reference,Bundle-SRPT,30,0,0,0,0.60625,0.45625
+reference,Smith bundle-SRPT,30,0,0,0,0.60625,0.45625
+reference,Value-aware SEDF-SAF,30,0,0,0,0.59375,0.41875
+reference,WiFetch,30,0,0,0,0.71875,0.49375
+sigma05,Airtime-SRPT,30,0.05,0,0,0.58125,0.45625
+sigma05,Bundle-SRPT,30,0.05,0,0,0.63125,0.48125
+sigma05,Smith bundle-SRPT,30,0.05,0,0,0.63125,0.48125
+sigma05,Value-aware SEDF-SAF,30,0.05,0,0,0.64375,0.46875
+sigma05,WiFetch,30,0.05,0,0,0.71875,0.51875
+sigma10,Airtime-SRPT,30,0.1,0,0,0.58125,0.45625
+sigma10,Bundle-SRPT,30,0.1,0,0,0.58125,0.45625
+sigma10,Smith bundle-SRPT,30,0.1,0,0,0.63125,0.48125
+sigma10,Value-aware SEDF-SAF,30,0.1,0,0,0.68125,0.50625
+sigma10,WiFetch,30,0.1,0,0,0.68125,0.48125
+sigma15,Airtime-SRPT,30,0.15,0,0,0.73125,0.53125
+sigma15,Bundle-SRPT,30,0.15,0,0,0.58125,0.45625
+sigma15,Smith bundle-SRPT,30,0.15,0,0,0.53125,0.43125
+sigma15,Value-aware SEDF-SAF,30,0.15,0,0,0.68125,0.50625
+sigma15,WiFetch,30,0.15,0,0,0.63125,0.43125
+sigma20,Airtime-SRPT,30,0.2,0,0,0.5375,0.4375
+sigma20,Bundle-SRPT,30,0.2,0,0,0.5875,0.4625
+sigma20,Smith bundle-SRPT,30,0.2,0,0,0.7375,0.5375
+sigma20,Value-aware SEDF-SAF,30,0.2,0,0,0.6875,0.5125
+sigma20,WiFetch,30,0.2,0,0,0.6375,0.4375
+age1,Airtime-SRPT,31,0,12,48,0.475,0.375
+age1,Bundle-SRPT,31,0,12,48,0.475,0.375
+age1,Smith bundle-SRPT,31,0,12,48,0.475,0.375
+age1,Value-aware SEDF-SAF,31,0,12,48,0.48125,0.33125
+age1,WiFetch,31,0,12,48,0.4625,0.3375
+age2,Airtime-SRPT,31,0,25,100,0.425,0.35
+age2,Bundle-SRPT,31,0,25,100,0.425,0.35
+age2,Smith bundle-SRPT,31,0,25,100,0.475,0.375
+age2,Value-aware SEDF-SAF,31,0,25,100,0.48125,0.33125
+age2,WiFetch,31,0,25,100,0.4625,0.3375
+age5,Airtime-SRPT,31,0,62,248,0.425,0.35
+age5,Bundle-SRPT,31,0,62,248,0.425,0.35
+age5,Smith bundle-SRPT,31,0,62,248,0.475,0.375
+age5,Value-aware SEDF-SAF,31,0,62,248,0.48125,0.33125
+age5,WiFetch,31,0,62,248,0.4875,0.3625
+reference,Airtime-SRPT,31,0,0,0,0.475,0.375
+reference,Bundle-SRPT,31,0,0,0,0.475,0.375
+reference,Smith bundle-SRPT,31,0,0,0,0.475,0.375
+reference,Value-aware SEDF-SAF,31,0,0,0,0.48125,0.33125
+reference,WiFetch,31,0,0,0,0.5375,0.3875
+sigma05,Airtime-SRPT,31,0.05,0,0,0.41875,0.34375
+sigma05,Bundle-SRPT,31,0.05,0,0,0.41875,0.34375
+sigma05,Smith bundle-SRPT,31,0.05,0,0,0.41875,0.34375
+sigma05,Value-aware SEDF-SAF,31,0.05,0,0,0.4375,0.3125
+sigma05,WiFetch,31,0.05,0,0,0.5625,0.4125
+sigma10,Airtime-SRPT,31,0.1,0,0,0.41875,0.34375
+sigma10,Bundle-SRPT,31,0.1,0,0,0.41875,0.34375
+sigma10,Smith bundle-SRPT,31,0.1,0,0,0.41875,0.34375
+sigma10,Value-aware SEDF-SAF,31,0.1,0,0,0.3875,0.2875
+sigma10,WiFetch,31,0.1,0,0,0.5375,0.3875
+sigma15,Airtime-SRPT,31,0.15,0,0,0.41875,0.34375
+sigma15,Bundle-SRPT,31,0.15,0,0,0.41875,0.34375
+sigma15,Smith bundle-SRPT,31,0.15,0,0,0.41875,0.34375
+sigma15,Value-aware SEDF-SAF,31,0.15,0,0,0.48125,0.33125
+sigma15,WiFetch,31,0.15,0,0,0.5625,0.3875
+sigma20,Airtime-SRPT,31,0.2,0,0,0.41875,0.34375
+sigma20,Bundle-SRPT,31,0.2,0,0,0.41875,0.34375
+sigma20,Smith bundle-SRPT,31,0.2,0,0,0.41875,0.34375
+sigma20,Value-aware SEDF-SAF,31,0.2,0,0,0.48125,0.33125
+sigma20,WiFetch,31,0.2,0,0,0.5875,0.4125
+age1,Airtime-SRPT,32,0,12,48,0.3375,0.2625
+age1,Bundle-SRPT,32,0,12,48,0.2875,0.2375
+age1,Smith bundle-SRPT,32,0,12,48,0.3375,0.2625
+age1,Value-aware SEDF-SAF,32,0,12,48,0.475,0.325
+age1,WiFetch,32,0,12,48,0.45625,0.33125
+age2,Airtime-SRPT,32,0,25,100,0.3375,0.2625
+age2,Bundle-SRPT,32,0,25,100,0.3375,0.2625
+age2,Smith bundle-SRPT,32,0,25,100,0.3375,0.2625
+age2,Value-aware SEDF-SAF,32,0,25,100,0.44375,0.29375
+age2,WiFetch,32,0,25,100,0.44375,0.31875
+age5,Airtime-SRPT,32,0,62,248,0.35,0.275
+age5,Bundle-SRPT,32,0,62,248,0.35,0.275
+age5,Smith bundle-SRPT,32,0,62,248,0.35,0.275
+age5,Value-aware SEDF-SAF,32,0,62,248,0.44375,0.29375
+age5,WiFetch,32,0,62,248,0.45,0.325
+reference,Airtime-SRPT,32,0,0,0,0.3625,0.2875
+reference,Bundle-SRPT,32,0,0,0,0.3625,0.2875
+reference,Smith bundle-SRPT,32,0,0,0,0.3625,0.2875
+reference,Value-aware SEDF-SAF,32,0,0,0,0.46875,0.31875
+reference,WiFetch,32,0,0,0,0.50625,0.35625
+sigma05,Airtime-SRPT,32,0.05,0,0,0.375,0.3
+sigma05,Bundle-SRPT,32,0.05,0,0,0.375,0.3
+sigma05,Smith bundle-SRPT,32,0.05,0,0,0.375,0.3
+sigma05,Value-aware SEDF-SAF,32,0.05,0,0,0.46875,0.31875
+sigma05,WiFetch,32,0.05,0,0,0.49375,0.34375
+sigma10,Airtime-SRPT,32,0.1,0,0,0.4125,0.3375
+sigma10,Bundle-SRPT,32,0.1,0,0,0.4125,0.3375
+sigma10,Smith bundle-SRPT,32,0.1,0,0,0.4125,0.3375
+sigma10,Value-aware SEDF-SAF,32,0.1,0,0,0.46875,0.31875
+sigma10,WiFetch,32,0.1,0,0,0.4625,0.3375
+sigma15,Airtime-SRPT,32,0.15,0,0,0.3625,0.3125
+sigma15,Bundle-SRPT,32,0.15,0,0,0.3625,0.3125
+sigma15,Smith bundle-SRPT,32,0.15,0,0,0.4125,0.3375
+sigma15,Value-aware SEDF-SAF,32,0.15,0,0,0.4125,0.2875
+sigma15,WiFetch,32,0.15,0,0,0.4625,0.3375
+sigma20,Airtime-SRPT,32,0.2,0,0,0.3625,0.3125
+sigma20,Bundle-SRPT,32,0.2,0,0,0.4125,0.3375
+sigma20,Smith bundle-SRPT,32,0.2,0,0,0.4125,0.3375
+sigma20,Value-aware SEDF-SAF,32,0.2,0,0,0.50625,0.35625
+sigma20,WiFetch,32,0.2,0,0,0.51875,0.36875
+age1,Airtime-SRPT,33,0,12,48,0.4375,0.3375
+age1,Bundle-SRPT,33,0,12,48,0.4375,0.3375
+age1,Smith bundle-SRPT,33,0,12,48,0.4375,0.3375
+age1,Value-aware SEDF-SAF,33,0,12,48,0.38125,0.30625
+age1,WiFetch,33,0,12,48,0.56875,0.39375
+age2,Airtime-SRPT,33,0,25,100,0.3875,0.3125
+age2,Bundle-SRPT,33,0,25,100,0.3875,0.3125
+age2,Smith bundle-SRPT,33,0,25,100,0.4375,0.3375
+age2,Value-aware SEDF-SAF,33,0,25,100,0.38125,0.30625
+age2,WiFetch,33,0,25,100,0.58125,0.40625
+age5,Airtime-SRPT,33,0,62,248,0.3375,0.2875
+age5,Bundle-SRPT,33,0,62,248,0.3375,0.2875
+age5,Smith bundle-SRPT,33,0,62,248,0.3375,0.2875
+age5,Value-aware SEDF-SAF,33,0,62,248,0.3875,0.3125
+age5,WiFetch,33,0,62,248,0.58125,0.40625
+reference,Airtime-SRPT,33,0,0,0,0.3875,0.3125
+reference,Bundle-SRPT,33,0,0,0,0.4375,0.3375
+reference,Smith bundle-SRPT,33,0,0,0,0.4375,0.3375
+reference,Value-aware SEDF-SAF,33,0,0,0,0.43125,0.33125
+reference,WiFetch,33,0,0,0,0.58125,0.40625
+sigma05,Airtime-SRPT,33,0.05,0,0,0.38125,0.30625
+sigma05,Bundle-SRPT,33,0.05,0,0,0.43125,0.33125
+sigma05,Smith bundle-SRPT,33,0.05,0,0,0.43125,0.33125
+sigma05,Value-aware SEDF-SAF,33,0.05,0,0,0.43125,0.33125
+sigma05,WiFetch,33,0.05,0,0,0.43125,0.33125
+sigma10,Airtime-SRPT,33,0.1,0,0,0.38125,0.30625
+sigma10,Bundle-SRPT,33,0.1,0,0,0.43125,0.33125
+sigma10,Smith bundle-SRPT,33,0.1,0,0,0.43125,0.33125
+sigma10,Value-aware SEDF-SAF,33,0.1,0,0,0.38125,0.30625
+sigma10,WiFetch,33,0.1,0,0,0.44375,0.34375
+sigma15,Airtime-SRPT,33,0.15,0,0,0.33125,0.28125
+sigma15,Bundle-SRPT,33,0.15,0,0,0.38125,0.30625
+sigma15,Smith bundle-SRPT,33,0.15,0,0,0.38125,0.30625
+sigma15,Value-aware SEDF-SAF,33,0.15,0,0,0.43125,0.33125
+sigma15,WiFetch,33,0.15,0,0,0.35625,0.28125
+sigma20,Airtime-SRPT,33,0.2,0,0,0.33125,0.28125
+sigma20,Bundle-SRPT,33,0.2,0,0,0.38125,0.30625
+sigma20,Smith bundle-SRPT,33,0.2,0,0,0.38125,0.30625
+sigma20,Value-aware SEDF-SAF,33,0.2,0,0,0.43125,0.33125
+sigma20,WiFetch,33,0.2,0,0,0.35625,0.28125
+age1,Airtime-SRPT,34,0,12,48,0.55625,0.43125
+age1,Bundle-SRPT,34,0,12,48,0.55625,0.43125
+age1,Smith bundle-SRPT,34,0,12,48,0.55625,0.43125
+age1,Value-aware SEDF-SAF,34,0,12,48,0.63125,0.43125
+age1,WiFetch,34,0,12,48,0.5375,0.3625
+age2,Airtime-SRPT,34,0,25,100,0.6,0.475
+age2,Bundle-SRPT,34,0,25,100,0.6,0.475
+age2,Smith bundle-SRPT,34,0,25,100,0.6,0.475
+age2,Value-aware SEDF-SAF,34,0,25,100,0.675,0.475
+age2,WiFetch,34,0,25,100,0.5875,0.4125
+age5,Airtime-SRPT,34,0,62,248,0.55625,0.43125
+age5,Bundle-SRPT,34,0,62,248,0.55625,0.43125
+age5,Smith bundle-SRPT,34,0,62,248,0.50625,0.40625
+age5,Value-aware SEDF-SAF,34,0,62,248,0.63125,0.43125
+age5,WiFetch,34,0,62,248,0.5625,0.3875
+reference,Airtime-SRPT,34,0,0,0,0.56875,0.44375
+reference,Bundle-SRPT,34,0,0,0,0.56875,0.44375
+reference,Smith bundle-SRPT,34,0,0,0,0.56875,0.44375
+reference,Value-aware SEDF-SAF,34,0,0,0,0.65,0.45
+reference,WiFetch,34,0,0,0,0.6375,0.4375
+sigma05,Airtime-SRPT,34,0.05,0,0,0.525,0.425
+sigma05,Bundle-SRPT,34,0.05,0,0,0.525,0.425
+sigma05,Smith bundle-SRPT,34,0.05,0,0,0.475,0.4
+sigma05,Value-aware SEDF-SAF,34,0.05,0,0,0.525,0.4
+sigma05,WiFetch,34,0.05,0,0,0.6,0.45
+sigma10,Airtime-SRPT,34,0.1,0,0,0.525,0.425
+sigma10,Bundle-SRPT,34,0.1,0,0,0.525,0.425
+sigma10,Smith bundle-SRPT,34,0.1,0,0,0.475,0.4
+sigma10,Value-aware SEDF-SAF,34,0.1,0,0,0.525,0.4
+sigma10,WiFetch,34,0.1,0,0,0.55,0.425
+sigma15,Airtime-SRPT,34,0.15,0,0,0.55,0.45
+sigma15,Bundle-SRPT,34,0.15,0,0,0.55,0.45
+sigma15,Smith bundle-SRPT,34,0.15,0,0,0.5,0.425
+sigma15,Value-aware SEDF-SAF,34,0.15,0,0,0.5,0.4
+sigma15,WiFetch,34,0.15,0,0,0.5,0.4
+sigma20,Airtime-SRPT,34,0.2,0,0,0.55,0.45
+sigma20,Bundle-SRPT,34,0.2,0,0,0.55,0.45
+sigma20,Smith bundle-SRPT,34,0.2,0,0,0.6,0.475
+sigma20,Value-aware SEDF-SAF,34,0.2,0,0,0.55,0.425
+sigma20,WiFetch,34,0.2,0,0,0.45,0.35
+age1,Airtime-SRPT,35,0,12,48,0.6,0.475
+age1,Bundle-SRPT,35,0,12,48,0.6,0.475
+age1,Smith bundle-SRPT,35,0,12,48,0.6,0.475
+age1,Value-aware SEDF-SAF,35,0,12,48,0.7,0.525
+age1,WiFetch,35,0,12,48,0.6625,0.5125
+age2,Airtime-SRPT,35,0,25,100,0.6,0.475
+age2,Bundle-SRPT,35,0,25,100,0.6,0.475
+age2,Smith bundle-SRPT,35,0,25,100,0.6,0.475
+age2,Value-aware SEDF-SAF,35,0,25,100,0.7,0.525
+age2,WiFetch,35,0,25,100,0.63125,0.48125
+age5,Airtime-SRPT,35,0,62,248,0.61875,0.49375
+age5,Bundle-SRPT,35,0,62,248,0.61875,0.49375
+age5,Smith bundle-SRPT,35,0,62,248,0.61875,0.49375
+age5,Value-aware SEDF-SAF,35,0,62,248,0.71875,0.54375
+age5,WiFetch,35,0,62,248,0.6625,0.5125
+reference,Airtime-SRPT,35,0,0,0,0.61875,0.49375
+reference,Bundle-SRPT,35,0,0,0,0.61875,0.49375
+reference,Smith bundle-SRPT,35,0,0,0,0.61875,0.49375
+reference,Value-aware SEDF-SAF,35,0,0,0,0.71875,0.54375
+reference,WiFetch,35,0,0,0,0.6625,0.5125
+sigma05,Airtime-SRPT,35,0.05,0,0,0.61875,0.49375
+sigma05,Bundle-SRPT,35,0.05,0,0,0.61875,0.49375
+sigma05,Smith bundle-SRPT,35,0.05,0,0,0.61875,0.49375
+sigma05,Value-aware SEDF-SAF,35,0.05,0,0,0.71875,0.54375
+sigma05,WiFetch,35,0.05,0,0,0.63125,0.48125
+sigma10,Airtime-SRPT,35,0.1,0,0,0.61875,0.49375
+sigma10,Bundle-SRPT,35,0.1,0,0,0.61875,0.49375
+sigma10,Smith bundle-SRPT,35,0.1,0,0,0.61875,0.49375
+sigma10,Value-aware SEDF-SAF,35,0.1,0,0,0.71875,0.54375
+sigma10,WiFetch,35,0.1,0,0,0.63125,0.48125
+sigma15,Airtime-SRPT,35,0.15,0,0,0.65625,0.50625
+sigma15,Bundle-SRPT,35,0.15,0,0,0.65625,0.50625
+sigma15,Smith bundle-SRPT,35,0.15,0,0,0.65625,0.50625
+sigma15,Value-aware SEDF-SAF,35,0.15,0,0,0.65625,0.50625
+sigma15,WiFetch,35,0.15,0,0,0.5875,0.4625
+sigma20,Airtime-SRPT,35,0.2,0,0,0.60625,0.48125
+sigma20,Bundle-SRPT,35,0.2,0,0,0.60625,0.48125
+sigma20,Smith bundle-SRPT,35,0.2,0,0,0.60625,0.48125
+sigma20,Value-aware SEDF-SAF,35,0.2,0,0,0.65625,0.50625
+sigma20,WiFetch,35,0.2,0,0,0.63125,0.48125
+age1,Airtime-SRPT,36,0,12,48,0.5875,0.4625
+age1,Bundle-SRPT,36,0,12,48,0.5875,0.4625
+age1,Smith bundle-SRPT,36,0,12,48,0.5875,0.4625
+age1,Value-aware SEDF-SAF,36,0,12,48,0.53125,0.35625
+age1,WiFetch,36,0,12,48,0.5875,0.4375
+age2,Airtime-SRPT,36,0,25,100,0.6125,0.4625
+age2,Bundle-SRPT,36,0,25,100,0.6125,0.4625
+age2,Smith bundle-SRPT,36,0,25,100,0.5625,0.4375
+age2,Value-aware SEDF-SAF,36,0,25,100,0.58125,0.38125
+age2,WiFetch,36,0,25,100,0.6125,0.4625
+age5,Airtime-SRPT,36,0,62,248,0.6125,0.4625
+age5,Bundle-SRPT,36,0,62,248,0.5625,0.4375
+age5,Smith bundle-SRPT,36,0,62,248,0.5625,0.4375
+age5,Value-aware SEDF-SAF,36,0,62,248,0.58125,0.38125
+age5,WiFetch,36,0,62,248,0.6125,0.4625
+reference,Airtime-SRPT,36,0,0,0,0.5875,0.4625
+reference,Bundle-SRPT,36,0,0,0,0.5875,0.4625
+reference,Smith bundle-SRPT,36,0,0,0,0.5875,0.4625
+reference,Value-aware SEDF-SAF,36,0,0,0,0.53125,0.35625
+reference,WiFetch,36,0,0,0,0.6625,0.4875
+sigma05,Airtime-SRPT,36,0.05,0,0,0.63125,0.48125
+sigma05,Bundle-SRPT,36,0.05,0,0,0.63125,0.48125
+sigma05,Smith bundle-SRPT,36,0.05,0,0,0.63125,0.48125
+sigma05,Value-aware SEDF-SAF,36,0.05,0,0,0.45,0.3
+sigma05,WiFetch,36,0.05,0,0,0.6875,0.4875
+sigma10,Airtime-SRPT,36,0.1,0,0,0.63125,0.48125
+sigma10,Bundle-SRPT,36,0.1,0,0,0.63125,0.48125
+sigma10,Smith bundle-SRPT,36,0.1,0,0,0.63125,0.48125
+sigma10,Value-aware SEDF-SAF,36,0.1,0,0,0.525,0.35
+sigma10,WiFetch,36,0.1,0,0,0.6375,0.4375
+sigma15,Airtime-SRPT,36,0.15,0,0,0.5625,0.4125
+sigma15,Bundle-SRPT,36,0.15,0,0,0.5375,0.4125
+sigma15,Smith bundle-SRPT,36,0.15,0,0,0.5375,0.4125
+sigma15,Value-aware SEDF-SAF,36,0.15,0,0,0.48125,0.30625
+sigma15,WiFetch,36,0.15,0,0,0.5875,0.4125
+sigma20,Airtime-SRPT,36,0.2,0,0,0.53125,0.40625
+sigma20,Bundle-SRPT,36,0.2,0,0,0.58125,0.43125
+sigma20,Smith bundle-SRPT,36,0.2,0,0,0.58125,0.43125
+sigma20,Value-aware SEDF-SAF,36,0.2,0,0,0.43125,0.28125
+sigma20,WiFetch,36,0.2,0,0,0.61875,0.41875
+age1,Airtime-SRPT,37,0,12,48,0.5625,0.4125
+age1,Bundle-SRPT,37,0,12,48,0.5625,0.4125
+age1,Smith bundle-SRPT,37,0,12,48,0.5625,0.4125
+age1,Value-aware SEDF-SAF,37,0,12,48,0.6125,0.4375
+age1,WiFetch,37,0,12,48,0.575,0.4
+age2,Airtime-SRPT,37,0,25,100,0.5,0.375
+age2,Bundle-SRPT,37,0,25,100,0.5,0.375
+age2,Smith bundle-SRPT,37,0,25,100,0.45,0.35
+age2,Value-aware SEDF-SAF,37,0,25,100,0.50625,0.35625
+age2,WiFetch,37,0,25,100,0.5625,0.3875
+age5,Airtime-SRPT,37,0,62,248,0.4875,0.3625
+age5,Bundle-SRPT,37,0,62,248,0.4875,0.3625
+age5,Smith bundle-SRPT,37,0,62,248,0.4875,0.3625
+age5,Value-aware SEDF-SAF,37,0,62,248,0.4375,0.3125
+age5,WiFetch,37,0,62,248,0.55625,0.38125
+reference,Airtime-SRPT,37,0,0,0,0.575,0.425
+reference,Bundle-SRPT,37,0,0,0,0.575,0.425
+reference,Smith bundle-SRPT,37,0,0,0,0.575,0.425
+reference,Value-aware SEDF-SAF,37,0,0,0,0.625,0.45
+reference,WiFetch,37,0,0,0,0.575,0.4
+sigma05,Airtime-SRPT,37,0.05,0,0,0.5625,0.4125
+sigma05,Bundle-SRPT,37,0.05,0,0,0.5625,0.4125
+sigma05,Smith bundle-SRPT,37,0.05,0,0,0.5625,0.4125
+sigma05,Value-aware SEDF-SAF,37,0.05,0,0,0.51875,0.36875
+sigma05,WiFetch,37,0.05,0,0,0.5375,0.3625
+sigma10,Airtime-SRPT,37,0.1,0,0,0.55625,0.40625
+sigma10,Bundle-SRPT,37,0.1,0,0,0.55625,0.40625
+sigma10,Smith bundle-SRPT,37,0.1,0,0,0.55625,0.40625
+sigma10,Value-aware SEDF-SAF,37,0.1,0,0,0.60625,0.43125
+sigma10,WiFetch,37,0.1,0,0,0.44375,0.31875
+sigma15,Airtime-SRPT,37,0.15,0,0,0.55625,0.40625
+sigma15,Bundle-SRPT,37,0.15,0,0,0.55625,0.40625
+sigma15,Smith bundle-SRPT,37,0.15,0,0,0.55625,0.40625
+sigma15,Value-aware SEDF-SAF,37,0.15,0,0,0.4125,0.3125
+sigma15,WiFetch,37,0.15,0,0,0.5,0.35
+sigma20,Airtime-SRPT,37,0.2,0,0,0.50625,0.38125
+sigma20,Bundle-SRPT,37,0.2,0,0,0.50625,0.38125
+sigma20,Smith bundle-SRPT,37,0.2,0,0,0.55625,0.40625
+sigma20,Value-aware SEDF-SAF,37,0.2,0,0,0.4625,0.3375
+sigma20,WiFetch,37,0.2,0,0,0.36875,0.26875
+age1,Airtime-SRPT,38,0,12,48,0.3375,0.2875
+age1,Bundle-SRPT,38,0,12,48,0.3375,0.2875
+age1,Smith bundle-SRPT,38,0,12,48,0.3875,0.3125
+age1,Value-aware SEDF-SAF,38,0,12,48,0.48125,0.33125
+age1,WiFetch,38,0,12,48,0.39375,0.31875
+age2,Airtime-SRPT,38,0,25,100,0.34375,0.29375
+age2,Bundle-SRPT,38,0,25,100,0.44375,0.34375
+age2,Smith bundle-SRPT,38,0,25,100,0.49375,0.36875
+age2,Value-aware SEDF-SAF,38,0,25,100,0.48125,0.33125
+age2,WiFetch,38,0,25,100,0.46875,0.34375
+age5,Airtime-SRPT,38,0,62,248,0.3625,0.2875
+age5,Bundle-SRPT,38,0,62,248,0.3625,0.2875
+age5,Smith bundle-SRPT,38,0,62,248,0.3625,0.2875
+age5,Value-aware SEDF-SAF,38,0,62,248,0.48125,0.33125
+age5,WiFetch,38,0,62,248,0.39375,0.31875
+reference,Airtime-SRPT,38,0,0,0,0.34375,0.29375
+reference,Bundle-SRPT,38,0,0,0,0.39375,0.31875
+reference,Smith bundle-SRPT,38,0,0,0,0.39375,0.31875
+reference,Value-aware SEDF-SAF,38,0,0,0,0.50625,0.33125
+reference,WiFetch,38,0,0,0,0.46875,0.34375
+sigma05,Airtime-SRPT,38,0.05,0,0,0.34375,0.29375
+sigma05,Bundle-SRPT,38,0.05,0,0,0.34375,0.29375
+sigma05,Smith bundle-SRPT,38,0.05,0,0,0.34375,0.29375
+sigma05,Value-aware SEDF-SAF,38,0.05,0,0,0.50625,0.33125
+sigma05,WiFetch,38,0.05,0,0,0.51875,0.36875
+sigma10,Airtime-SRPT,38,0.1,0,0,0.31875,0.26875
+sigma10,Bundle-SRPT,38,0.1,0,0,0.31875,0.26875
+sigma10,Smith bundle-SRPT,38,0.1,0,0,0.36875,0.29375
+sigma10,Value-aware SEDF-SAF,38,0.1,0,0,0.45625,0.30625
+sigma10,WiFetch,38,0.1,0,0,0.3875,0.3125
+sigma15,Airtime-SRPT,38,0.15,0,0,0.31875,0.26875
+sigma15,Bundle-SRPT,38,0.15,0,0,0.31875,0.26875
+sigma15,Smith bundle-SRPT,38,0.15,0,0,0.36875,0.29375
+sigma15,Value-aware SEDF-SAF,38,0.15,0,0,0.44375,0.29375
+sigma15,WiFetch,38,0.15,0,0,0.3875,0.3125
+sigma20,Airtime-SRPT,38,0.2,0,0,0.31875,0.26875
+sigma20,Bundle-SRPT,38,0.2,0,0,0.31875,0.26875
+sigma20,Smith bundle-SRPT,38,0.2,0,0,0.36875,0.29375
+sigma20,Value-aware SEDF-SAF,38,0.2,0,0,0.40625,0.28125
+sigma20,WiFetch,38,0.2,0,0,0.38125,0.30625
+age1,Airtime-SRPT,39,0,12,48,0.40625,0.38125
+age1,Bundle-SRPT,39,0,12,48,0.40625,0.38125
+age1,Smith bundle-SRPT,39,0,12,48,0.40625,0.38125
+age1,Value-aware SEDF-SAF,39,0,12,48,0.5,0.4
+age1,WiFetch,39,0,12,48,0.44375,0.36875
+age2,Airtime-SRPT,39,0,25,100,0.40625,0.38125
+age2,Bundle-SRPT,39,0,25,100,0.40625,0.38125
+age2,Smith bundle-SRPT,39,0,25,100,0.40625,0.38125
+age2,Value-aware SEDF-SAF,39,0,25,100,0.50625,0.40625
+age2,WiFetch,39,0,25,100,0.41875,0.34375
+age5,Airtime-SRPT,39,0,62,248,0.35625,0.33125
+age5,Bundle-SRPT,39,0,62,248,0.35625,0.33125
+age5,Smith bundle-SRPT,39,0,62,248,0.30625,0.30625
+age5,Value-aware SEDF-SAF,39,0,62,248,0.475,0.375
+age5,WiFetch,39,0,62,248,0.44375,0.36875
+reference,Airtime-SRPT,39,0,0,0,0.38125,0.35625
+reference,Bundle-SRPT,39,0,0,0,0.38125,0.35625
+reference,Smith bundle-SRPT,39,0,0,0,0.38125,0.35625
+reference,Value-aware SEDF-SAF,39,0,0,0,0.475,0.375
+reference,WiFetch,39,0,0,0,0.4125,0.3375
+sigma05,Airtime-SRPT,39,0.05,0,0,0.38125,0.35625
+sigma05,Bundle-SRPT,39,0.05,0,0,0.38125,0.35625
+sigma05,Smith bundle-SRPT,39,0.05,0,0,0.38125,0.35625
+sigma05,Value-aware SEDF-SAF,39,0.05,0,0,0.45,0.35
+sigma05,WiFetch,39,0.05,0,0,0.4375,0.3625
+sigma10,Airtime-SRPT,39,0.1,0,0,0.40625,0.38125
+sigma10,Bundle-SRPT,39,0.1,0,0,0.40625,0.38125
+sigma10,Smith bundle-SRPT,39,0.1,0,0,0.40625,0.38125
+sigma10,Value-aware SEDF-SAF,39,0.1,0,0,0.5,0.4
+sigma10,WiFetch,39,0.1,0,0,0.43125,0.35625
+sigma15,Airtime-SRPT,39,0.15,0,0,0.43125,0.40625
+sigma15,Bundle-SRPT,39,0.15,0,0,0.43125,0.40625
+sigma15,Smith bundle-SRPT,39,0.15,0,0,0.43125,0.40625
+sigma15,Value-aware SEDF-SAF,39,0.15,0,0,0.50625,0.38125
+sigma15,WiFetch,39,0.15,0,0,0.4375,0.3625
+sigma20,Airtime-SRPT,39,0.2,0,0,0.3875,0.3625
+sigma20,Bundle-SRPT,39,0.2,0,0,0.3875,0.3625
+sigma20,Smith bundle-SRPT,39,0.2,0,0,0.3875,0.3625
+sigma20,Value-aware SEDF-SAF,39,0.2,0,0,0.51875,0.39375
+sigma20,WiFetch,39,0.2,0,0,0.4375,0.3625
+age1,Airtime-SRPT,40,0,12,48,0.3625,0.3375
+age1,Bundle-SRPT,40,0,12,48,0.4125,0.3625
+age1,Smith bundle-SRPT,40,0,12,48,0.4625,0.3875
+age1,Value-aware SEDF-SAF,40,0,12,48,0.525,0.4
+age1,WiFetch,40,0,12,48,0.4625,0.3875
+age2,Airtime-SRPT,40,0,25,100,0.39375,0.36875
+age2,Bundle-SRPT,40,0,25,100,0.44375,0.39375
+age2,Smith bundle-SRPT,40,0,25,100,0.49375,0.41875
+age2,Value-aware SEDF-SAF,40,0,25,100,0.5875,0.4375
+age2,WiFetch,40,0,25,100,0.49375,0.41875
+age5,Airtime-SRPT,40,0,62,248,0.41875,0.36875
+age5,Bundle-SRPT,40,0,62,248,0.41875,0.36875
+age5,Smith bundle-SRPT,40,0,62,248,0.46875,0.39375
+age5,Value-aware SEDF-SAF,40,0,62,248,0.5625,0.4125
+age5,WiFetch,40,0,62,248,0.41875,0.34375
+reference,Airtime-SRPT,40,0,0,0,0.48125,0.40625
+reference,Bundle-SRPT,40,0,0,0,0.43125,0.38125
+reference,Smith bundle-SRPT,40,0,0,0,0.53125,0.43125
+reference,Value-aware SEDF-SAF,40,0,0,0,0.54375,0.41875
+reference,WiFetch,40,0,0,0,0.55,0.45
+sigma05,Airtime-SRPT,40,0.05,0,0,0.4125,0.3625
+sigma05,Bundle-SRPT,40,0.05,0,0,0.4625,0.3875
+sigma05,Smith bundle-SRPT,40,0.05,0,0,0.5125,0.4125
+sigma05,Value-aware SEDF-SAF,40,0.05,0,0,0.5375,0.4125
+sigma05,WiFetch,40,0.05,0,0,0.4875,0.3875
+sigma10,Airtime-SRPT,40,0.1,0,0,0.41875,0.36875
+sigma10,Bundle-SRPT,40,0.1,0,0,0.51875,0.41875
+sigma10,Smith bundle-SRPT,40,0.1,0,0,0.49375,0.39375
+sigma10,Value-aware SEDF-SAF,40,0.1,0,0,0.5375,0.4125
+sigma10,WiFetch,40,0.1,0,0,0.4375,0.3625
+sigma15,Airtime-SRPT,40,0.15,0,0,0.41875,0.36875
+sigma15,Bundle-SRPT,40,0.15,0,0,0.51875,0.41875
+sigma15,Smith bundle-SRPT,40,0.15,0,0,0.51875,0.41875
+sigma15,Value-aware SEDF-SAF,40,0.15,0,0,0.5375,0.4125
+sigma15,WiFetch,40,0.15,0,0,0.45625,0.38125
+sigma20,Airtime-SRPT,40,0.2,0,0,0.4125,0.3625
+sigma20,Bundle-SRPT,40,0.2,0,0,0.46875,0.39375
+sigma20,Smith bundle-SRPT,40,0.2,0,0,0.46875,0.39375
+sigma20,Value-aware SEDF-SAF,40,0.2,0,0,0.4875,0.3875
+sigma20,WiFetch,40,0.2,0,0,0.4875,0.3875
+age1,Airtime-SRPT,41,0,12,48,0.3625,0.3375
+age1,Bundle-SRPT,41,0,12,48,0.3625,0.3375
+age1,Smith bundle-SRPT,41,0,12,48,0.3625,0.3375
+age1,Value-aware SEDF-SAF,41,0,12,48,0.36875,0.26875
+age1,WiFetch,41,0,12,48,0.45625,0.35625
+age2,Airtime-SRPT,41,0,25,100,0.36875,0.34375
+age2,Bundle-SRPT,41,0,25,100,0.36875,0.34375
+age2,Smith bundle-SRPT,41,0,25,100,0.36875,0.34375
+age2,Value-aware SEDF-SAF,41,0,25,100,0.36875,0.26875
+age2,WiFetch,41,0,25,100,0.33125,0.28125
+age5,Airtime-SRPT,41,0,62,248,0.36875,0.34375
+age5,Bundle-SRPT,41,0,62,248,0.36875,0.34375
+age5,Smith bundle-SRPT,41,0,62,248,0.36875,0.34375
+age5,Value-aware SEDF-SAF,41,0,62,248,0.36875,0.26875
+age5,WiFetch,41,0,62,248,0.375,0.3
+reference,Airtime-SRPT,41,0,0,0,0.36875,0.34375
+reference,Bundle-SRPT,41,0,0,0,0.36875,0.34375
+reference,Smith bundle-SRPT,41,0,0,0,0.36875,0.34375
+reference,Value-aware SEDF-SAF,41,0,0,0,0.36875,0.26875
+reference,WiFetch,41,0,0,0,0.45,0.35
+sigma05,Airtime-SRPT,41,0.05,0,0,0.36875,0.34375
+sigma05,Bundle-SRPT,41,0.05,0,0,0.36875,0.34375
+sigma05,Smith bundle-SRPT,41,0.05,0,0,0.36875,0.34375
+sigma05,Value-aware SEDF-SAF,41,0.05,0,0,0.45,0.3
+sigma05,WiFetch,41,0.05,0,0,0.40625,0.33125
+sigma10,Airtime-SRPT,41,0.1,0,0,0.3875,0.3625
+sigma10,Bundle-SRPT,41,0.1,0,0,0.3875,0.3625
+sigma10,Smith bundle-SRPT,41,0.1,0,0,0.3875,0.3625
+sigma10,Value-aware SEDF-SAF,41,0.1,0,0,0.35,0.25
+sigma10,WiFetch,41,0.1,0,0,0.48125,0.38125
+sigma15,Airtime-SRPT,41,0.15,0,0,0.4125,0.3875
+sigma15,Bundle-SRPT,41,0.15,0,0,0.4125,0.3875
+sigma15,Smith bundle-SRPT,41,0.15,0,0,0.4125,0.3875
+sigma15,Value-aware SEDF-SAF,41,0.15,0,0,0.35,0.25
+sigma15,WiFetch,41,0.15,0,0,0.55,0.425
+sigma20,Airtime-SRPT,41,0.2,0,0,0.4125,0.3875
+sigma20,Bundle-SRPT,41,0.2,0,0,0.4125,0.3875
+sigma20,Smith bundle-SRPT,41,0.2,0,0,0.4125,0.3875
+sigma20,Value-aware SEDF-SAF,41,0.2,0,0,0.475,0.35
+sigma20,WiFetch,41,0.2,0,0,0.40625,0.33125
+age1,Airtime-SRPT,42,0,12,48,0.36875,0.29375
+age1,Bundle-SRPT,42,0,12,48,0.36875,0.29375
+age1,Smith bundle-SRPT,42,0,12,48,0.36875,0.29375
+age1,Value-aware SEDF-SAF,42,0,12,48,0.41875,0.26875
+age1,WiFetch,42,0,12,48,0.53125,0.35625
+age2,Airtime-SRPT,42,0,25,100,0.36875,0.29375
+age2,Bundle-SRPT,42,0,25,100,0.36875,0.29375
+age2,Smith bundle-SRPT,42,0,25,100,0.36875,0.29375
+age2,Value-aware SEDF-SAF,42,0,25,100,0.41875,0.26875
+age2,WiFetch,42,0,25,100,0.54375,0.36875
+age5,Airtime-SRPT,42,0,62,248,0.34375,0.29375
+age5,Bundle-SRPT,42,0,62,248,0.39375,0.31875
+age5,Smith bundle-SRPT,42,0,62,248,0.34375,0.29375
+age5,Value-aware SEDF-SAF,42,0,62,248,0.425,0.275
+age5,WiFetch,42,0,62,248,0.425,0.3
+reference,Airtime-SRPT,42,0,0,0,0.3875,0.3125
+reference,Bundle-SRPT,42,0,0,0,0.3875,0.3125
+reference,Smith bundle-SRPT,42,0,0,0,0.3375,0.2875
+reference,Value-aware SEDF-SAF,42,0,0,0,0.41875,0.26875
+reference,WiFetch,42,0,0,0,0.5375,0.3625
+sigma05,Airtime-SRPT,42,0.05,0,0,0.41875,0.31875
+sigma05,Bundle-SRPT,42,0.05,0,0,0.41875,0.31875
+sigma05,Smith bundle-SRPT,42,0.05,0,0,0.41875,0.31875
+sigma05,Value-aware SEDF-SAF,42,0.05,0,0,0.46875,0.29375
+sigma05,WiFetch,42,0.05,0,0,0.4375,0.3125
+sigma10,Airtime-SRPT,42,0.1,0,0,0.41875,0.31875
+sigma10,Bundle-SRPT,42,0.1,0,0,0.41875,0.31875
+sigma10,Smith bundle-SRPT,42,0.1,0,0,0.41875,0.31875
+sigma10,Value-aware SEDF-SAF,42,0.1,0,0,0.44375,0.26875
+sigma10,WiFetch,42,0.1,0,0,0.51875,0.34375
+sigma15,Airtime-SRPT,42,0.15,0,0,0.41875,0.31875
+sigma15,Bundle-SRPT,42,0.15,0,0,0.41875,0.31875
+sigma15,Smith bundle-SRPT,42,0.15,0,0,0.4125,0.3125
+sigma15,Value-aware SEDF-SAF,42,0.15,0,0,0.49375,0.34375
+sigma15,WiFetch,42,0.15,0,0,0.49375,0.34375
+sigma20,Airtime-SRPT,42,0.2,0,0,0.41875,0.31875
+sigma20,Bundle-SRPT,42,0.2,0,0,0.41875,0.31875
+sigma20,Smith bundle-SRPT,42,0.2,0,0,0.41875,0.31875
+sigma20,Value-aware SEDF-SAF,42,0.2,0,0,0.39375,0.26875
+sigma20,WiFetch,42,0.2,0,0,0.46875,0.31875
+age1,Airtime-SRPT,43,0,12,48,0.45,0.375
+age1,Bundle-SRPT,43,0,12,48,0.45,0.375
+age1,Smith bundle-SRPT,43,0,12,48,0.45,0.375
+age1,Value-aware SEDF-SAF,43,0,12,48,0.36875,0.29375
+age1,WiFetch,43,0,12,48,0.45625,0.35625
+age2,Airtime-SRPT,43,0,25,100,0.375,0.325
+age2,Bundle-SRPT,43,0,25,100,0.375,0.325
+age2,Smith bundle-SRPT,43,0,25,100,0.425,0.35
+age2,Value-aware SEDF-SAF,43,0,25,100,0.38125,0.30625
+age2,WiFetch,43,0,25,100,0.4875,0.3875
+age5,Airtime-SRPT,43,0,62,248,0.4625,0.3875
+age5,Bundle-SRPT,43,0,62,248,0.3625,0.3375
+age5,Smith bundle-SRPT,43,0,62,248,0.4125,0.3625
+age5,Value-aware SEDF-SAF,43,0,62,248,0.4,0.325
+age5,WiFetch,43,0,62,248,0.48125,0.38125
+reference,Airtime-SRPT,43,0,0,0,0.425,0.375
+reference,Bundle-SRPT,43,0,0,0,0.425,0.375
+reference,Smith bundle-SRPT,43,0,0,0,0.475,0.4
+reference,Value-aware SEDF-SAF,43,0,0,0,0.3875,0.3125
+reference,WiFetch,43,0,0,0,0.48125,0.38125
+sigma05,Airtime-SRPT,43,0.05,0,0,0.40625,0.35625
+sigma05,Bundle-SRPT,43,0.05,0,0,0.40625,0.35625
+sigma05,Smith bundle-SRPT,43,0.05,0,0,0.45625,0.38125
+sigma05,Value-aware SEDF-SAF,43,0.05,0,0,0.325,0.275
+sigma05,WiFetch,43,0.05,0,0,0.4375,0.3625
+sigma10,Airtime-SRPT,43,0.1,0,0,0.3875,0.3375
+sigma10,Bundle-SRPT,43,0.1,0,0,0.3875,0.3375
+sigma10,Smith bundle-SRPT,43,0.1,0,0,0.3875,0.3375
+sigma10,Value-aware SEDF-SAF,43,0.1,0,0,0.30625,0.25625
+sigma10,WiFetch,43,0.1,0,0,0.41875,0.34375
+sigma15,Airtime-SRPT,43,0.15,0,0,0.40625,0.35625
+sigma15,Bundle-SRPT,43,0.15,0,0,0.40625,0.35625
+sigma15,Smith bundle-SRPT,43,0.15,0,0,0.43125,0.35625
+sigma15,Value-aware SEDF-SAF,43,0.15,0,0,0.35,0.275
+sigma15,WiFetch,43,0.15,0,0,0.4125,0.3375
+sigma20,Airtime-SRPT,43,0.2,0,0,0.39375,0.34375
+sigma20,Bundle-SRPT,43,0.2,0,0,0.36875,0.31875
+sigma20,Smith bundle-SRPT,43,0.2,0,0,0.41875,0.34375
+sigma20,Value-aware SEDF-SAF,43,0.2,0,0,0.36875,0.29375
+sigma20,WiFetch,43,0.2,0,0,0.425,0.325
+age1,Airtime-SRPT,44,0,12,48,0.58125,0.43125
+age1,Bundle-SRPT,44,0,12,48,0.58125,0.43125
+age1,Smith bundle-SRPT,44,0,12,48,0.58125,0.43125
+age1,Value-aware SEDF-SAF,44,0,12,48,0.625,0.4
+age1,WiFetch,44,0,12,48,0.61875,0.41875
+age2,Airtime-SRPT,44,0,25,100,0.575,0.425
+age2,Bundle-SRPT,44,0,25,100,0.575,0.425
+age2,Smith bundle-SRPT,44,0,25,100,0.525,0.4
+age2,Value-aware SEDF-SAF,44,0,25,100,0.575,0.375
+age2,WiFetch,44,0,25,100,0.56875,0.39375
+age5,Airtime-SRPT,44,0,62,248,0.58125,0.43125
+age5,Bundle-SRPT,44,0,62,248,0.58125,0.43125
+age5,Smith bundle-SRPT,44,0,62,248,0.58125,0.43125
+age5,Value-aware SEDF-SAF,44,0,62,248,0.625,0.4
+age5,WiFetch,44,0,62,248,0.49375,0.36875
+reference,Airtime-SRPT,44,0,0,0,0.575,0.425
+reference,Bundle-SRPT,44,0,0,0,0.575,0.425
+reference,Smith bundle-SRPT,44,0,0,0,0.575,0.425
+reference,Value-aware SEDF-SAF,44,0,0,0,0.625,0.4
+reference,WiFetch,44,0,0,0,0.625,0.45
+sigma05,Airtime-SRPT,44,0.05,0,0,0.575,0.425
+sigma05,Bundle-SRPT,44,0.05,0,0,0.575,0.425
+sigma05,Smith bundle-SRPT,44,0.05,0,0,0.575,0.425
+sigma05,Value-aware SEDF-SAF,44,0.05,0,0,0.625,0.4
+sigma05,WiFetch,44,0.05,0,0,0.56875,0.41875
+sigma10,Airtime-SRPT,44,0.1,0,0,0.51875,0.39375
+sigma10,Bundle-SRPT,44,0.1,0,0,0.51875,0.39375
+sigma10,Smith bundle-SRPT,44,0.1,0,0,0.51875,0.39375
+sigma10,Value-aware SEDF-SAF,44,0.1,0,0,0.625,0.4
+sigma10,WiFetch,44,0.1,0,0,0.56875,0.41875
+sigma15,Airtime-SRPT,44,0.15,0,0,0.51875,0.39375
+sigma15,Bundle-SRPT,44,0.15,0,0,0.51875,0.39375
+sigma15,Smith bundle-SRPT,44,0.15,0,0,0.51875,0.39375
+sigma15,Value-aware SEDF-SAF,44,0.15,0,0,0.625,0.4
+sigma15,WiFetch,44,0.15,0,0,0.51875,0.39375
+sigma20,Airtime-SRPT,44,0.2,0,0,0.51875,0.39375
+sigma20,Bundle-SRPT,44,0.2,0,0,0.51875,0.39375
+sigma20,Smith bundle-SRPT,44,0.2,0,0,0.51875,0.39375
+sigma20,Value-aware SEDF-SAF,44,0.2,0,0,0.65,0.425
+sigma20,WiFetch,44,0.2,0,0,0.51875,0.39375
+age1,Airtime-SRPT,45,0,12,48,0.40625,0.30625
+age1,Bundle-SRPT,45,0,12,48,0.40625,0.30625
+age1,Smith bundle-SRPT,45,0,12,48,0.35625,0.28125
+age1,Value-aware SEDF-SAF,45,0,12,48,0.6,0.375
+age1,WiFetch,45,0,12,48,0.55625,0.38125
+age2,Airtime-SRPT,45,0,25,100,0.30625,0.25625
+age2,Bundle-SRPT,45,0,25,100,0.35625,0.28125
+age2,Smith bundle-SRPT,45,0,25,100,0.35625,0.28125
+age2,Value-aware SEDF-SAF,45,0,25,100,0.55,0.35
+age2,WiFetch,45,0,25,100,0.5,0.35
+age5,Airtime-SRPT,45,0,62,248,0.4,0.3
+age5,Bundle-SRPT,45,0,62,248,0.4,0.3
+age5,Smith bundle-SRPT,45,0,62,248,0.4,0.3
+age5,Value-aware SEDF-SAF,45,0,62,248,0.5125,0.3375
+age5,WiFetch,45,0,62,248,0.53125,0.35625
+reference,Airtime-SRPT,45,0,0,0,0.35625,0.28125
+reference,Bundle-SRPT,45,0,0,0,0.40625,0.30625
+reference,Smith bundle-SRPT,45,0,0,0,0.40625,0.30625
+reference,Value-aware SEDF-SAF,45,0,0,0,0.6,0.375
+reference,WiFetch,45,0,0,0,0.55625,0.38125
+sigma05,Airtime-SRPT,45,0.05,0,0,0.40625,0.30625
+sigma05,Bundle-SRPT,45,0.05,0,0,0.40625,0.30625
+sigma05,Smith bundle-SRPT,45,0.05,0,0,0.35625,0.28125
+sigma05,Value-aware SEDF-SAF,45,0.05,0,0,0.5,0.325
+sigma05,WiFetch,45,0.05,0,0,0.55625,0.38125
+sigma10,Airtime-SRPT,45,0.1,0,0,0.40625,0.30625
+sigma10,Bundle-SRPT,45,0.1,0,0,0.40625,0.30625
+sigma10,Smith bundle-SRPT,45,0.1,0,0,0.40625,0.30625
+sigma10,Value-aware SEDF-SAF,45,0.1,0,0,0.5875,0.3875
+sigma10,WiFetch,45,0.1,0,0,0.55625,0.38125
+sigma15,Airtime-SRPT,45,0.15,0,0,0.35625,0.28125
+sigma15,Bundle-SRPT,45,0.15,0,0,0.30625,0.25625
+sigma15,Smith bundle-SRPT,45,0.15,0,0,0.35625,0.28125
+sigma15,Value-aware SEDF-SAF,45,0.15,0,0,0.50625,0.35625
+sigma15,WiFetch,45,0.15,0,0,0.55625,0.38125
+sigma20,Airtime-SRPT,45,0.2,0,0,0.35625,0.28125
+sigma20,Bundle-SRPT,45,0.2,0,0,0.30625,0.25625
+sigma20,Smith bundle-SRPT,45,0.2,0,0,0.40625,0.30625
+sigma20,Value-aware SEDF-SAF,45,0.2,0,0,0.5,0.35
+sigma20,WiFetch,45,0.2,0,0,0.50625,0.35625
+age1,Airtime-SRPT,46,0,12,48,0.225,0.175
+age1,Bundle-SRPT,46,0,12,48,0.225,0.175
+age1,Smith bundle-SRPT,46,0,12,48,0.325,0.225
+age1,Value-aware SEDF-SAF,46,0,12,48,0.475,0.275
+age1,WiFetch,46,0,12,48,0.4,0.275
+age2,Airtime-SRPT,46,0,25,100,0.2,0.15
+age2,Bundle-SRPT,46,0,25,100,0.2,0.15
+age2,Smith bundle-SRPT,46,0,25,100,0.3,0.2
+age2,Value-aware SEDF-SAF,46,0,25,100,0.45,0.25
+age2,WiFetch,46,0,25,100,0.375,0.25
+age5,Airtime-SRPT,46,0,62,248,0.25,0.2
+age5,Bundle-SRPT,46,0,62,248,0.25,0.2
+age5,Smith bundle-SRPT,46,0,62,248,0.25,0.2
+age5,Value-aware SEDF-SAF,46,0,62,248,0.45,0.25
+age5,WiFetch,46,0,62,248,0.45,0.3
+reference,Airtime-SRPT,46,0,0,0,0.225,0.175
+reference,Bundle-SRPT,46,0,0,0,0.225,0.175
+reference,Smith bundle-SRPT,46,0,0,0,0.225,0.175
+reference,Value-aware SEDF-SAF,46,0,0,0,0.475,0.275
+reference,WiFetch,46,0,0,0,0.4,0.275
+sigma05,Airtime-SRPT,46,0.05,0,0,0.225,0.175
+sigma05,Bundle-SRPT,46,0.05,0,0,0.225,0.175
+sigma05,Smith bundle-SRPT,46,0.05,0,0,0.225,0.175
+sigma05,Value-aware SEDF-SAF,46,0.05,0,0,0.425,0.225
+sigma05,WiFetch,46,0.05,0,0,0.425,0.275
+sigma10,Airtime-SRPT,46,0.1,0,0,0.225,0.175
+sigma10,Bundle-SRPT,46,0.1,0,0,0.225,0.175
+sigma10,Smith bundle-SRPT,46,0.1,0,0,0.225,0.175
+sigma10,Value-aware SEDF-SAF,46,0.1,0,0,0.375,0.2
+sigma10,WiFetch,46,0.1,0,0,0.45,0.275
+sigma15,Airtime-SRPT,46,0.15,0,0,0.225,0.175
+sigma15,Bundle-SRPT,46,0.15,0,0,0.225,0.175
+sigma15,Smith bundle-SRPT,46,0.15,0,0,0.225,0.175
+sigma15,Value-aware SEDF-SAF,46,0.15,0,0,0.375,0.2
+sigma15,WiFetch,46,0.15,0,0,0.425,0.275
+sigma20,Airtime-SRPT,46,0.2,0,0,0.28125,0.20625
+sigma20,Bundle-SRPT,46,0.2,0,0,0.28125,0.20625
+sigma20,Smith bundle-SRPT,46,0.2,0,0,0.28125,0.20625
+sigma20,Value-aware SEDF-SAF,46,0.2,0,0,0.35,0.2
+sigma20,WiFetch,46,0.2,0,0,0.4875,0.3125
+age1,Airtime-SRPT,47,0,12,48,0.63125,0.45625
+age1,Bundle-SRPT,47,0,12,48,0.68125,0.48125
+age1,Smith bundle-SRPT,47,0,12,48,0.58125,0.43125
+age1,Value-aware SEDF-SAF,47,0,12,48,0.60625,0.43125
+age1,WiFetch,47,0,12,48,0.58125,0.40625
+age2,Airtime-SRPT,47,0,25,100,0.60625,0.43125
+age2,Bundle-SRPT,47,0,25,100,0.60625,0.43125
+age2,Smith bundle-SRPT,47,0,25,100,0.60625,0.43125
+age2,Value-aware SEDF-SAF,47,0,25,100,0.65625,0.43125
+age2,WiFetch,47,0,25,100,0.60625,0.43125
+age5,Airtime-SRPT,47,0,62,248,0.58125,0.43125
+age5,Bundle-SRPT,47,0,62,248,0.58125,0.43125
+age5,Smith bundle-SRPT,47,0,62,248,0.58125,0.43125
+age5,Value-aware SEDF-SAF,47,0,62,248,0.65,0.45
+age5,WiFetch,47,0,62,248,0.55625,0.40625
+reference,Airtime-SRPT,47,0,0,0,0.65625,0.45625
+reference,Bundle-SRPT,47,0,0,0,0.65625,0.45625
+reference,Smith bundle-SRPT,47,0,0,0,0.65625,0.45625
+reference,Value-aware SEDF-SAF,47,0,0,0,0.625,0.425
+reference,WiFetch,47,0,0,0,0.58125,0.40625
+sigma05,Airtime-SRPT,47,0.05,0,0,0.60625,0.43125
+sigma05,Bundle-SRPT,47,0.05,0,0,0.60625,0.43125
+sigma05,Smith bundle-SRPT,47,0.05,0,0,0.50625,0.38125
+sigma05,Value-aware SEDF-SAF,47,0.05,0,0,0.48125,0.35625
+sigma05,WiFetch,47,0.05,0,0,0.55625,0.40625
+sigma10,Airtime-SRPT,47,0.1,0,0,0.58125,0.43125
+sigma10,Bundle-SRPT,47,0.1,0,0,0.63125,0.45625
+sigma10,Smith bundle-SRPT,47,0.1,0,0,0.58125,0.43125
+sigma10,Value-aware SEDF-SAF,47,0.1,0,0,0.65625,0.45625
+sigma10,WiFetch,47,0.1,0,0,0.60625,0.43125
+sigma15,Airtime-SRPT,47,0.15,0,0,0.625,0.475
+sigma15,Bundle-SRPT,47,0.15,0,0,0.675,0.5
+sigma15,Smith bundle-SRPT,47,0.15,0,0,0.625,0.475
+sigma15,Value-aware SEDF-SAF,47,0.15,0,0,0.625,0.425
+sigma15,WiFetch,47,0.15,0,0,0.7,0.5
+sigma20,Airtime-SRPT,47,0.2,0,0,0.61875,0.46875
+sigma20,Bundle-SRPT,47,0.2,0,0,0.61875,0.46875
+sigma20,Smith bundle-SRPT,47,0.2,0,0,0.56875,0.44375
+sigma20,Value-aware SEDF-SAF,47,0.2,0,0,0.59375,0.41875
+sigma20,WiFetch,47,0.2,0,0,0.575,0.425
+age1,Airtime-SRPT,48,0,12,48,0.35625,0.30625
+age1,Bundle-SRPT,48,0,12,48,0.35625,0.30625
+age1,Smith bundle-SRPT,48,0,12,48,0.33125,0.28125
+age1,Value-aware SEDF-SAF,48,0,12,48,0.5,0.325
+age1,WiFetch,48,0,12,48,0.45,0.325
+age2,Airtime-SRPT,48,0,25,100,0.41875,0.34375
+age2,Bundle-SRPT,48,0,25,100,0.46875,0.36875
+age2,Smith bundle-SRPT,48,0,25,100,0.4375,0.3375
+age2,Value-aware SEDF-SAF,48,0,25,100,0.5,0.325
+age2,WiFetch,48,0,25,100,0.50625,0.35625
+age5,Airtime-SRPT,48,0,62,248,0.30625,0.28125
+age5,Bundle-SRPT,48,0,62,248,0.28125,0.25625
+age5,Smith bundle-SRPT,48,0,62,248,0.38125,0.30625
+age5,Value-aware SEDF-SAF,48,0,62,248,0.5,0.325
+age5,WiFetch,48,0,62,248,0.48125,0.33125
+reference,Airtime-SRPT,48,0,0,0,0.40625,0.33125
+reference,Bundle-SRPT,48,0,0,0,0.45625,0.35625
+reference,Smith bundle-SRPT,48,0,0,0,0.40625,0.33125
+reference,Value-aware SEDF-SAF,48,0,0,0,0.5,0.325
+reference,WiFetch,48,0,0,0,0.50625,0.35625
+sigma05,Airtime-SRPT,48,0.05,0,0,0.41875,0.34375
+sigma05,Bundle-SRPT,48,0.05,0,0,0.41875,0.34375
+sigma05,Smith bundle-SRPT,48,0.05,0,0,0.41875,0.34375
+sigma05,Value-aware SEDF-SAF,48,0.05,0,0,0.5,0.325
+sigma05,WiFetch,48,0.05,0,0,0.50625,0.33125
+sigma10,Airtime-SRPT,48,0.1,0,0,0.41875,0.34375
+sigma10,Bundle-SRPT,48,0.1,0,0,0.41875,0.34375
+sigma10,Smith bundle-SRPT,48,0.1,0,0,0.45625,0.35625
+sigma10,Value-aware SEDF-SAF,48,0.1,0,0,0.5,0.325
+sigma10,WiFetch,48,0.1,0,0,0.50625,0.33125
+sigma15,Airtime-SRPT,48,0.15,0,0,0.46875,0.36875
+sigma15,Bundle-SRPT,48,0.15,0,0,0.46875,0.36875
+sigma15,Smith bundle-SRPT,48,0.15,0,0,0.45625,0.35625
+sigma15,Value-aware SEDF-SAF,48,0.15,0,0,0.5,0.325
+sigma15,WiFetch,48,0.15,0,0,0.525,0.35
+sigma20,Airtime-SRPT,48,0.2,0,0,0.44375,0.34375
+sigma20,Bundle-SRPT,48,0.2,0,0,0.44375,0.34375
+sigma20,Smith bundle-SRPT,48,0.2,0,0,0.38125,0.30625
+sigma20,Value-aware SEDF-SAF,48,0.2,0,0,0.50625,0.33125
+sigma20,WiFetch,48,0.2,0,0,0.525,0.375
+age1,Airtime-SRPT,49,0,12,48,0.4375,0.4125
+age1,Bundle-SRPT,49,0,12,48,0.4375,0.4125
+age1,Smith bundle-SRPT,49,0,12,48,0.4375,0.4125
+age1,Value-aware SEDF-SAF,49,0,12,48,0.50625,0.40625
+age1,WiFetch,49,0,12,48,0.48125,0.43125
+age2,Airtime-SRPT,49,0,25,100,0.40625,0.38125
+age2,Bundle-SRPT,49,0,25,100,0.40625,0.38125
+age2,Smith bundle-SRPT,49,0,25,100,0.40625,0.38125
+age2,Value-aware SEDF-SAF,49,0,25,100,0.44375,0.34375
+age2,WiFetch,49,0,25,100,0.46875,0.41875
+age5,Airtime-SRPT,49,0,62,248,0.4375,0.4125
+age5,Bundle-SRPT,49,0,62,248,0.4375,0.4125
+age5,Smith bundle-SRPT,49,0,62,248,0.4375,0.4125
+age5,Value-aware SEDF-SAF,49,0,62,248,0.525,0.425
+age5,WiFetch,49,0,62,248,0.475,0.4
+reference,Airtime-SRPT,49,0,0,0,0.38125,0.38125
+reference,Bundle-SRPT,49,0,0,0,0.43125,0.40625
+reference,Smith bundle-SRPT,49,0,0,0,0.43125,0.40625
+reference,Value-aware SEDF-SAF,49,0,0,0,0.51875,0.41875
+reference,WiFetch,49,0,0,0,0.48125,0.43125
+sigma05,Airtime-SRPT,49,0.05,0,0,0.38125,0.38125
+sigma05,Bundle-SRPT,49,0.05,0,0,0.38125,0.38125
+sigma05,Smith bundle-SRPT,49,0.05,0,0,0.43125,0.40625
+sigma05,Value-aware SEDF-SAF,49,0.05,0,0,0.54375,0.44375
+sigma05,WiFetch,49,0.05,0,0,0.49375,0.41875
+sigma10,Airtime-SRPT,49,0.1,0,0,0.35,0.35
+sigma10,Bundle-SRPT,49,0.1,0,0,0.35,0.35
+sigma10,Smith bundle-SRPT,49,0.1,0,0,0.4,0.375
+sigma10,Value-aware SEDF-SAF,49,0.1,0,0,0.51875,0.41875
+sigma10,WiFetch,49,0.1,0,0,0.425,0.375
+sigma15,Airtime-SRPT,49,0.15,0,0,0.35,0.35
+sigma15,Bundle-SRPT,49,0.15,0,0,0.35,0.35
+sigma15,Smith bundle-SRPT,49,0.15,0,0,0.4,0.375
+sigma15,Value-aware SEDF-SAF,49,0.15,0,0,0.5,0.425
+sigma15,WiFetch,49,0.15,0,0,0.48125,0.40625
+sigma20,Airtime-SRPT,49,0.2,0,0,0.35,0.35
+sigma20,Bundle-SRPT,49,0.2,0,0,0.35,0.35
+sigma20,Smith bundle-SRPT,49,0.2,0,0,0.45,0.4
+sigma20,Value-aware SEDF-SAF,49,0.2,0,0,0.45,0.375
+sigma20,WiFetch,49,0.2,0,0,0.475,0.4
+age1,Airtime-SRPT,50,0,12,48,0.2375,0.2125
+age1,Bundle-SRPT,50,0,12,48,0.2375,0.2125
+age1,Smith bundle-SRPT,50,0,12,48,0.2375,0.2125
+age1,Value-aware SEDF-SAF,50,0,12,48,0.2875,0.2125
+age1,WiFetch,50,0,12,48,0.26875,0.21875
+age2,Airtime-SRPT,50,0,25,100,0.2375,0.2125
+age2,Bundle-SRPT,50,0,25,100,0.2375,0.2125
+age2,Smith bundle-SRPT,50,0,25,100,0.2375,0.2125
+age2,Value-aware SEDF-SAF,50,0,25,100,0.2875,0.2125
+age2,WiFetch,50,0,25,100,0.3375,0.2625
+age5,Airtime-SRPT,50,0,62,248,0.24375,0.21875
+age5,Bundle-SRPT,50,0,62,248,0.24375,0.21875
+age5,Smith bundle-SRPT,50,0,62,248,0.24375,0.21875
+age5,Value-aware SEDF-SAF,50,0,62,248,0.3375,0.2375
+age5,WiFetch,50,0,62,248,0.29375,0.24375
+reference,Airtime-SRPT,50,0,0,0,0.24375,0.21875
+reference,Bundle-SRPT,50,0,0,0,0.24375,0.21875
+reference,Smith bundle-SRPT,50,0,0,0,0.24375,0.21875
+reference,Value-aware SEDF-SAF,50,0,0,0,0.3375,0.2375
+reference,WiFetch,50,0,0,0,0.29375,0.24375
+sigma05,Airtime-SRPT,50,0.05,0,0,0.25,0.225
+sigma05,Bundle-SRPT,50,0.05,0,0,0.25,0.225
+sigma05,Smith bundle-SRPT,50,0.05,0,0,0.2,0.2
+sigma05,Value-aware SEDF-SAF,50,0.05,0,0,0.3375,0.2625
+sigma05,WiFetch,50,0.05,0,0,0.26875,0.21875
+sigma10,Airtime-SRPT,50,0.1,0,0,0.25,0.225
+sigma10,Bundle-SRPT,50,0.1,0,0,0.25,0.225
+sigma10,Smith bundle-SRPT,50,0.1,0,0,0.2,0.2
+sigma10,Value-aware SEDF-SAF,50,0.1,0,0,0.325,0.25
+sigma10,WiFetch,50,0.1,0,0,0.275,0.225
+sigma15,Airtime-SRPT,50,0.15,0,0,0.25,0.225
+sigma15,Bundle-SRPT,50,0.15,0,0,0.25,0.225
+sigma15,Smith bundle-SRPT,50,0.15,0,0,0.25,0.225
+sigma15,Value-aware SEDF-SAF,50,0.15,0,0,0.275,0.225
+sigma15,WiFetch,50,0.15,0,0,0.26875,0.21875
+sigma20,Airtime-SRPT,50,0.2,0,0,0.225,0.225
+sigma20,Bundle-SRPT,50,0.2,0,0,0.225,0.225
+sigma20,Smith bundle-SRPT,50,0.2,0,0,0.225,0.225
+sigma20,Value-aware SEDF-SAF,50,0.2,0,0,0.29375,0.24375
+sigma20,WiFetch,50,0.2,0,0,0.275,0.225
+age1,Airtime-SRPT,51,0,12,48,0.3125,0.2875
+age1,Bundle-SRPT,51,0,12,48,0.3125,0.2875
+age1,Smith bundle-SRPT,51,0,12,48,0.3125,0.2875
+age1,Value-aware SEDF-SAF,51,0,12,48,0.2,0.2
+age1,WiFetch,51,0,12,48,0.21875,0.21875
+age2,Airtime-SRPT,51,0,25,100,0.2625,0.2625
+age2,Bundle-SRPT,51,0,25,100,0.2625,0.2625
+age2,Smith bundle-SRPT,51,0,25,100,0.3125,0.2875
+age2,Value-aware SEDF-SAF,51,0,25,100,0.2,0.2
+age2,WiFetch,51,0,25,100,0.24375,0.24375
+age5,Airtime-SRPT,51,0,62,248,0.2625,0.2625
+age5,Bundle-SRPT,51,0,62,248,0.2625,0.2625
+age5,Smith bundle-SRPT,51,0,62,248,0.3125,0.2875
+age5,Value-aware SEDF-SAF,51,0,62,248,0.2,0.2
+age5,WiFetch,51,0,62,248,0.2375,0.2375
+reference,Airtime-SRPT,51,0,0,0,0.3125,0.2875
+reference,Bundle-SRPT,51,0,0,0,0.3125,0.2875
+reference,Smith bundle-SRPT,51,0,0,0,0.3125,0.2875
+reference,Value-aware SEDF-SAF,51,0,0,0,0.2,0.2
+reference,WiFetch,51,0,0,0,0.21875,0.21875
+sigma05,Airtime-SRPT,51,0.05,0,0,0.3125,0.2875
+sigma05,Bundle-SRPT,51,0.05,0,0,0.3125,0.2875
+sigma05,Smith bundle-SRPT,51,0.05,0,0,0.3125,0.2875
+sigma05,Value-aware SEDF-SAF,51,0.05,0,0,0.275,0.25
+sigma05,WiFetch,51,0.05,0,0,0.2375,0.2375
+sigma10,Airtime-SRPT,51,0.1,0,0,0.3125,0.2875
+sigma10,Bundle-SRPT,51,0.1,0,0,0.3125,0.2875
+sigma10,Smith bundle-SRPT,51,0.1,0,0,0.3125,0.2875
+sigma10,Value-aware SEDF-SAF,51,0.1,0,0,0.275,0.25
+sigma10,WiFetch,51,0.1,0,0,0.2375,0.2375
+sigma15,Airtime-SRPT,51,0.15,0,0,0.3125,0.2875
+sigma15,Bundle-SRPT,51,0.15,0,0,0.3125,0.2875
+sigma15,Smith bundle-SRPT,51,0.15,0,0,0.3125,0.2875
+sigma15,Value-aware SEDF-SAF,51,0.15,0,0,0.25,0.225
+sigma15,WiFetch,51,0.15,0,0,0.2375,0.2375
+sigma20,Airtime-SRPT,51,0.2,0,0,0.3125,0.2875
+sigma20,Bundle-SRPT,51,0.2,0,0,0.3125,0.2875
+sigma20,Smith bundle-SRPT,51,0.2,0,0,0.3125,0.2875
+sigma20,Value-aware SEDF-SAF,51,0.2,0,0,0.23125,0.23125
+sigma20,WiFetch,51,0.2,0,0,0.2375,0.2375
+age1,Airtime-SRPT,52,0,12,48,0.5625,0.4375
+age1,Bundle-SRPT,52,0,12,48,0.5625,0.4375
+age1,Smith bundle-SRPT,52,0,12,48,0.5625,0.4375
+age1,Value-aware SEDF-SAF,52,0,12,48,0.61875,0.39375
+age1,WiFetch,52,0,12,48,0.60625,0.40625
+age2,Airtime-SRPT,52,0,25,100,0.58125,0.43125
+age2,Bundle-SRPT,52,0,25,100,0.58125,0.43125
+age2,Smith bundle-SRPT,52,0,25,100,0.58125,0.43125
+age2,Value-aware SEDF-SAF,52,0,25,100,0.66875,0.41875
+age2,WiFetch,52,0,25,100,0.65,0.425
+age5,Airtime-SRPT,52,0,62,248,0.5375,0.4125
+age5,Bundle-SRPT,52,0,62,248,0.5375,0.4125
+age5,Smith bundle-SRPT,52,0,62,248,0.5875,0.4375
+age5,Value-aware SEDF-SAF,52,0,62,248,0.66875,0.41875
+age5,WiFetch,52,0,62,248,0.60625,0.40625
+reference,Airtime-SRPT,52,0,0,0,0.5625,0.4125
+reference,Bundle-SRPT,52,0,0,0,0.5625,0.4125
+reference,Smith bundle-SRPT,52,0,0,0,0.5625,0.4125
+reference,Value-aware SEDF-SAF,52,0,0,0,0.66875,0.41875
+reference,WiFetch,52,0,0,0,0.55625,0.38125
+sigma05,Airtime-SRPT,52,0.05,0,0,0.54375,0.39375
+sigma05,Bundle-SRPT,52,0.05,0,0,0.54375,0.39375
+sigma05,Smith bundle-SRPT,52,0.05,0,0,0.54375,0.39375
+sigma05,Value-aware SEDF-SAF,52,0.05,0,0,0.66875,0.41875
+sigma05,WiFetch,52,0.05,0,0,0.5875,0.3875
+sigma10,Airtime-SRPT,52,0.1,0,0,0.54375,0.39375
+sigma10,Bundle-SRPT,52,0.1,0,0,0.54375,0.39375
+sigma10,Smith bundle-SRPT,52,0.1,0,0,0.54375,0.39375
+sigma10,Value-aware SEDF-SAF,52,0.1,0,0,0.675,0.425
+sigma10,WiFetch,52,0.1,0,0,0.68125,0.45625
+sigma15,Airtime-SRPT,52,0.15,0,0,0.575,0.4
+sigma15,Bundle-SRPT,52,0.15,0,0,0.575,0.4
+sigma15,Smith bundle-SRPT,52,0.15,0,0,0.575,0.4
+sigma15,Value-aware SEDF-SAF,52,0.15,0,0,0.68125,0.43125
+sigma15,WiFetch,52,0.15,0,0,0.53125,0.38125
+sigma20,Airtime-SRPT,52,0.2,0,0,0.6,0.425
+sigma20,Bundle-SRPT,52,0.2,0,0,0.6,0.425
+sigma20,Smith bundle-SRPT,52,0.2,0,0,0.6,0.425
+sigma20,Value-aware SEDF-SAF,52,0.2,0,0,0.59375,0.39375
+sigma20,WiFetch,52,0.2,0,0,0.59375,0.41875
+age1,Airtime-SRPT,53,0,12,48,0.48125,0.33125
+age1,Bundle-SRPT,53,0,12,48,0.48125,0.33125
+age1,Smith bundle-SRPT,53,0,12,48,0.53125,0.35625
+age1,Value-aware SEDF-SAF,53,0,12,48,0.4375,0.2875
+age1,WiFetch,53,0,12,48,0.38125,0.28125
+age2,Airtime-SRPT,53,0,25,100,0.43125,0.30625
+age2,Bundle-SRPT,53,0,25,100,0.43125,0.30625
+age2,Smith bundle-SRPT,53,0,25,100,0.43125,0.30625
+age2,Value-aware SEDF-SAF,53,0,25,100,0.4375,0.2875
+age2,WiFetch,53,0,25,100,0.43125,0.30625
+age5,Airtime-SRPT,53,0,62,248,0.43125,0.30625
+age5,Bundle-SRPT,53,0,62,248,0.48125,0.33125
+age5,Smith bundle-SRPT,53,0,62,248,0.43125,0.30625
+age5,Value-aware SEDF-SAF,53,0,62,248,0.4375,0.2875
+age5,WiFetch,53,0,62,248,0.30625,0.23125
+reference,Airtime-SRPT,53,0,0,0,0.53125,0.35625
+reference,Bundle-SRPT,53,0,0,0,0.53125,0.35625
+reference,Smith bundle-SRPT,53,0,0,0,0.53125,0.35625
+reference,Value-aware SEDF-SAF,53,0,0,0,0.4375,0.2875
+reference,WiFetch,53,0,0,0,0.43125,0.30625
+sigma05,Airtime-SRPT,53,0.05,0,0,0.48125,0.33125
+sigma05,Bundle-SRPT,53,0.05,0,0,0.53125,0.35625
+sigma05,Smith bundle-SRPT,53,0.05,0,0,0.48125,0.33125
+sigma05,Value-aware SEDF-SAF,53,0.05,0,0,0.4375,0.2875
+sigma05,WiFetch,53,0.05,0,0,0.4125,0.2875
+sigma10,Airtime-SRPT,53,0.1,0,0,0.38125,0.28125
+sigma10,Bundle-SRPT,53,0.1,0,0,0.38125,0.28125
+sigma10,Smith bundle-SRPT,53,0.1,0,0,0.38125,0.28125
+sigma10,Value-aware SEDF-SAF,53,0.1,0,0,0.4375,0.2875
+sigma10,WiFetch,53,0.1,0,0,0.3625,0.2625
+sigma15,Airtime-SRPT,53,0.15,0,0,0.34375,0.26875
+sigma15,Bundle-SRPT,53,0.15,0,0,0.34375,0.26875
+sigma15,Smith bundle-SRPT,53,0.15,0,0,0.39375,0.29375
+sigma15,Value-aware SEDF-SAF,53,0.15,0,0,0.45,0.3
+sigma15,WiFetch,53,0.15,0,0,0.36875,0.26875
+sigma20,Airtime-SRPT,53,0.2,0,0,0.375,0.275
+sigma20,Bundle-SRPT,53,0.2,0,0,0.375,0.275
+sigma20,Smith bundle-SRPT,53,0.2,0,0,0.375,0.275
+sigma20,Value-aware SEDF-SAF,53,0.2,0,0,0.36875,0.21875
+sigma20,WiFetch,53,0.2,0,0,0.36875,0.24375
+age1,Airtime-SRPT,54,0,12,48,0.36875,0.26875
+age1,Bundle-SRPT,54,0,12,48,0.46875,0.31875
+age1,Smith bundle-SRPT,54,0,12,48,0.46875,0.31875
+age1,Value-aware SEDF-SAF,54,0,12,48,0.46875,0.29375
+age1,WiFetch,54,0,12,48,0.46875,0.31875
+age2,Airtime-SRPT,54,0,25,100,0.41875,0.29375
+age2,Bundle-SRPT,54,0,25,100,0.41875,0.29375
+age2,Smith bundle-SRPT,54,0,25,100,0.46875,0.31875
+age2,Value-aware SEDF-SAF,54,0,25,100,0.43125,0.25625
+age2,WiFetch,54,0,25,100,0.46875,0.31875
+age5,Airtime-SRPT,54,0,62,248,0.41875,0.29375
+age5,Bundle-SRPT,54,0,62,248,0.41875,0.29375
+age5,Smith bundle-SRPT,54,0,62,248,0.46875,0.31875
+age5,Value-aware SEDF-SAF,54,0,62,248,0.46875,0.29375
+age5,WiFetch,54,0,62,248,0.44375,0.29375
+reference,Airtime-SRPT,54,0,0,0,0.41875,0.29375
+reference,Bundle-SRPT,54,0,0,0,0.46875,0.31875
+reference,Smith bundle-SRPT,54,0,0,0,0.41875,0.29375
+reference,Value-aware SEDF-SAF,54,0,0,0,0.46875,0.29375
+reference,WiFetch,54,0,0,0,0.41875,0.29375
+sigma05,Airtime-SRPT,54,0.05,0,0,0.41875,0.29375
+sigma05,Bundle-SRPT,54,0.05,0,0,0.46875,0.31875
+sigma05,Smith bundle-SRPT,54,0.05,0,0,0.41875,0.29375
+sigma05,Value-aware SEDF-SAF,54,0.05,0,0,0.39375,0.24375
+sigma05,WiFetch,54,0.05,0,0,0.46875,0.31875
+sigma10,Airtime-SRPT,54,0.1,0,0,0.41875,0.29375
+sigma10,Bundle-SRPT,54,0.1,0,0,0.46875,0.31875
+sigma10,Smith bundle-SRPT,54,0.1,0,0,0.41875,0.29375
+sigma10,Value-aware SEDF-SAF,54,0.1,0,0,0.39375,0.24375
+sigma10,WiFetch,54,0.1,0,0,0.46875,0.31875
+sigma15,Airtime-SRPT,54,0.15,0,0,0.31875,0.24375
+sigma15,Bundle-SRPT,54,0.15,0,0,0.36875,0.26875
+sigma15,Smith bundle-SRPT,54,0.15,0,0,0.36875,0.26875
+sigma15,Value-aware SEDF-SAF,54,0.15,0,0,0.34375,0.21875
+sigma15,WiFetch,54,0.15,0,0,0.43125,0.28125
+sigma20,Airtime-SRPT,54,0.2,0,0,0.31875,0.24375
+sigma20,Bundle-SRPT,54,0.2,0,0,0.36875,0.26875
+sigma20,Smith bundle-SRPT,54,0.2,0,0,0.36875,0.26875
+sigma20,Value-aware SEDF-SAF,54,0.2,0,0,0.34375,0.21875
+sigma20,WiFetch,54,0.2,0,0,0.43125,0.28125
+age1,Airtime-SRPT,55,0,12,48,0.3375,0.3375
+age1,Bundle-SRPT,55,0,12,48,0.3375,0.3375
+age1,Smith bundle-SRPT,55,0,12,48,0.3375,0.3375
+age1,Value-aware SEDF-SAF,55,0,12,48,0.43125,0.33125
+age1,WiFetch,55,0,12,48,0.43125,0.35625
+age2,Airtime-SRPT,55,0,25,100,0.3375,0.3375
+age2,Bundle-SRPT,55,0,25,100,0.3375,0.3375
+age2,Smith bundle-SRPT,55,0,25,100,0.3125,0.3125
+age2,Value-aware SEDF-SAF,55,0,25,100,0.43125,0.33125
+age2,WiFetch,55,0,25,100,0.4625,0.3875
+age5,Airtime-SRPT,55,0,62,248,0.35625,0.35625
+age5,Bundle-SRPT,55,0,62,248,0.35625,0.35625
+age5,Smith bundle-SRPT,55,0,62,248,0.35625,0.35625
+age5,Value-aware SEDF-SAF,55,0,62,248,0.38125,0.30625
+age5,WiFetch,55,0,62,248,0.3875,0.3375
+reference,Airtime-SRPT,55,0,0,0,0.33125,0.33125
+reference,Bundle-SRPT,55,0,0,0,0.33125,0.33125
+reference,Smith bundle-SRPT,55,0,0,0,0.33125,0.33125
+reference,Value-aware SEDF-SAF,55,0,0,0,0.43125,0.33125
+reference,WiFetch,55,0,0,0,0.3875,0.3375
+sigma05,Airtime-SRPT,55,0.05,0,0,0.31875,0.31875
+sigma05,Bundle-SRPT,55,0.05,0,0,0.31875,0.31875
+sigma05,Smith bundle-SRPT,55,0.05,0,0,0.31875,0.31875
+sigma05,Value-aware SEDF-SAF,55,0.05,0,0,0.45625,0.35625
+sigma05,WiFetch,55,0.05,0,0,0.35625,0.30625
+sigma10,Airtime-SRPT,55,0.1,0,0,0.325,0.325
+sigma10,Bundle-SRPT,55,0.1,0,0,0.325,0.325
+sigma10,Smith bundle-SRPT,55,0.1,0,0,0.325,0.325
+sigma10,Value-aware SEDF-SAF,55,0.1,0,0,0.41875,0.31875
+sigma10,WiFetch,55,0.1,0,0,0.36875,0.31875
+sigma15,Airtime-SRPT,55,0.15,0,0,0.31875,0.31875
+sigma15,Bundle-SRPT,55,0.15,0,0,0.29375,0.29375
+sigma15,Smith bundle-SRPT,55,0.15,0,0,0.31875,0.31875
+sigma15,Value-aware SEDF-SAF,55,0.15,0,0,0.41875,0.31875
+sigma15,WiFetch,55,0.15,0,0,0.4625,0.3625
+sigma20,Airtime-SRPT,55,0.2,0,0,0.34375,0.31875
+sigma20,Bundle-SRPT,55,0.2,0,0,0.29375,0.29375
+sigma20,Smith bundle-SRPT,55,0.2,0,0,0.36875,0.34375
+sigma20,Value-aware SEDF-SAF,55,0.2,0,0,0.425,0.325
+sigma20,WiFetch,55,0.2,0,0,0.44375,0.36875
+age1,Airtime-SRPT,56,0,12,48,0.3375,0.2625
+age1,Bundle-SRPT,56,0,12,48,0.3375,0.2625
+age1,Smith bundle-SRPT,56,0,12,48,0.3375,0.2625
+age1,Value-aware SEDF-SAF,56,0,12,48,0.39375,0.26875
+age1,WiFetch,56,0,12,48,0.3625,0.2625
+age2,Airtime-SRPT,56,0,25,100,0.3375,0.2625
+age2,Bundle-SRPT,56,0,25,100,0.3375,0.2625
+age2,Smith bundle-SRPT,56,0,25,100,0.3375,0.2625
+age2,Value-aware SEDF-SAF,56,0,25,100,0.39375,0.26875
+age2,WiFetch,56,0,25,100,0.3875,0.2625
+age5,Airtime-SRPT,56,0,62,248,0.3375,0.2625
+age5,Bundle-SRPT,56,0,62,248,0.3375,0.2625
+age5,Smith bundle-SRPT,56,0,62,248,0.3375,0.2625
+age5,Value-aware SEDF-SAF,56,0,62,248,0.36875,0.24375
+age5,WiFetch,56,0,62,248,0.3375,0.2375
+reference,Airtime-SRPT,56,0,0,0,0.3375,0.2625
+reference,Bundle-SRPT,56,0,0,0,0.3375,0.2625
+reference,Smith bundle-SRPT,56,0,0,0,0.3375,0.2625
+reference,Value-aware SEDF-SAF,56,0,0,0,0.35,0.225
+reference,WiFetch,56,0,0,0,0.3625,0.2625
+sigma05,Airtime-SRPT,56,0.05,0,0,0.3375,0.2625
+sigma05,Bundle-SRPT,56,0.05,0,0,0.3375,0.2625
+sigma05,Smith bundle-SRPT,56,0.05,0,0,0.3375,0.2625
+sigma05,Value-aware SEDF-SAF,56,0.05,0,0,0.38125,0.25625
+sigma05,WiFetch,56,0.05,0,0,0.31875,0.24375
+sigma10,Airtime-SRPT,56,0.1,0,0,0.31875,0.24375
+sigma10,Bundle-SRPT,56,0.1,0,0,0.31875,0.24375
+sigma10,Smith bundle-SRPT,56,0.1,0,0,0.31875,0.24375
+sigma10,Value-aware SEDF-SAF,56,0.1,0,0,0.3625,0.2375
+sigma10,WiFetch,56,0.1,0,0,0.31875,0.24375
+sigma15,Airtime-SRPT,56,0.15,0,0,0.275,0.225
+sigma15,Bundle-SRPT,56,0.15,0,0,0.275,0.225
+sigma15,Smith bundle-SRPT,56,0.15,0,0,0.325,0.25
+sigma15,Value-aware SEDF-SAF,56,0.15,0,0,0.34375,0.21875
+sigma15,WiFetch,56,0.15,0,0,0.39375,0.26875
+sigma20,Airtime-SRPT,56,0.2,0,0,0.275,0.225
+sigma20,Bundle-SRPT,56,0.2,0,0,0.275,0.225
+sigma20,Smith bundle-SRPT,56,0.2,0,0,0.325,0.25
+sigma20,Value-aware SEDF-SAF,56,0.2,0,0,0.34375,0.21875
+sigma20,WiFetch,56,0.2,0,0,0.35625,0.25625
+age1,Airtime-SRPT,57,0,12,48,0.40625,0.38125
+age1,Bundle-SRPT,57,0,12,48,0.40625,0.38125
+age1,Smith bundle-SRPT,57,0,12,48,0.40625,0.38125
+age1,Value-aware SEDF-SAF,57,0,12,48,0.5125,0.3875
+age1,WiFetch,57,0,12,48,0.61875,0.44375
+age2,Airtime-SRPT,57,0,25,100,0.38125,0.35625
+age2,Bundle-SRPT,57,0,25,100,0.38125,0.35625
+age2,Smith bundle-SRPT,57,0,25,100,0.38125,0.35625
+age2,Value-aware SEDF-SAF,57,0,25,100,0.5125,0.3875
+age2,WiFetch,57,0,25,100,0.46875,0.36875
+age5,Airtime-SRPT,57,0,62,248,0.39375,0.36875
+age5,Bundle-SRPT,57,0,62,248,0.39375,0.36875
+age5,Smith bundle-SRPT,57,0,62,248,0.39375,0.36875
+age5,Value-aware SEDF-SAF,57,0,62,248,0.50625,0.38125
+age5,WiFetch,57,0,62,248,0.5375,0.4375
+reference,Airtime-SRPT,57,0,0,0,0.40625,0.38125
+reference,Bundle-SRPT,57,0,0,0,0.40625,0.38125
+reference,Smith bundle-SRPT,57,0,0,0,0.40625,0.38125
+reference,Value-aware SEDF-SAF,57,0,0,0,0.5125,0.3875
+reference,WiFetch,57,0,0,0,0.61875,0.44375
+sigma05,Airtime-SRPT,57,0.05,0,0,0.40625,0.38125
+sigma05,Bundle-SRPT,57,0.05,0,0,0.40625,0.38125
+sigma05,Smith bundle-SRPT,57,0.05,0,0,0.40625,0.38125
+sigma05,Value-aware SEDF-SAF,57,0.05,0,0,0.5125,0.3875
+sigma05,WiFetch,57,0.05,0,0,0.51875,0.39375
+sigma10,Airtime-SRPT,57,0.1,0,0,0.35625,0.33125
+sigma10,Bundle-SRPT,57,0.1,0,0,0.35625,0.33125
+sigma10,Smith bundle-SRPT,57,0.1,0,0,0.35625,0.33125
+sigma10,Value-aware SEDF-SAF,57,0.1,0,0,0.3875,0.2875
+sigma10,WiFetch,57,0.1,0,0,0.4625,0.3875
+sigma15,Airtime-SRPT,57,0.15,0,0,0.35625,0.33125
+sigma15,Bundle-SRPT,57,0.15,0,0,0.35625,0.33125
+sigma15,Smith bundle-SRPT,57,0.15,0,0,0.35625,0.33125
+sigma15,Value-aware SEDF-SAF,57,0.15,0,0,0.4375,0.3375
+sigma15,WiFetch,57,0.15,0,0,0.4875,0.3875
+sigma20,Airtime-SRPT,57,0.2,0,0,0.38125,0.33125
+sigma20,Bundle-SRPT,57,0.2,0,0,0.38125,0.33125
+sigma20,Smith bundle-SRPT,57,0.2,0,0,0.33125,0.30625
+sigma20,Value-aware SEDF-SAF,57,0.2,0,0,0.4375,0.3375
+sigma20,WiFetch,57,0.2,0,0,0.4625,0.3625
+age1,Airtime-SRPT,58,0,12,48,0.4375,0.3625
+age1,Bundle-SRPT,58,0,12,48,0.4375,0.3625
+age1,Smith bundle-SRPT,58,0,12,48,0.4375,0.3625
+age1,Value-aware SEDF-SAF,58,0,12,48,0.525,0.35
+age1,WiFetch,58,0,12,48,0.6125,0.4375
+age2,Airtime-SRPT,58,0,25,100,0.375,0.325
+age2,Bundle-SRPT,58,0,25,100,0.425,0.35
+age2,Smith bundle-SRPT,58,0,25,100,0.475,0.375
+age2,Value-aware SEDF-SAF,58,0,25,100,0.525,0.35
+age2,WiFetch,58,0,25,100,0.55,0.4
+age5,Airtime-SRPT,58,0,62,248,0.425,0.35
+age5,Bundle-SRPT,58,0,62,248,0.475,0.375
+age5,Smith bundle-SRPT,58,0,62,248,0.425,0.35
+age5,Value-aware SEDF-SAF,58,0,62,248,0.525,0.35
+age5,WiFetch,58,0,62,248,0.575,0.425
+reference,Airtime-SRPT,58,0,0,0,0.5,0.4
+reference,Bundle-SRPT,58,0,0,0,0.5,0.4
+reference,Smith bundle-SRPT,58,0,0,0,0.5,0.4
+reference,Value-aware SEDF-SAF,58,0,0,0,0.55,0.375
+reference,WiFetch,58,0,0,0,0.5875,0.4125
+sigma05,Airtime-SRPT,58,0.05,0,0,0.55,0.425
+sigma05,Bundle-SRPT,58,0.05,0,0,0.5,0.4
+sigma05,Smith bundle-SRPT,58,0.05,0,0,0.5,0.4
+sigma05,Value-aware SEDF-SAF,58,0.05,0,0,0.53125,0.38125
+sigma05,WiFetch,58,0.05,0,0,0.54375,0.39375
+sigma10,Airtime-SRPT,58,0.1,0,0,0.4375,0.3625
+sigma10,Bundle-SRPT,58,0.1,0,0,0.4375,0.3625
+sigma10,Smith bundle-SRPT,58,0.1,0,0,0.4875,0.3875
+sigma10,Value-aware SEDF-SAF,58,0.1,0,0,0.525,0.35
+sigma10,WiFetch,58,0.1,0,0,0.54375,0.39375
+sigma15,Airtime-SRPT,58,0.15,0,0,0.525,0.4
+sigma15,Bundle-SRPT,58,0.15,0,0,0.525,0.4
+sigma15,Smith bundle-SRPT,58,0.15,0,0,0.525,0.4
+sigma15,Value-aware SEDF-SAF,58,0.15,0,0,0.5875,0.3875
+sigma15,WiFetch,58,0.15,0,0,0.49375,0.34375
+sigma20,Airtime-SRPT,58,0.2,0,0,0.54375,0.41875
+sigma20,Bundle-SRPT,58,0.2,0,0,0.54375,0.41875
+sigma20,Smith bundle-SRPT,58,0.2,0,0,0.54375,0.41875
+sigma20,Value-aware SEDF-SAF,58,0.2,0,0,0.475,0.3
+sigma20,WiFetch,58,0.2,0,0,0.39375,0.29375
+age1,Airtime-SRPT,59,0,12,48,0.39375,0.26875
+age1,Bundle-SRPT,59,0,12,48,0.39375,0.26875
+age1,Smith bundle-SRPT,59,0,12,48,0.39375,0.26875
+age1,Value-aware SEDF-SAF,59,0,12,48,0.51875,0.31875
+age1,WiFetch,59,0,12,48,0.49375,0.31875
+age2,Airtime-SRPT,59,0,25,100,0.39375,0.26875
+age2,Bundle-SRPT,59,0,25,100,0.39375,0.26875
+age2,Smith bundle-SRPT,59,0,25,100,0.39375,0.26875
+age2,Value-aware SEDF-SAF,59,0,25,100,0.51875,0.31875
+age2,WiFetch,59,0,25,100,0.49375,0.31875
+age5,Airtime-SRPT,59,0,62,248,0.39375,0.26875
+age5,Bundle-SRPT,59,0,62,248,0.39375,0.26875
+age5,Smith bundle-SRPT,59,0,62,248,0.39375,0.26875
+age5,Value-aware SEDF-SAF,59,0,62,248,0.51875,0.31875
+age5,WiFetch,59,0,62,248,0.49375,0.31875
+reference,Airtime-SRPT,59,0,0,0,0.39375,0.26875
+reference,Bundle-SRPT,59,0,0,0,0.39375,0.26875
+reference,Smith bundle-SRPT,59,0,0,0,0.39375,0.26875
+reference,Value-aware SEDF-SAF,59,0,0,0,0.51875,0.31875
+reference,WiFetch,59,0,0,0,0.44375,0.29375
+sigma05,Airtime-SRPT,59,0.05,0,0,0.39375,0.26875
+sigma05,Bundle-SRPT,59,0.05,0,0,0.39375,0.26875
+sigma05,Smith bundle-SRPT,59,0.05,0,0,0.39375,0.26875
+sigma05,Value-aware SEDF-SAF,59,0.05,0,0,0.51875,0.31875
+sigma05,WiFetch,59,0.05,0,0,0.49375,0.31875
+sigma10,Airtime-SRPT,59,0.1,0,0,0.39375,0.26875
+sigma10,Bundle-SRPT,59,0.1,0,0,0.39375,0.26875
+sigma10,Smith bundle-SRPT,59,0.1,0,0,0.39375,0.26875
+sigma10,Value-aware SEDF-SAF,59,0.1,0,0,0.46875,0.29375
+sigma10,WiFetch,59,0.1,0,0,0.49375,0.31875
+sigma15,Airtime-SRPT,59,0.15,0,0,0.375,0.25
+sigma15,Bundle-SRPT,59,0.15,0,0,0.375,0.25
+sigma15,Smith bundle-SRPT,59,0.15,0,0,0.375,0.25
+sigma15,Value-aware SEDF-SAF,59,0.15,0,0,0.45,0.275
+sigma15,WiFetch,59,0.15,0,0,0.49375,0.31875
+sigma20,Airtime-SRPT,59,0.2,0,0,0.375,0.25
+sigma20,Bundle-SRPT,59,0.2,0,0,0.425,0.275
+sigma20,Smith bundle-SRPT,59,0.2,0,0,0.375,0.25
+sigma20,Value-aware SEDF-SAF,59,0.2,0,0,0.45,0.275
+sigma20,WiFetch,59,0.2,0,0,0.4875,0.3125
+age1,Airtime-SRPT,60,0,12,48,0.5,0.425
+age1,Bundle-SRPT,60,0,12,48,0.55,0.45
+age1,Smith bundle-SRPT,60,0,12,48,0.55,0.45
+age1,Value-aware SEDF-SAF,60,0,12,48,0.5,0.375
+age1,WiFetch,60,0,12,48,0.525,0.425
+age2,Airtime-SRPT,60,0,25,100,0.55,0.45
+age2,Bundle-SRPT,60,0,25,100,0.55,0.45
+age2,Smith bundle-SRPT,60,0,25,100,0.55,0.45
+age2,Value-aware SEDF-SAF,60,0,25,100,0.5,0.375
+age2,WiFetch,60,0,25,100,0.575,0.45
+age5,Airtime-SRPT,60,0,62,248,0.5,0.425
+age5,Bundle-SRPT,60,0,62,248,0.55,0.45
+age5,Smith bundle-SRPT,60,0,62,248,0.475,0.4
+age5,Value-aware SEDF-SAF,60,0,62,248,0.5,0.375
+age5,WiFetch,60,0,62,248,0.525,0.425
+reference,Airtime-SRPT,60,0,0,0,0.55,0.45
+reference,Bundle-SRPT,60,0,0,0,0.5,0.425
+reference,Smith bundle-SRPT,60,0,0,0,0.525,0.425
+reference,Value-aware SEDF-SAF,60,0,0,0,0.5,0.375
+reference,WiFetch,60,0,0,0,0.525,0.425
+sigma05,Airtime-SRPT,60,0.05,0,0,0.575,0.475
+sigma05,Bundle-SRPT,60,0.05,0,0,0.525,0.45
+sigma05,Smith bundle-SRPT,60,0.05,0,0,0.575,0.475
+sigma05,Value-aware SEDF-SAF,60,0.05,0,0,0.5375,0.4125
+sigma05,WiFetch,60,0.05,0,0,0.525,0.425
+sigma10,Airtime-SRPT,60,0.1,0,0,0.575,0.475
+sigma10,Bundle-SRPT,60,0.1,0,0,0.525,0.45
+sigma10,Smith bundle-SRPT,60,0.1,0,0,0.575,0.475
+sigma10,Value-aware SEDF-SAF,60,0.1,0,0,0.46875,0.39375
+sigma10,WiFetch,60,0.1,0,0,0.54375,0.44375
+sigma15,Airtime-SRPT,60,0.15,0,0,0.6,0.475
+sigma15,Bundle-SRPT,60,0.15,0,0,0.65,0.5
+sigma15,Smith bundle-SRPT,60,0.15,0,0,0.7,0.525
+sigma15,Value-aware SEDF-SAF,60,0.15,0,0,0.5,0.4
+sigma15,WiFetch,60,0.15,0,0,0.59375,0.46875
+sigma20,Airtime-SRPT,60,0.2,0,0,0.5875,0.4625
+sigma20,Bundle-SRPT,60,0.2,0,0,0.59375,0.46875
+sigma20,Smith bundle-SRPT,60,0.2,0,0,0.64375,0.49375
+sigma20,Value-aware SEDF-SAF,60,0.2,0,0,0.5,0.4
+sigma20,WiFetch,60,0.2,0,0,0.5625,0.4375
+age1,Airtime-SRPT,61,0,12,48,0.38125,0.33125
+age1,Bundle-SRPT,61,0,12,48,0.38125,0.33125
+age1,Smith bundle-SRPT,61,0,12,48,0.38125,0.33125
+age1,Value-aware SEDF-SAF,61,0,12,48,0.43125,0.35625
+age1,WiFetch,61,0,12,48,0.40625,0.35625
+age2,Airtime-SRPT,61,0,25,100,0.41875,0.36875
+age2,Bundle-SRPT,61,0,25,100,0.41875,0.36875
+age2,Smith bundle-SRPT,61,0,25,100,0.41875,0.36875
+age2,Value-aware SEDF-SAF,61,0,25,100,0.34375,0.31875
+age2,WiFetch,61,0,25,100,0.40625,0.35625
+age5,Airtime-SRPT,61,0,62,248,0.3625,0.3375
+age5,Bundle-SRPT,61,0,62,248,0.4125,0.3625
+age5,Smith bundle-SRPT,61,0,62,248,0.4125,0.3625
+age5,Value-aware SEDF-SAF,61,0,62,248,0.3625,0.3125
+age5,WiFetch,61,0,62,248,0.40625,0.35625
+reference,Airtime-SRPT,61,0,0,0,0.3875,0.3375
+reference,Bundle-SRPT,61,0,0,0,0.3875,0.3375
+reference,Smith bundle-SRPT,61,0,0,0,0.3875,0.3375
+reference,Value-aware SEDF-SAF,61,0,0,0,0.3125,0.2625
+reference,WiFetch,61,0,0,0,0.40625,0.35625
+sigma05,Airtime-SRPT,61,0.05,0,0,0.3875,0.3375
+sigma05,Bundle-SRPT,61,0.05,0,0,0.3875,0.3375
+sigma05,Smith bundle-SRPT,61,0.05,0,0,0.3875,0.3375
+sigma05,Value-aware SEDF-SAF,61,0.05,0,0,0.4125,0.3375
+sigma05,WiFetch,61,0.05,0,0,0.4125,0.3625
+sigma10,Airtime-SRPT,61,0.1,0,0,0.39375,0.34375
+sigma10,Bundle-SRPT,61,0.1,0,0,0.39375,0.34375
+sigma10,Smith bundle-SRPT,61,0.1,0,0,0.39375,0.34375
+sigma10,Value-aware SEDF-SAF,61,0.1,0,0,0.4125,0.3375
+sigma10,WiFetch,61,0.1,0,0,0.4125,0.3625
+sigma15,Airtime-SRPT,61,0.15,0,0,0.375,0.325
+sigma15,Bundle-SRPT,61,0.15,0,0,0.375,0.325
+sigma15,Smith bundle-SRPT,61,0.15,0,0,0.375,0.325
+sigma15,Value-aware SEDF-SAF,61,0.15,0,0,0.39375,0.31875
+sigma15,WiFetch,61,0.15,0,0,0.38125,0.33125
+sigma20,Airtime-SRPT,61,0.2,0,0,0.375,0.325
+sigma20,Bundle-SRPT,61,0.2,0,0,0.375,0.325
+sigma20,Smith bundle-SRPT,61,0.2,0,0,0.375,0.325
+sigma20,Value-aware SEDF-SAF,61,0.2,0,0,0.3875,0.3125
+sigma20,WiFetch,61,0.2,0,0,0.34375,0.31875
+age1,Airtime-SRPT,62,0,12,48,0.3875,0.3125
+age1,Bundle-SRPT,62,0,12,48,0.3875,0.3125
+age1,Smith bundle-SRPT,62,0,12,48,0.3875,0.3125
+age1,Value-aware SEDF-SAF,62,0,12,48,0.4125,0.3125
+age1,WiFetch,62,0,12,48,0.4125,0.3125
+age2,Airtime-SRPT,62,0,25,100,0.3875,0.3125
+age2,Bundle-SRPT,62,0,25,100,0.3875,0.3125
+age2,Smith bundle-SRPT,62,0,25,100,0.3875,0.3125
+age2,Value-aware SEDF-SAF,62,0,25,100,0.4125,0.3125
+age2,WiFetch,62,0,25,100,0.4125,0.3125
+age5,Airtime-SRPT,62,0,62,248,0.3875,0.3125
+age5,Bundle-SRPT,62,0,62,248,0.3875,0.3125
+age5,Smith bundle-SRPT,62,0,62,248,0.3375,0.2875
+age5,Value-aware SEDF-SAF,62,0,62,248,0.4125,0.3125
+age5,WiFetch,62,0,62,248,0.4875,0.3625
+reference,Airtime-SRPT,62,0,0,0,0.3875,0.3125
+reference,Bundle-SRPT,62,0,0,0,0.3875,0.3125
+reference,Smith bundle-SRPT,62,0,0,0,0.3875,0.3125
+reference,Value-aware SEDF-SAF,62,0,0,0,0.4125,0.3125
+reference,WiFetch,62,0,0,0,0.4125,0.3125
+sigma05,Airtime-SRPT,62,0.05,0,0,0.3875,0.3125
+sigma05,Bundle-SRPT,62,0.05,0,0,0.3875,0.3125
+sigma05,Smith bundle-SRPT,62,0.05,0,0,0.3875,0.3125
+sigma05,Value-aware SEDF-SAF,62,0.05,0,0,0.3625,0.2875
+sigma05,WiFetch,62,0.05,0,0,0.4875,0.3625
+sigma10,Airtime-SRPT,62,0.1,0,0,0.4,0.325
+sigma10,Bundle-SRPT,62,0.1,0,0,0.4,0.325
+sigma10,Smith bundle-SRPT,62,0.1,0,0,0.4,0.325
+sigma10,Value-aware SEDF-SAF,62,0.1,0,0,0.375,0.3
+sigma10,WiFetch,62,0.1,0,0,0.48125,0.35625
+sigma15,Airtime-SRPT,62,0.15,0,0,0.325,0.275
+sigma15,Bundle-SRPT,62,0.15,0,0,0.375,0.3
+sigma15,Smith bundle-SRPT,62,0.15,0,0,0.375,0.3
+sigma15,Value-aware SEDF-SAF,62,0.15,0,0,0.33125,0.25625
+sigma15,WiFetch,62,0.15,0,0,0.43125,0.30625
+sigma20,Airtime-SRPT,62,0.2,0,0,0.40625,0.33125
+sigma20,Bundle-SRPT,62,0.2,0,0,0.45625,0.35625
+sigma20,Smith bundle-SRPT,62,0.2,0,0,0.43125,0.33125
+sigma20,Value-aware SEDF-SAF,62,0.2,0,0,0.2875,0.2375
+sigma20,WiFetch,62,0.2,0,0,0.45625,0.33125
+age1,Airtime-SRPT,63,0,12,48,0.575,0.475
+age1,Bundle-SRPT,63,0,12,48,0.575,0.475
+age1,Smith bundle-SRPT,63,0,12,48,0.575,0.475
+age1,Value-aware SEDF-SAF,63,0,12,48,0.40625,0.33125
+age1,WiFetch,63,0,12,48,0.50625,0.43125
+age2,Airtime-SRPT,63,0,25,100,0.575,0.475
+age2,Bundle-SRPT,63,0,25,100,0.575,0.475
+age2,Smith bundle-SRPT,63,0,25,100,0.575,0.475
+age2,Value-aware SEDF-SAF,63,0,25,100,0.40625,0.33125
+age2,WiFetch,63,0,25,100,0.54375,0.44375
+age5,Airtime-SRPT,63,0,62,248,0.575,0.475
+age5,Bundle-SRPT,63,0,62,248,0.575,0.475
+age5,Smith bundle-SRPT,63,0,62,248,0.575,0.475
+age5,Value-aware SEDF-SAF,63,0,62,248,0.46875,0.36875
+age5,WiFetch,63,0,62,248,0.54375,0.44375
+reference,Airtime-SRPT,63,0,0,0,0.5875,0.4875
+reference,Bundle-SRPT,63,0,0,0,0.5875,0.4875
+reference,Smith bundle-SRPT,63,0,0,0,0.5875,0.4875
+reference,Value-aware SEDF-SAF,63,0,0,0,0.54375,0.44375
+reference,WiFetch,63,0,0,0,0.55625,0.45625
+sigma05,Airtime-SRPT,63,0.05,0,0,0.58125,0.48125
+sigma05,Bundle-SRPT,63,0.05,0,0,0.58125,0.48125
+sigma05,Smith bundle-SRPT,63,0.05,0,0,0.58125,0.48125
+sigma05,Value-aware SEDF-SAF,63,0.05,0,0,0.40625,0.30625
+sigma05,WiFetch,63,0.05,0,0,0.54375,0.44375
+sigma10,Airtime-SRPT,63,0.1,0,0,0.58125,0.48125
+sigma10,Bundle-SRPT,63,0.1,0,0,0.58125,0.48125
+sigma10,Smith bundle-SRPT,63,0.1,0,0,0.58125,0.48125
+sigma10,Value-aware SEDF-SAF,63,0.1,0,0,0.40625,0.30625
+sigma10,WiFetch,63,0.1,0,0,0.44375,0.39375
+sigma15,Airtime-SRPT,63,0.15,0,0,0.58125,0.48125
+sigma15,Bundle-SRPT,63,0.15,0,0,0.58125,0.48125
+sigma15,Smith bundle-SRPT,63,0.15,0,0,0.58125,0.48125
+sigma15,Value-aware SEDF-SAF,63,0.15,0,0,0.58125,0.45625
+sigma15,WiFetch,63,0.15,0,0,0.53125,0.43125
+sigma20,Airtime-SRPT,63,0.2,0,0,0.5375,0.4625
+sigma20,Bundle-SRPT,63,0.2,0,0,0.58125,0.48125
+sigma20,Smith bundle-SRPT,63,0.2,0,0,0.58125,0.48125
+sigma20,Value-aware SEDF-SAF,63,0.2,0,0,0.5875,0.4625
+sigma20,WiFetch,63,0.2,0,0,0.4875,0.3875
+age1,Airtime-SRPT,64,0,12,48,0.4375,0.3625
+age1,Bundle-SRPT,64,0,12,48,0.4375,0.3625
+age1,Smith bundle-SRPT,64,0,12,48,0.4875,0.3875
+age1,Value-aware SEDF-SAF,64,0,12,48,0.45,0.3
+age1,WiFetch,64,0,12,48,0.51875,0.36875
+age2,Airtime-SRPT,64,0,25,100,0.41875,0.34375
+age2,Bundle-SRPT,64,0,25,100,0.41875,0.34375
+age2,Smith bundle-SRPT,64,0,25,100,0.46875,0.36875
+age2,Value-aware SEDF-SAF,64,0,25,100,0.45,0.3
+age2,WiFetch,64,0,25,100,0.51875,0.39375
+age5,Airtime-SRPT,64,0,62,248,0.46875,0.36875
+age5,Bundle-SRPT,64,0,62,248,0.46875,0.36875
+age5,Smith bundle-SRPT,64,0,62,248,0.46875,0.36875
+age5,Value-aware SEDF-SAF,64,0,62,248,0.45,0.3
+age5,WiFetch,64,0,62,248,0.54375,0.39375
+reference,Airtime-SRPT,64,0,0,0,0.50625,0.40625
+reference,Bundle-SRPT,64,0,0,0,0.50625,0.40625
+reference,Smith bundle-SRPT,64,0,0,0,0.50625,0.40625
+reference,Value-aware SEDF-SAF,64,0,0,0,0.4875,0.3375
+reference,WiFetch,64,0,0,0,0.54375,0.39375
+sigma05,Airtime-SRPT,64,0.05,0,0,0.4875,0.3875
+sigma05,Bundle-SRPT,64,0.05,0,0,0.4875,0.3875
+sigma05,Smith bundle-SRPT,64,0.05,0,0,0.4875,0.3875
+sigma05,Value-aware SEDF-SAF,64,0.05,0,0,0.54375,0.36875
+sigma05,WiFetch,64,0.05,0,0,0.54375,0.39375
+sigma10,Airtime-SRPT,64,0.1,0,0,0.4875,0.3875
+sigma10,Bundle-SRPT,64,0.1,0,0,0.4875,0.3875
+sigma10,Smith bundle-SRPT,64,0.1,0,0,0.4375,0.3625
+sigma10,Value-aware SEDF-SAF,64,0.1,0,0,0.46875,0.31875
+sigma10,WiFetch,64,0.1,0,0,0.56875,0.39375
+sigma15,Airtime-SRPT,64,0.15,0,0,0.55,0.4
+sigma15,Bundle-SRPT,64,0.15,0,0,0.55,0.4
+sigma15,Smith bundle-SRPT,64,0.15,0,0,0.5,0.375
+sigma15,Value-aware SEDF-SAF,64,0.15,0,0,0.58125,0.38125
+sigma15,WiFetch,64,0.15,0,0,0.49375,0.34375
+sigma20,Airtime-SRPT,64,0.2,0,0,0.5,0.375
+sigma20,Bundle-SRPT,64,0.2,0,0,0.5,0.375
+sigma20,Smith bundle-SRPT,64,0.2,0,0,0.5,0.375
+sigma20,Value-aware SEDF-SAF,64,0.2,0,0,0.525,0.35
+sigma20,WiFetch,64,0.2,0,0,0.525,0.35
+age1,Airtime-SRPT,65,0,12,48,0.31875,0.26875
+age1,Bundle-SRPT,65,0,12,48,0.36875,0.29375
+age1,Smith bundle-SRPT,65,0,12,48,0.36875,0.29375
+age1,Value-aware SEDF-SAF,65,0,12,48,0.55,0.35
+age1,WiFetch,65,0,12,48,0.5125,0.3625
+age2,Airtime-SRPT,65,0,25,100,0.31875,0.26875
+age2,Bundle-SRPT,65,0,25,100,0.3125,0.2625
+age2,Smith bundle-SRPT,65,0,25,100,0.31875,0.26875
+age2,Value-aware SEDF-SAF,65,0,25,100,0.55,0.35
+age2,WiFetch,65,0,25,100,0.5625,0.3875
+age5,Airtime-SRPT,65,0,62,248,0.3875,0.3125
+age5,Bundle-SRPT,65,0,62,248,0.4,0.325
+age5,Smith bundle-SRPT,65,0,62,248,0.4,0.325
+age5,Value-aware SEDF-SAF,65,0,62,248,0.575,0.375
+age5,WiFetch,65,0,62,248,0.5375,0.3875
+reference,Airtime-SRPT,65,0,0,0,0.31875,0.26875
+reference,Bundle-SRPT,65,0,0,0,0.36875,0.29375
+reference,Smith bundle-SRPT,65,0,0,0,0.36875,0.29375
+reference,Value-aware SEDF-SAF,65,0,0,0,0.35,0.225
+reference,WiFetch,65,0,0,0,0.6125,0.4125
+sigma05,Airtime-SRPT,65,0.05,0,0,0.35,0.275
+sigma05,Bundle-SRPT,65,0.05,0,0,0.3,0.25
+sigma05,Smith bundle-SRPT,65,0.05,0,0,0.3,0.25
+sigma05,Value-aware SEDF-SAF,65,0.05,0,0,0.6,0.375
+sigma05,WiFetch,65,0.05,0,0,0.5875,0.3875
+sigma10,Airtime-SRPT,65,0.1,0,0,0.35,0.275
+sigma10,Bundle-SRPT,65,0.1,0,0,0.3,0.25
+sigma10,Smith bundle-SRPT,65,0.1,0,0,0.3,0.25
+sigma10,Value-aware SEDF-SAF,65,0.1,0,0,0.6,0.375
+sigma10,WiFetch,65,0.1,0,0,0.4375,0.3125
+sigma15,Airtime-SRPT,65,0.15,0,0,0.375,0.3
+sigma15,Bundle-SRPT,65,0.15,0,0,0.425,0.325
+sigma15,Smith bundle-SRPT,65,0.15,0,0,0.3125,0.2625
+sigma15,Value-aware SEDF-SAF,65,0.15,0,0,0.575,0.375
+sigma15,WiFetch,65,0.15,0,0,0.4875,0.3375
+sigma20,Airtime-SRPT,65,0.2,0,0,0.325,0.275
+sigma20,Bundle-SRPT,65,0.2,0,0,0.425,0.325
+sigma20,Smith bundle-SRPT,65,0.2,0,0,0.375,0.3
+sigma20,Value-aware SEDF-SAF,65,0.2,0,0,0.55,0.35
+sigma20,WiFetch,65,0.2,0,0,0.5375,0.3875
+age1,Airtime-SRPT,66,0,12,48,0.425,0.325
+age1,Bundle-SRPT,66,0,12,48,0.425,0.325
+age1,Smith bundle-SRPT,66,0,12,48,0.43125,0.33125
+age1,Value-aware SEDF-SAF,66,0,12,48,0.45,0.3
+age1,WiFetch,66,0,12,48,0.4625,0.3375
+age2,Airtime-SRPT,66,0,25,100,0.4375,0.3375
+age2,Bundle-SRPT,66,0,25,100,0.4875,0.3625
+age2,Smith bundle-SRPT,66,0,25,100,0.50625,0.38125
+age2,Value-aware SEDF-SAF,66,0,25,100,0.45,0.3
+age2,WiFetch,66,0,25,100,0.49375,0.36875
+age5,Airtime-SRPT,66,0,62,248,0.40625,0.33125
+age5,Bundle-SRPT,66,0,62,248,0.40625,0.33125
+age5,Smith bundle-SRPT,66,0,62,248,0.44375,0.34375
+age5,Value-aware SEDF-SAF,66,0,62,248,0.45,0.3
+age5,WiFetch,66,0,62,248,0.5375,0.3875
+reference,Airtime-SRPT,66,0,0,0,0.44375,0.34375
+reference,Bundle-SRPT,66,0,0,0,0.44375,0.34375
+reference,Smith bundle-SRPT,66,0,0,0,0.44375,0.34375
+reference,Value-aware SEDF-SAF,66,0,0,0,0.45,0.3
+reference,WiFetch,66,0,0,0,0.525,0.4
+sigma05,Airtime-SRPT,66,0.05,0,0,0.41875,0.31875
+sigma05,Bundle-SRPT,66,0.05,0,0,0.41875,0.31875
+sigma05,Smith bundle-SRPT,66,0.05,0,0,0.41875,0.31875
+sigma05,Value-aware SEDF-SAF,66,0.05,0,0,0.50625,0.33125
+sigma05,WiFetch,66,0.05,0,0,0.525,0.375
+sigma10,Airtime-SRPT,66,0.1,0,0,0.44375,0.34375
+sigma10,Bundle-SRPT,66,0.1,0,0,0.44375,0.34375
+sigma10,Smith bundle-SRPT,66,0.1,0,0,0.41875,0.31875
+sigma10,Value-aware SEDF-SAF,66,0.1,0,0,0.51875,0.34375
+sigma10,WiFetch,66,0.1,0,0,0.51875,0.36875
+sigma15,Airtime-SRPT,66,0.15,0,0,0.45625,0.35625
+sigma15,Bundle-SRPT,66,0.15,0,0,0.45625,0.35625
+sigma15,Smith bundle-SRPT,66,0.15,0,0,0.44375,0.34375
+sigma15,Value-aware SEDF-SAF,66,0.15,0,0,0.49375,0.31875
+sigma15,WiFetch,66,0.15,0,0,0.50625,0.35625
+sigma20,Airtime-SRPT,66,0.2,0,0,0.43125,0.33125
+sigma20,Bundle-SRPT,66,0.2,0,0,0.43125,0.33125
+sigma20,Smith bundle-SRPT,66,0.2,0,0,0.41875,0.31875
+sigma20,Value-aware SEDF-SAF,66,0.2,0,0,0.5,0.35
+sigma20,WiFetch,66,0.2,0,0,0.45,0.325
+age1,Airtime-SRPT,67,0,12,48,0.4375,0.2875
+age1,Bundle-SRPT,67,0,12,48,0.4375,0.2875
+age1,Smith bundle-SRPT,67,0,12,48,0.4875,0.3125
+age1,Value-aware SEDF-SAF,67,0,12,48,0.43125,0.23125
+age1,WiFetch,67,0,12,48,0.50625,0.33125
+age2,Airtime-SRPT,67,0,25,100,0.4375,0.2875
+age2,Bundle-SRPT,67,0,25,100,0.4375,0.2875
+age2,Smith bundle-SRPT,67,0,25,100,0.4375,0.2875
+age2,Value-aware SEDF-SAF,67,0,25,100,0.40625,0.23125
+age2,WiFetch,67,0,25,100,0.5375,0.3375
+age5,Airtime-SRPT,67,0,62,248,0.38125,0.25625
+age5,Bundle-SRPT,67,0,62,248,0.48125,0.30625
+age5,Smith bundle-SRPT,67,0,62,248,0.48125,0.30625
+age5,Value-aware SEDF-SAF,67,0,62,248,0.4,0.225
+age5,WiFetch,67,0,62,248,0.51875,0.31875
+reference,Airtime-SRPT,67,0,0,0,0.3875,0.2625
+reference,Bundle-SRPT,67,0,0,0,0.4375,0.2875
+reference,Smith bundle-SRPT,67,0,0,0,0.4375,0.2875
+reference,Value-aware SEDF-SAF,67,0,0,0,0.43125,0.25625
+reference,WiFetch,67,0,0,0,0.54375,0.34375
+sigma05,Airtime-SRPT,67,0.05,0,0,0.41875,0.26875
+sigma05,Bundle-SRPT,67,0.05,0,0,0.41875,0.26875
+sigma05,Smith bundle-SRPT,67,0.05,0,0,0.41875,0.26875
+sigma05,Value-aware SEDF-SAF,67,0.05,0,0,0.4375,0.2375
+sigma05,WiFetch,67,0.05,0,0,0.46875,0.29375
+sigma10,Airtime-SRPT,67,0.1,0,0,0.41875,0.26875
+sigma10,Bundle-SRPT,67,0.1,0,0,0.41875,0.26875
+sigma10,Smith bundle-SRPT,67,0.1,0,0,0.41875,0.26875
+sigma10,Value-aware SEDF-SAF,67,0.1,0,0,0.4625,0.2625
+sigma10,WiFetch,67,0.1,0,0,0.46875,0.29375
+sigma15,Airtime-SRPT,67,0.15,0,0,0.41875,0.26875
+sigma15,Bundle-SRPT,67,0.15,0,0,0.41875,0.26875
+sigma15,Smith bundle-SRPT,67,0.15,0,0,0.41875,0.26875
+sigma15,Value-aware SEDF-SAF,67,0.15,0,0,0.4125,0.2375
+sigma15,WiFetch,67,0.15,0,0,0.46875,0.29375
+sigma20,Airtime-SRPT,67,0.2,0,0,0.41875,0.26875
+sigma20,Bundle-SRPT,67,0.2,0,0,0.41875,0.26875
+sigma20,Smith bundle-SRPT,67,0.2,0,0,0.46875,0.29375
+sigma20,Value-aware SEDF-SAF,67,0.2,0,0,0.4125,0.2375
+sigma20,WiFetch,67,0.2,0,0,0.51875,0.31875
+age1,Airtime-SRPT,68,0,12,48,0.35625,0.30625
+age1,Bundle-SRPT,68,0,12,48,0.40625,0.33125
+age1,Smith bundle-SRPT,68,0,12,48,0.40625,0.33125
+age1,Value-aware SEDF-SAF,68,0,12,48,0.39375,0.26875
+age1,WiFetch,68,0,12,48,0.45625,0.33125
+age2,Airtime-SRPT,68,0,25,100,0.33125,0.30625
+age2,Bundle-SRPT,68,0,25,100,0.33125,0.30625
+age2,Smith bundle-SRPT,68,0,25,100,0.48125,0.38125
+age2,Value-aware SEDF-SAF,68,0,25,100,0.40625,0.28125
+age2,WiFetch,68,0,25,100,0.45625,0.33125
+age5,Airtime-SRPT,68,0,62,248,0.40625,0.33125
+age5,Bundle-SRPT,68,0,62,248,0.40625,0.33125
+age5,Smith bundle-SRPT,68,0,62,248,0.40625,0.33125
+age5,Value-aware SEDF-SAF,68,0,62,248,0.39375,0.26875
+age5,WiFetch,68,0,62,248,0.475,0.35
+reference,Airtime-SRPT,68,0,0,0,0.35625,0.30625
+reference,Bundle-SRPT,68,0,0,0,0.40625,0.33125
+reference,Smith bundle-SRPT,68,0,0,0,0.35625,0.30625
+reference,Value-aware SEDF-SAF,68,0,0,0,0.3875,0.2625
+reference,WiFetch,68,0,0,0,0.4625,0.3375
+sigma05,Airtime-SRPT,68,0.05,0,0,0.35625,0.30625
+sigma05,Bundle-SRPT,68,0.05,0,0,0.40625,0.33125
+sigma05,Smith bundle-SRPT,68,0.05,0,0,0.35625,0.30625
+sigma05,Value-aware SEDF-SAF,68,0.05,0,0,0.3625,0.2625
+sigma05,WiFetch,68,0.05,0,0,0.41875,0.29375
+sigma10,Airtime-SRPT,68,0.1,0,0,0.45625,0.35625
+sigma10,Bundle-SRPT,68,0.1,0,0,0.45625,0.35625
+sigma10,Smith bundle-SRPT,68,0.1,0,0,0.40625,0.33125
+sigma10,Value-aware SEDF-SAF,68,0.1,0,0,0.3875,0.2875
+sigma10,WiFetch,68,0.1,0,0,0.44375,0.31875
+sigma15,Airtime-SRPT,68,0.15,0,0,0.4625,0.3625
+sigma15,Bundle-SRPT,68,0.15,0,0,0.4125,0.3375
+sigma15,Smith bundle-SRPT,68,0.15,0,0,0.4125,0.3375
+sigma15,Value-aware SEDF-SAF,68,0.15,0,0,0.46875,0.31875
+sigma15,WiFetch,68,0.15,0,0,0.5375,0.3875
+sigma20,Airtime-SRPT,68,0.2,0,0,0.4625,0.3625
+sigma20,Bundle-SRPT,68,0.2,0,0,0.4125,0.3375
+sigma20,Smith bundle-SRPT,68,0.2,0,0,0.4125,0.3375
+sigma20,Value-aware SEDF-SAF,68,0.2,0,0,0.46875,0.31875
+sigma20,WiFetch,68,0.2,0,0,0.4625,0.3375
+age1,Airtime-SRPT,69,0,12,48,0.6125,0.4625
+age1,Bundle-SRPT,69,0,12,48,0.6625,0.4875
+age1,Smith bundle-SRPT,69,0,12,48,0.6125,0.4625
+age1,Value-aware SEDF-SAF,69,0,12,48,0.6875,0.4625
+age1,WiFetch,69,0,12,48,0.5875,0.4375
+age2,Airtime-SRPT,69,0,25,100,0.60625,0.45625
+age2,Bundle-SRPT,69,0,25,100,0.60625,0.45625
+age2,Smith bundle-SRPT,69,0,25,100,0.60625,0.45625
+age2,Value-aware SEDF-SAF,69,0,25,100,0.68125,0.45625
+age2,WiFetch,69,0,25,100,0.54375,0.39375
+age5,Airtime-SRPT,69,0,62,248,0.70625,0.50625
+age5,Bundle-SRPT,69,0,62,248,0.65625,0.48125
+age5,Smith bundle-SRPT,69,0,62,248,0.65625,0.48125
+age5,Value-aware SEDF-SAF,69,0,62,248,0.68125,0.45625
+age5,WiFetch,69,0,62,248,0.58125,0.43125
+reference,Airtime-SRPT,69,0,0,0,0.6125,0.4625
+reference,Bundle-SRPT,69,0,0,0,0.6625,0.4875
+reference,Smith bundle-SRPT,69,0,0,0,0.6125,0.4625
+reference,Value-aware SEDF-SAF,69,0,0,0,0.6875,0.4625
+reference,WiFetch,69,0,0,0,0.53125,0.40625
+sigma05,Airtime-SRPT,69,0.05,0,0,0.7375,0.5375
+sigma05,Bundle-SRPT,69,0.05,0,0,0.7375,0.5375
+sigma05,Smith bundle-SRPT,69,0.05,0,0,0.6875,0.5125
+sigma05,Value-aware SEDF-SAF,69,0.05,0,0,0.6625,0.4875
+sigma05,WiFetch,69,0.05,0,0,0.55625,0.40625
+sigma10,Airtime-SRPT,69,0.1,0,0,0.7375,0.5375
+sigma10,Bundle-SRPT,69,0.1,0,0,0.7375,0.5375
+sigma10,Smith bundle-SRPT,69,0.1,0,0,0.6875,0.5125
+sigma10,Value-aware SEDF-SAF,69,0.1,0,0,0.7375,0.5375
+sigma10,WiFetch,69,0.1,0,0,0.58125,0.43125
+sigma15,Airtime-SRPT,69,0.15,0,0,0.6375,0.4875
+sigma15,Bundle-SRPT,69,0.15,0,0,0.6375,0.4875
+sigma15,Smith bundle-SRPT,69,0.15,0,0,0.6125,0.4625
+sigma15,Value-aware SEDF-SAF,69,0.15,0,0,0.6375,0.4625
+sigma15,WiFetch,69,0.15,0,0,0.58125,0.43125
+sigma20,Airtime-SRPT,69,0.2,0,0,0.56875,0.44375
+sigma20,Bundle-SRPT,69,0.2,0,0,0.56875,0.44375
+sigma20,Smith bundle-SRPT,69,0.2,0,0,0.56875,0.44375
+sigma20,Value-aware SEDF-SAF,69,0.2,0,0,0.6625,0.4875
+sigma20,WiFetch,69,0.2,0,0,0.59375,0.44375
+age1,Airtime-SRPT,70,0,12,48,0.43125,0.38125
+age1,Bundle-SRPT,70,0,12,48,0.43125,0.38125
+age1,Smith bundle-SRPT,70,0,12,48,0.43125,0.38125
+age1,Value-aware SEDF-SAF,70,0,12,48,0.46875,0.36875
+age1,WiFetch,70,0,12,48,0.5625,0.4375
+age2,Airtime-SRPT,70,0,25,100,0.43125,0.38125
+age2,Bundle-SRPT,70,0,25,100,0.43125,0.38125
+age2,Smith bundle-SRPT,70,0,25,100,0.43125,0.38125
+age2,Value-aware SEDF-SAF,70,0,25,100,0.41875,0.34375
+age2,WiFetch,70,0,25,100,0.49375,0.39375
+age5,Airtime-SRPT,70,0,62,248,0.38125,0.35625
+age5,Bundle-SRPT,70,0,62,248,0.38125,0.35625
+age5,Smith bundle-SRPT,70,0,62,248,0.43125,0.38125
+age5,Value-aware SEDF-SAF,70,0,62,248,0.41875,0.34375
+age5,WiFetch,70,0,62,248,0.51875,0.39375
+reference,Airtime-SRPT,70,0,0,0,0.43125,0.38125
+reference,Bundle-SRPT,70,0,0,0,0.43125,0.38125
+reference,Smith bundle-SRPT,70,0,0,0,0.43125,0.38125
+reference,Value-aware SEDF-SAF,70,0,0,0,0.46875,0.36875
+reference,WiFetch,70,0,0,0,0.54375,0.41875
+sigma05,Airtime-SRPT,70,0.05,0,0,0.43125,0.38125
+sigma05,Bundle-SRPT,70,0.05,0,0,0.43125,0.38125
+sigma05,Smith bundle-SRPT,70,0.05,0,0,0.43125,0.38125
+sigma05,Value-aware SEDF-SAF,70,0.05,0,0,0.40625,0.30625
+sigma05,WiFetch,70,0.05,0,0,0.525,0.4
+sigma10,Airtime-SRPT,70,0.1,0,0,0.43125,0.38125
+sigma10,Bundle-SRPT,70,0.1,0,0,0.43125,0.38125
+sigma10,Smith bundle-SRPT,70,0.1,0,0,0.43125,0.38125
+sigma10,Value-aware SEDF-SAF,70,0.1,0,0,0.40625,0.30625
+sigma10,WiFetch,70,0.1,0,0,0.575,0.425
+sigma15,Airtime-SRPT,70,0.15,0,0,0.425,0.375
+sigma15,Bundle-SRPT,70,0.15,0,0,0.425,0.375
+sigma15,Smith bundle-SRPT,70,0.15,0,0,0.4,0.35
+sigma15,Value-aware SEDF-SAF,70,0.15,0,0,0.43125,0.33125
+sigma15,WiFetch,70,0.15,0,0,0.4125,0.3375
+sigma20,Airtime-SRPT,70,0.2,0,0,0.475,0.4
+sigma20,Bundle-SRPT,70,0.2,0,0,0.475,0.4
+sigma20,Smith bundle-SRPT,70,0.2,0,0,0.475,0.4
+sigma20,Value-aware SEDF-SAF,70,0.2,0,0,0.50625,0.38125
+sigma20,WiFetch,70,0.2,0,0,0.4875,0.3875
+age1,Airtime-SRPT,71,0,12,48,0.48125,0.35625
+age1,Bundle-SRPT,71,0,12,48,0.48125,0.35625
+age1,Smith bundle-SRPT,71,0,12,48,0.48125,0.35625
+age1,Value-aware SEDF-SAF,71,0,12,48,0.5375,0.3625
+age1,WiFetch,71,0,12,48,0.50625,0.35625
+age2,Airtime-SRPT,71,0,25,100,0.475,0.35
+age2,Bundle-SRPT,71,0,25,100,0.475,0.35
+age2,Smith bundle-SRPT,71,0,25,100,0.475,0.35
+age2,Value-aware SEDF-SAF,71,0,25,100,0.53125,0.35625
+age2,WiFetch,71,0,25,100,0.59375,0.41875
+age5,Airtime-SRPT,71,0,62,248,0.36875,0.29375
+age5,Bundle-SRPT,71,0,62,248,0.46875,0.34375
+age5,Smith bundle-SRPT,71,0,62,248,0.46875,0.34375
+age5,Value-aware SEDF-SAF,71,0,62,248,0.51875,0.34375
+age5,WiFetch,71,0,62,248,0.54375,0.36875
+reference,Airtime-SRPT,71,0,0,0,0.49375,0.36875
+reference,Bundle-SRPT,71,0,0,0,0.49375,0.36875
+reference,Smith bundle-SRPT,71,0,0,0,0.44375,0.34375
+reference,Value-aware SEDF-SAF,71,0,0,0,0.525,0.375
+reference,WiFetch,71,0,0,0,0.56875,0.39375
+sigma05,Airtime-SRPT,71,0.05,0,0,0.49375,0.36875
+sigma05,Bundle-SRPT,71,0.05,0,0,0.49375,0.36875
+sigma05,Smith bundle-SRPT,71,0.05,0,0,0.44375,0.34375
+sigma05,Value-aware SEDF-SAF,71,0.05,0,0,0.5875,0.3875
+sigma05,WiFetch,71,0.05,0,0,0.525,0.375
+sigma10,Airtime-SRPT,71,0.1,0,0,0.49375,0.36875
+sigma10,Bundle-SRPT,71,0.1,0,0,0.44375,0.34375
+sigma10,Smith bundle-SRPT,71,0.1,0,0,0.44375,0.34375
+sigma10,Value-aware SEDF-SAF,71,0.1,0,0,0.6125,0.4125
+sigma10,WiFetch,71,0.1,0,0,0.575,0.4
+sigma15,Airtime-SRPT,71,0.15,0,0,0.50625,0.38125
+sigma15,Bundle-SRPT,71,0.15,0,0,0.45625,0.35625
+sigma15,Smith bundle-SRPT,71,0.15,0,0,0.50625,0.38125
+sigma15,Value-aware SEDF-SAF,71,0.15,0,0,0.5875,0.3875
+sigma15,WiFetch,71,0.15,0,0,0.56875,0.39375
+sigma20,Airtime-SRPT,71,0.2,0,0,0.55,0.4
+sigma20,Bundle-SRPT,71,0.2,0,0,0.55,0.4
+sigma20,Smith bundle-SRPT,71,0.2,0,0,0.53125,0.38125
+sigma20,Value-aware SEDF-SAF,71,0.2,0,0,0.6125,0.4125
+sigma20,WiFetch,71,0.2,0,0,0.5375,0.3625
+age1,Airtime-SRPT,72,0,12,48,0.49375,0.36875
+age1,Bundle-SRPT,72,0,12,48,0.49375,0.36875
+age1,Smith bundle-SRPT,72,0,12,48,0.49375,0.36875
+age1,Value-aware SEDF-SAF,72,0,12,48,0.45,0.325
+age1,WiFetch,72,0,12,48,0.44375,0.34375
+age2,Airtime-SRPT,72,0,25,100,0.50625,0.38125
+age2,Bundle-SRPT,72,0,25,100,0.50625,0.38125
+age2,Smith bundle-SRPT,72,0,25,100,0.50625,0.38125
+age2,Value-aware SEDF-SAF,72,0,25,100,0.4625,0.3375
+age2,WiFetch,72,0,25,100,0.45625,0.35625
+age5,Airtime-SRPT,72,0,62,248,0.475,0.375
+age5,Bundle-SRPT,72,0,62,248,0.525,0.4
+age5,Smith bundle-SRPT,72,0,62,248,0.475,0.375
+age5,Value-aware SEDF-SAF,72,0,62,248,0.4375,0.3125
+age5,WiFetch,72,0,62,248,0.45625,0.35625
+reference,Airtime-SRPT,72,0,0,0,0.50625,0.38125
+reference,Bundle-SRPT,72,0,0,0,0.50625,0.38125
+reference,Smith bundle-SRPT,72,0,0,0,0.50625,0.38125
+reference,Value-aware SEDF-SAF,72,0,0,0,0.4625,0.3375
+reference,WiFetch,72,0,0,0,0.45625,0.35625
+sigma05,Airtime-SRPT,72,0.05,0,0,0.48125,0.38125
+sigma05,Bundle-SRPT,72,0.05,0,0,0.48125,0.38125
+sigma05,Smith bundle-SRPT,72,0.05,0,0,0.45625,0.35625
+sigma05,Value-aware SEDF-SAF,72,0.05,0,0,0.50625,0.35625
+sigma05,WiFetch,72,0.05,0,0,0.45625,0.33125
+sigma10,Airtime-SRPT,72,0.1,0,0,0.4625,0.3625
+sigma10,Bundle-SRPT,72,0.1,0,0,0.5125,0.3875
+sigma10,Smith bundle-SRPT,72,0.1,0,0,0.5125,0.3875
+sigma10,Value-aware SEDF-SAF,72,0.1,0,0,0.5125,0.3625
+sigma10,WiFetch,72,0.1,0,0,0.49375,0.34375
+sigma15,Airtime-SRPT,72,0.15,0,0,0.48125,0.38125
+sigma15,Bundle-SRPT,72,0.15,0,0,0.53125,0.40625
+sigma15,Smith bundle-SRPT,72,0.15,0,0,0.5125,0.3875
+sigma15,Value-aware SEDF-SAF,72,0.15,0,0,0.53125,0.38125
+sigma15,WiFetch,72,0.15,0,0,0.49375,0.36875
+sigma20,Airtime-SRPT,72,0.2,0,0,0.48125,0.38125
+sigma20,Bundle-SRPT,72,0.2,0,0,0.48125,0.38125
+sigma20,Smith bundle-SRPT,72,0.2,0,0,0.48125,0.38125
+sigma20,Value-aware SEDF-SAF,72,0.2,0,0,0.50625,0.38125
+sigma20,WiFetch,72,0.2,0,0,0.50625,0.38125
+age1,Airtime-SRPT,73,0,12,48,0.475,0.425
+age1,Bundle-SRPT,73,0,12,48,0.475,0.425
+age1,Smith bundle-SRPT,73,0,12,48,0.475,0.425
+age1,Value-aware SEDF-SAF,73,0,12,48,0.4125,0.3125
+age1,WiFetch,73,0,12,48,0.45625,0.40625
+age2,Airtime-SRPT,73,0,25,100,0.45,0.4
+age2,Bundle-SRPT,73,0,25,100,0.45,0.4
+age2,Smith bundle-SRPT,73,0,25,100,0.45,0.4
+age2,Value-aware SEDF-SAF,73,0,25,100,0.4125,0.3125
+age2,WiFetch,73,0,25,100,0.4,0.375
+age5,Airtime-SRPT,73,0,62,248,0.475,0.425
+age5,Bundle-SRPT,73,0,62,248,0.475,0.425
+age5,Smith bundle-SRPT,73,0,62,248,0.475,0.425
+age5,Value-aware SEDF-SAF,73,0,62,248,0.39375,0.31875
+age5,WiFetch,73,0,62,248,0.35,0.325
+reference,Airtime-SRPT,73,0,0,0,0.475,0.425
+reference,Bundle-SRPT,73,0,0,0,0.475,0.425
+reference,Smith bundle-SRPT,73,0,0,0,0.475,0.425
+reference,Value-aware SEDF-SAF,73,0,0,0,0.39375,0.31875
+reference,WiFetch,73,0,0,0,0.4,0.375
+sigma05,Airtime-SRPT,73,0.05,0,0,0.48125,0.43125
+sigma05,Bundle-SRPT,73,0.05,0,0,0.48125,0.43125
+sigma05,Smith bundle-SRPT,73,0.05,0,0,0.48125,0.43125
+sigma05,Value-aware SEDF-SAF,73,0.05,0,0,0.36875,0.29375
+sigma05,WiFetch,73,0.05,0,0,0.4375,0.3875
+sigma10,Airtime-SRPT,73,0.1,0,0,0.4875,0.4375
+sigma10,Bundle-SRPT,73,0.1,0,0,0.4875,0.4375
+sigma10,Smith bundle-SRPT,73,0.1,0,0,0.4875,0.4375
+sigma10,Value-aware SEDF-SAF,73,0.1,0,0,0.4375,0.3625
+sigma10,WiFetch,73,0.1,0,0,0.4,0.35
+sigma15,Airtime-SRPT,73,0.15,0,0,0.4625,0.4125
+sigma15,Bundle-SRPT,73,0.15,0,0,0.4625,0.4125
+sigma15,Smith bundle-SRPT,73,0.15,0,0,0.4625,0.4125
+sigma15,Value-aware SEDF-SAF,73,0.15,0,0,0.45,0.35
+sigma15,WiFetch,73,0.15,0,0,0.4125,0.3625
+sigma20,Airtime-SRPT,73,0.2,0,0,0.4625,0.4125
+sigma20,Bundle-SRPT,73,0.2,0,0,0.4625,0.4125
+sigma20,Smith bundle-SRPT,73,0.2,0,0,0.4625,0.4125
+sigma20,Value-aware SEDF-SAF,73,0.2,0,0,0.45,0.35
+sigma20,WiFetch,73,0.2,0,0,0.45,0.4
+age1,Airtime-SRPT,74,0,12,48,0.525,0.475
+age1,Bundle-SRPT,74,0,12,48,0.525,0.475
+age1,Smith bundle-SRPT,74,0,12,48,0.525,0.475
+age1,Value-aware SEDF-SAF,74,0,12,48,0.5,0.425
+age1,WiFetch,74,0,12,48,0.575,0.5
+age2,Airtime-SRPT,74,0,25,100,0.50625,0.45625
+age2,Bundle-SRPT,74,0,25,100,0.50625,0.45625
+age2,Smith bundle-SRPT,74,0,25,100,0.50625,0.45625
+age2,Value-aware SEDF-SAF,74,0,25,100,0.45625,0.38125
+age2,WiFetch,74,0,25,100,0.50625,0.45625
+age5,Airtime-SRPT,74,0,62,248,0.55625,0.50625
+age5,Bundle-SRPT,74,0,62,248,0.55625,0.50625
+age5,Smith bundle-SRPT,74,0,62,248,0.55625,0.50625
+age5,Value-aware SEDF-SAF,74,0,62,248,0.48125,0.40625
+age5,WiFetch,74,0,62,248,0.5,0.45
+reference,Airtime-SRPT,74,0,0,0,0.54375,0.49375
+reference,Bundle-SRPT,74,0,0,0,0.54375,0.49375
+reference,Smith bundle-SRPT,74,0,0,0,0.54375,0.49375
+reference,Value-aware SEDF-SAF,74,0,0,0,0.49375,0.41875
+reference,WiFetch,74,0,0,0,0.48125,0.43125
+sigma05,Airtime-SRPT,74,0.05,0,0,0.55,0.5
+sigma05,Bundle-SRPT,74,0.05,0,0,0.55,0.5
+sigma05,Smith bundle-SRPT,74,0.05,0,0,0.55,0.5
+sigma05,Value-aware SEDF-SAF,74,0.05,0,0,0.55625,0.43125
+sigma05,WiFetch,74,0.05,0,0,0.5125,0.4625
+sigma10,Airtime-SRPT,74,0.1,0,0,0.5375,0.4875
+sigma10,Bundle-SRPT,74,0.1,0,0,0.5375,0.4875
+sigma10,Smith bundle-SRPT,74,0.1,0,0,0.5375,0.4875
+sigma10,Value-aware SEDF-SAF,74,0.1,0,0,0.5875,0.4625
+sigma10,WiFetch,74,0.1,0,0,0.5125,0.4625
+sigma15,Airtime-SRPT,74,0.15,0,0,0.5375,0.4875
+sigma15,Bundle-SRPT,74,0.15,0,0,0.5375,0.4875
+sigma15,Smith bundle-SRPT,74,0.15,0,0,0.5375,0.4875
+sigma15,Value-aware SEDF-SAF,74,0.15,0,0,0.56875,0.46875
+sigma15,WiFetch,74,0.15,0,0,0.48125,0.43125
+sigma20,Airtime-SRPT,74,0.2,0,0,0.5375,0.4875
+sigma20,Bundle-SRPT,74,0.2,0,0,0.5375,0.4875
+sigma20,Smith bundle-SRPT,74,0.2,0,0,0.5375,0.4875
+sigma20,Value-aware SEDF-SAF,74,0.2,0,0,0.55625,0.45625
+sigma20,WiFetch,74,0.2,0,0,0.53125,0.45625
+age1,Airtime-SRPT,75,0,12,48,0.55,0.375
+age1,Bundle-SRPT,75,0,12,48,0.55,0.375
+age1,Smith bundle-SRPT,75,0,12,48,0.55,0.375
+age1,Value-aware SEDF-SAF,75,0,12,48,0.60625,0.38125
+age1,WiFetch,75,0,12,48,0.6,0.4
+age2,Airtime-SRPT,75,0,25,100,0.5,0.35
+age2,Bundle-SRPT,75,0,25,100,0.5,0.35
+age2,Smith bundle-SRPT,75,0,25,100,0.55,0.375
+age2,Value-aware SEDF-SAF,75,0,25,100,0.60625,0.38125
+age2,WiFetch,75,0,25,100,0.6,0.4
+age5,Airtime-SRPT,75,0,62,248,0.45,0.325
+age5,Bundle-SRPT,75,0,62,248,0.45,0.325
+age5,Smith bundle-SRPT,75,0,62,248,0.55,0.375
+age5,Value-aware SEDF-SAF,75,0,62,248,0.60625,0.38125
+age5,WiFetch,75,0,62,248,0.6,0.4
+reference,Airtime-SRPT,75,0,0,0,0.55,0.375
+reference,Bundle-SRPT,75,0,0,0,0.55,0.375
+reference,Smith bundle-SRPT,75,0,0,0,0.55,0.375
+reference,Value-aware SEDF-SAF,75,0,0,0,0.60625,0.38125
+reference,WiFetch,75,0,0,0,0.6,0.4
+sigma05,Airtime-SRPT,75,0.05,0,0,0.55,0.375
+sigma05,Bundle-SRPT,75,0.05,0,0,0.55,0.375
+sigma05,Smith bundle-SRPT,75,0.05,0,0,0.55,0.375
+sigma05,Value-aware SEDF-SAF,75,0.05,0,0,0.575,0.375
+sigma05,WiFetch,75,0.05,0,0,0.6,0.4
+sigma10,Airtime-SRPT,75,0.1,0,0,0.55,0.375
+sigma10,Bundle-SRPT,75,0.1,0,0,0.55,0.375
+sigma10,Smith bundle-SRPT,75,0.1,0,0,0.55,0.375
+sigma10,Value-aware SEDF-SAF,75,0.1,0,0,0.61875,0.39375
+sigma10,WiFetch,75,0.1,0,0,0.6,0.4
+sigma15,Airtime-SRPT,75,0.15,0,0,0.55,0.375
+sigma15,Bundle-SRPT,75,0.15,0,0,0.55,0.375
+sigma15,Smith bundle-SRPT,75,0.15,0,0,0.55,0.375
+sigma15,Value-aware SEDF-SAF,75,0.15,0,0,0.64375,0.41875
+sigma15,WiFetch,75,0.15,0,0,0.75,0.475
+sigma20,Airtime-SRPT,75,0.2,0,0,0.6,0.4
+sigma20,Bundle-SRPT,75,0.2,0,0,0.65,0.425
+sigma20,Smith bundle-SRPT,75,0.2,0,0,0.65,0.425
+sigma20,Value-aware SEDF-SAF,75,0.2,0,0,0.7,0.45
+sigma20,WiFetch,75,0.2,0,0,0.75625,0.48125
+age1,Airtime-SRPT,76,0,12,48,0.6125,0.3875
+age1,Bundle-SRPT,76,0,12,48,0.6125,0.3875
+age1,Smith bundle-SRPT,76,0,12,48,0.6125,0.3875
+age1,Value-aware SEDF-SAF,76,0,12,48,0.5875,0.3375
+age1,WiFetch,76,0,12,48,0.59375,0.36875
+age2,Airtime-SRPT,76,0,25,100,0.64375,0.41875
+age2,Bundle-SRPT,76,0,25,100,0.64375,0.41875
+age2,Smith bundle-SRPT,76,0,25,100,0.64375,0.41875
+age2,Value-aware SEDF-SAF,76,0,25,100,0.5875,0.3375
+age2,WiFetch,76,0,25,100,0.61875,0.39375
+age5,Airtime-SRPT,76,0,62,248,0.61875,0.39375
+age5,Bundle-SRPT,76,0,62,248,0.61875,0.39375
+age5,Smith bundle-SRPT,76,0,62,248,0.66875,0.41875
+age5,Value-aware SEDF-SAF,76,0,62,248,0.5875,0.3375
+age5,WiFetch,76,0,62,248,0.64375,0.41875
+reference,Airtime-SRPT,76,0,0,0,0.6625,0.4375
+reference,Bundle-SRPT,76,0,0,0,0.6625,0.4375
+reference,Smith bundle-SRPT,76,0,0,0,0.6625,0.4375
+reference,Value-aware SEDF-SAF,76,0,0,0,0.6125,0.3625
+reference,WiFetch,76,0,0,0,0.66875,0.44375
+sigma05,Airtime-SRPT,76,0.05,0,0,0.74375,0.49375
+sigma05,Bundle-SRPT,76,0.05,0,0,0.74375,0.49375
+sigma05,Smith bundle-SRPT,76,0.05,0,0,0.69375,0.46875
+sigma05,Value-aware SEDF-SAF,76,0.05,0,0,0.5625,0.3625
+sigma05,WiFetch,76,0.05,0,0,0.61875,0.39375
+sigma10,Airtime-SRPT,76,0.1,0,0,0.74375,0.49375
+sigma10,Bundle-SRPT,76,0.1,0,0,0.74375,0.49375
+sigma10,Smith bundle-SRPT,76,0.1,0,0,0.74375,0.49375
+sigma10,Value-aware SEDF-SAF,76,0.1,0,0,0.74375,0.46875
+sigma10,WiFetch,76,0.1,0,0,0.6125,0.3875
+sigma15,Airtime-SRPT,76,0.15,0,0,0.71875,0.46875
+sigma15,Bundle-SRPT,76,0.15,0,0,0.71875,0.46875
+sigma15,Smith bundle-SRPT,76,0.15,0,0,0.71875,0.46875
+sigma15,Value-aware SEDF-SAF,76,0.15,0,0,0.69375,0.44375
+sigma15,WiFetch,76,0.15,0,0,0.6125,0.3875
+sigma20,Airtime-SRPT,76,0.2,0,0,0.71875,0.46875
+sigma20,Bundle-SRPT,76,0.2,0,0,0.71875,0.46875
+sigma20,Smith bundle-SRPT,76,0.2,0,0,0.71875,0.46875
+sigma20,Value-aware SEDF-SAF,76,0.2,0,0,0.74375,0.46875
+sigma20,WiFetch,76,0.2,0,0,0.56875,0.36875
+age1,Airtime-SRPT,77,0,12,48,0.55,0.375
+age1,Bundle-SRPT,77,0,12,48,0.55,0.375
+age1,Smith bundle-SRPT,77,0,12,48,0.6,0.4
+age1,Value-aware SEDF-SAF,77,0,12,48,0.5,0.35
+age1,WiFetch,77,0,12,48,0.5,0.35
+age2,Airtime-SRPT,77,0,25,100,0.5,0.35
+age2,Bundle-SRPT,77,0,25,100,0.5,0.35
+age2,Smith bundle-SRPT,77,0,25,100,0.55,0.375
+age2,Value-aware SEDF-SAF,77,0,25,100,0.5,0.35
+age2,WiFetch,77,0,25,100,0.51875,0.36875
+age5,Airtime-SRPT,77,0,62,248,0.5,0.35
+age5,Bundle-SRPT,77,0,62,248,0.5,0.35
+age5,Smith bundle-SRPT,77,0,62,248,0.55,0.375
+age5,Value-aware SEDF-SAF,77,0,62,248,0.55,0.375
+age5,WiFetch,77,0,62,248,0.51875,0.36875
+reference,Airtime-SRPT,77,0,0,0,0.56875,0.39375
+reference,Bundle-SRPT,77,0,0,0,0.56875,0.39375
+reference,Smith bundle-SRPT,77,0,0,0,0.61875,0.41875
+reference,Value-aware SEDF-SAF,77,0,0,0,0.51875,0.36875
+reference,WiFetch,77,0,0,0,0.5,0.35
+sigma05,Airtime-SRPT,77,0.05,0,0,0.56875,0.39375
+sigma05,Bundle-SRPT,77,0.05,0,0,0.56875,0.39375
+sigma05,Smith bundle-SRPT,77,0.05,0,0,0.56875,0.39375
+sigma05,Value-aware SEDF-SAF,77,0.05,0,0,0.51875,0.36875
+sigma05,WiFetch,77,0.05,0,0,0.5125,0.3625
+sigma10,Airtime-SRPT,77,0.1,0,0,0.56875,0.39375
+sigma10,Bundle-SRPT,77,0.1,0,0,0.56875,0.39375
+sigma10,Smith bundle-SRPT,77,0.1,0,0,0.56875,0.39375
+sigma10,Value-aware SEDF-SAF,77,0.1,0,0,0.51875,0.36875
+sigma10,WiFetch,77,0.1,0,0,0.4875,0.3375
+sigma15,Airtime-SRPT,77,0.15,0,0,0.56875,0.39375
+sigma15,Bundle-SRPT,77,0.15,0,0,0.56875,0.39375
+sigma15,Smith bundle-SRPT,77,0.15,0,0,0.56875,0.39375
+sigma15,Value-aware SEDF-SAF,77,0.15,0,0,0.51875,0.36875
+sigma15,WiFetch,77,0.15,0,0,0.4875,0.3375
+sigma20,Airtime-SRPT,77,0.2,0,0,0.46875,0.34375
+sigma20,Bundle-SRPT,77,0.2,0,0,0.46875,0.34375
+sigma20,Smith bundle-SRPT,77,0.2,0,0,0.46875,0.34375
+sigma20,Value-aware SEDF-SAF,77,0.2,0,0,0.51875,0.36875
+sigma20,WiFetch,77,0.2,0,0,0.5375,0.3625
+age1,Airtime-SRPT,78,0,12,48,0.475,0.375
+age1,Bundle-SRPT,78,0,12,48,0.475,0.375
+age1,Smith bundle-SRPT,78,0,12,48,0.525,0.4
+age1,Value-aware SEDF-SAF,78,0,12,48,0.43125,0.30625
+age1,WiFetch,78,0,12,48,0.575,0.425
+age2,Airtime-SRPT,78,0,25,100,0.425,0.35
+age2,Bundle-SRPT,78,0,25,100,0.475,0.375
+age2,Smith bundle-SRPT,78,0,25,100,0.475,0.375
+age2,Value-aware SEDF-SAF,78,0,25,100,0.35625,0.25625
+age2,WiFetch,78,0,25,100,0.575,0.425
+age5,Airtime-SRPT,78,0,62,248,0.475,0.375
+age5,Bundle-SRPT,78,0,62,248,0.475,0.375
+age5,Smith bundle-SRPT,78,0,62,248,0.425,0.35
+age5,Value-aware SEDF-SAF,78,0,62,248,0.35625,0.25625
+age5,WiFetch,78,0,62,248,0.525,0.4
+reference,Airtime-SRPT,78,0,0,0,0.475,0.375
+reference,Bundle-SRPT,78,0,0,0,0.525,0.4
+reference,Smith bundle-SRPT,78,0,0,0,0.475,0.375
+reference,Value-aware SEDF-SAF,78,0,0,0,0.44375,0.31875
+reference,WiFetch,78,0,0,0,0.575,0.425
+sigma05,Airtime-SRPT,78,0.05,0,0,0.45,0.35
+sigma05,Bundle-SRPT,78,0.05,0,0,0.45,0.35
+sigma05,Smith bundle-SRPT,78,0.05,0,0,0.5,0.375
+sigma05,Value-aware SEDF-SAF,78,0.05,0,0,0.46875,0.31875
+sigma05,WiFetch,78,0.05,0,0,0.5,0.375
+sigma10,Airtime-SRPT,78,0.1,0,0,0.34375,0.29375
+sigma10,Bundle-SRPT,78,0.1,0,0,0.34375,0.29375
+sigma10,Smith bundle-SRPT,78,0.1,0,0,0.49375,0.36875
+sigma10,Value-aware SEDF-SAF,78,0.1,0,0,0.40625,0.25625
+sigma10,WiFetch,78,0.1,0,0,0.50625,0.38125
+sigma15,Airtime-SRPT,78,0.15,0,0,0.35,0.3
+sigma15,Bundle-SRPT,78,0.15,0,0,0.35,0.3
+sigma15,Smith bundle-SRPT,78,0.15,0,0,0.5,0.375
+sigma15,Value-aware SEDF-SAF,78,0.15,0,0,0.4875,0.3375
+sigma15,WiFetch,78,0.15,0,0,0.5125,0.3875
+sigma20,Airtime-SRPT,78,0.2,0,0,0.375,0.3
+sigma20,Bundle-SRPT,78,0.2,0,0,0.375,0.3
+sigma20,Smith bundle-SRPT,78,0.2,0,0,0.475,0.35
+sigma20,Value-aware SEDF-SAF,78,0.2,0,0,0.41875,0.26875
+sigma20,WiFetch,78,0.2,0,0,0.5,0.375
+age1,Airtime-SRPT,79,0,12,48,0.5,0.375
+age1,Bundle-SRPT,79,0,12,48,0.45,0.35
+age1,Smith bundle-SRPT,79,0,12,48,0.5,0.375
+age1,Value-aware SEDF-SAF,79,0,12,48,0.51875,0.36875
+age1,WiFetch,79,0,12,48,0.45,0.35
+age2,Airtime-SRPT,79,0,25,100,0.4375,0.3375
+age2,Bundle-SRPT,79,0,25,100,0.4375,0.3375
+age2,Smith bundle-SRPT,79,0,25,100,0.4375,0.3375
+age2,Value-aware SEDF-SAF,79,0,25,100,0.4125,0.3125
+age2,WiFetch,79,0,25,100,0.4375,0.3375
+age5,Airtime-SRPT,79,0,62,248,0.4375,0.3375
+age5,Bundle-SRPT,79,0,62,248,0.4875,0.3625
+age5,Smith bundle-SRPT,79,0,62,248,0.4875,0.3625
+age5,Value-aware SEDF-SAF,79,0,62,248,0.4625,0.3375
+age5,WiFetch,79,0,62,248,0.4375,0.3375
+reference,Airtime-SRPT,79,0,0,0,0.45,0.35
+reference,Bundle-SRPT,79,0,0,0,0.5,0.375
+reference,Smith bundle-SRPT,79,0,0,0,0.55,0.4
+reference,Value-aware SEDF-SAF,79,0,0,0,0.45,0.35
+reference,WiFetch,79,0,0,0,0.45,0.35
+sigma05,Airtime-SRPT,79,0.05,0,0,0.45,0.35
+sigma05,Bundle-SRPT,79,0.05,0,0,0.5,0.375
+sigma05,Smith bundle-SRPT,79,0.05,0,0,0.55,0.4
+sigma05,Value-aware SEDF-SAF,79,0.05,0,0,0.45,0.35
+sigma05,WiFetch,79,0.05,0,0,0.45,0.35
+sigma10,Airtime-SRPT,79,0.1,0,0,0.5,0.375
+sigma10,Bundle-SRPT,79,0.1,0,0,0.5,0.375
+sigma10,Smith bundle-SRPT,79,0.1,0,0,0.55,0.4
+sigma10,Value-aware SEDF-SAF,79,0.1,0,0,0.5,0.375
+sigma10,WiFetch,79,0.1,0,0,0.525,0.375
+sigma15,Airtime-SRPT,79,0.15,0,0,0.5,0.375
+sigma15,Bundle-SRPT,79,0.15,0,0,0.5,0.375
+sigma15,Smith bundle-SRPT,79,0.15,0,0,0.55,0.4
+sigma15,Value-aware SEDF-SAF,79,0.15,0,0,0.475,0.35
+sigma15,WiFetch,79,0.15,0,0,0.51875,0.36875
+sigma20,Airtime-SRPT,79,0.2,0,0,0.44375,0.34375
+sigma20,Bundle-SRPT,79,0.2,0,0,0.44375,0.34375
+sigma20,Smith bundle-SRPT,79,0.2,0,0,0.49375,0.36875
+sigma20,Value-aware SEDF-SAF,79,0.2,0,0,0.48125,0.35625
+sigma20,WiFetch,79,0.2,0,0,0.48125,0.35625

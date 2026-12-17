@@ -16,9 +16,9 @@
   const figures = {
     e2e: ["Fig. 6 · Application WTU and deadline-constrained accuracy (DCA) across the four offered loads.",
           "Four panels show WTU and DCA against load under 256 MB and 8 GB."],
-    live_sim: ["Fig. 14 · Measured utility on the controlled uplink and matched simulation across 40 configurations.",
+    live_sim: ["Fig. 15 · Measured utility on the controlled uplink and matched simulation across 40 configurations.",
                "Measured versus simulated WTU across configurations, with a detailed comparison at load 2.0 and 256 MB."],
-    ota: ["Fig. 17 · Measured application WTU on shared Wi-Fi under both task-memory budgets.",
+    ota: ["Fig. 18 · Measured application WTU on shared Wi-Fi under both task-memory budgets.",
           "WTU for five schedulers on the three-device Wi-Fi testbed across four loads, at 256 MB and 8 GB."]
   };
   const buttons = document.querySelectorAll("[data-figure]");

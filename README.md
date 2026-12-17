@@ -45,7 +45,7 @@ WiFetch gives the receiver control over individual writes. It can use the model�
 
 We run multi-view question answering with Qwen3-VL-8B on a shared edge GPU. On the [controlled uplink](transport/README.md), twelve logical sources send JPEG images. On the [physical testbed](ota/README.md), a Jetson AGX and two Jetson Nanos share a Wi-Fi channel.
 
-[![Figure 16. The three Jetsons and access point in the HKU testbed, with their positions on the floor plan.](docs/figures/fig_testbed.webp)](docs/figures/fig_testbed.pdf)
+[![Figure 17. The three Jetsons and access point in the HKU testbed, with their positions on the floor plan.](docs/figures/fig_testbed.webp)](docs/figures/fig_testbed.pdf)
 
 The [recorded Wi-Fi replay](https://nice-hku.github.io/WiFetch/#demo) follows five schedulers on the same arrivals and target radio schedule. Compare the bytes each delivers with the value of the answers it returns on time.
 
@@ -57,7 +57,7 @@ WiFetch achieves the highest mean WTU in **all eight simulated settings** across
 
 [![Figure 6. WTU and deadline-constrained accuracy across loads at 256 MB and 8 GB.](docs/figures/fig_e2e.webp)](docs/figures/fig_e2e.pdf)
 
-[Controlled uplink, Fig. 14](docs/figures/fig_live_sim.pdf) · [Wi-Fi, Fig. 17](docs/figures/fig_ota.pdf) · [Per-run results](docs/data/application-runs.csv) · [Platform means](docs/data/mean-utility.csv)
+[Held-out questions and estimation errors, Fig. 8](https://nice-hku.github.io/WiFetch/data.html#fig-8) · [Controlled uplink, Fig. 15](docs/figures/fig_live_sim.pdf) · [Wi-Fi, Fig. 18](docs/figures/fig_ota.pdf) · [Per-run results](docs/data/application-runs.csv) · [Platform means](docs/data/mean-utility.csv)
 
 ## Quick start
 
@@ -88,7 +88,7 @@ memory_mb,load,method,seed,dca,wtu
 
 ## Reproduce the paper
 
-Explore the [experimental results](https://nice-hku.github.io/WiFetch/#results) or [compare the five schedulers](https://nice-hku.github.io/WiFetch/data.html#scores) by platform, load and memory budget. The [figure and table index](REPRODUCE.md#figure-and-table-index) maps all 19 figures and four tables to their inputs and commands.
+Explore the [experimental results](https://nice-hku.github.io/WiFetch/#results) or [compare the five schedulers](https://nice-hku.github.io/WiFetch/data.html#scores) by platform, load and memory budget. The [figure and table index](REPRODUCE.md#figure-and-table-index) maps all 19 figures and three tables to their inputs and commands.
 
 | Directory | What to look for |
 | --- | --- |

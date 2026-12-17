@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
-from matplotlib.ticker import MaxNLocator
+from matplotlib.ticker import FormatStrFormatter, MaxNLocator, MultipleLocator
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs/data"
@@ -212,6 +212,102 @@ def application_classes():
         handletextpad=0.48,
     )
     save(fig, "fig_classes")
+
+
+def performance(ax, data, settings, positions, ticks, xlabel, ylim):
+    x = np.asarray(positions, dtype=float)
+    step = min(np.diff(x))
+    for offset, method in zip(np.linspace(-0.16, 0.16, len(METHODS)), METHODS):
+        rows = data[data.method == method].set_index("setting").loc[settings]
+        ax.errorbar(
+            x + offset * step, rows["mean"], yerr=rows.ci95, capsize=1.5, elinewidth=0.65, **style(method)
+        )
+    ax.set(
+        xticks=x, xticklabels=ticks, xlabel=xlabel, ylim=ylim, xlim=(x[0] - 0.4 * step, x[-1] + 0.4 * step)
+    )
+    ax.yaxis.set_major_locator(MultipleLocator(0.1 if ylim[0] < 0.4 else 0.05))
+    ax.yaxis.set_major_formatter(FormatStrFormatter("%.1f" if ylim[0] < 0.4 else "%.2f"))
+    grid(ax)
+
+
+def calibration(ax, bins):
+    ax.plot([0, 1], [0, 1], ":", color=".45", lw=0.85)
+    for label, marker, color, size, face in [
+        ("Timely utility", "o", "#0072B2", 15, "#0072B2"),
+        ("Commit (all)", "s", "#D55E00", 43, "none"),
+        ("Commit (kept)", "^", "#009E73", 12, "#009E73"),
+    ]:
+        rows = bins[(bins.series == label) & (bins.n >= 20)]
+        ax.scatter(
+            rows.predicted,
+            rows.observed,
+            marker=marker,
+            s=size,
+            facecolors=face,
+            edgecolors=color,
+            lw=0.85,
+            label=label,
+            zorder=3,
+        )
+    ax.set(xlim=(-0.025, 1.06), ylim=(-0.025, 1.08), xlabel="Predicted at admission", ylabel="Observed")
+    ax.set_xticks([0, 0.5, 1], ["0", "0.5", "1"])
+    ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
+    ax.legend(
+        loc="upper left",
+        borderaxespad=0.24,
+        borderpad=0,
+        labelspacing=0.2,
+        handlelength=1.1,
+        handletextpad=0.25,
+        frameon=True,
+        facecolor="white",
+        framealpha=1,
+        edgecolor="none",
+    )
+    grid(ax)
+
+
+def heldout_sensitivity(data):
+    held = pd.read_csv(data / "heldout-means.csv").rename(columns={"load": "setting"})
+    sens = pd.read_csv(data / "sensitivity.csv")
+    bins = pd.read_csv(data / "admission-bins.csv")
+    fig = plt.figure(figsize=(7.16, 1.92))
+    groups = fig.add_gridspec(
+        1, 3, left=0.071, right=0.986, bottom=0.41, top=0.955, width_ratios=[1, 1, 2.21], wspace=0.30
+    )
+    a, b = fig.add_subplot(groups[0]), fig.add_subplot(groups[1])
+    c, d = groups[2].subgridspec(1, 2, wspace=0.13).subplots(sharey=True)
+    loads = [1.2, 2.0, 2.5]
+    performance(a, held, loads, loads, ["1.2", "2.0", "2.5"], "Wireless load", (0.35, 0.70))
+    a.set_ylabel("WTU")
+    calibration(b, bins)
+    noise = ["reference", "sigma05", "sigma10", "sigma15", "sigma20"]
+    age = ["reference", "age1", "age2", "age5"]
+    performance(
+        c,
+        sens,
+        noise,
+        range(5),
+        ["0", ".05", ".10", ".15", ".20"],
+        r"Utility noise ($\sigma$)",
+        (0.40, 0.575),
+    )
+    c.set_ylabel("WTU")
+    performance(
+        d, sens, age, [0, 48, 100, 248], ["0", "48", "100", "248"], "Observation age (ms)", (0.40, 0.575)
+    )
+    for ax, label in zip(
+        (a, b, c, d),
+        [
+            "(a) Held-out questions",
+            "(b) Admission estimates",
+            "(c) Utility estimates",
+            "(d) Channel observations",
+        ],
+    ):
+        panel_label(ax, label)
+    legend(fig)
+    return fig
 
 
 def view_accuracy():
@@ -470,7 +566,7 @@ def stopping():
     save(fig, "fig_stopping")
 
 
-def decision_and_sensitivity():
+def decision():
     profiles = pd.read_csv(DATA / "scheduler-cost.csv")
     app = pd.read_csv(DATA / "index-admission.csv")
     app["load"] = app.point.str.split("|", regex=False).str[-1].astype(float)
@@ -507,66 +603,6 @@ def decision_and_sensitivity():
         grid(ax)
     fig.legend(*cpu.get_legend_handles_labels(), loc="lower center", ncol=2)
     save(fig, "fig_decision")
-
-    profiles = pd.read_csv(DATA / "sensitivity.csv")
-    fig, (cal, utility, channel) = plt.subplots(1, 3, figsize=(7.16, 2.05))
-    fig.subplots_adjust(left=0.07, right=0.985, top=0.95, bottom=0.385, wspace=0.40)
-    for (metric, scenario), q in profiles[(profiles.panel == "a") & (profiles.n >= 20)].groupby(
-        ["series", "scenario"]
-    ):
-        i = ["Timely utility", "Commit (all)", "Commit (kept)"].index(metric)
-        mixed = scenario.startswith("mixed")
-        cal.scatter(
-            q.x,
-            q.estimate,
-            marker=MARKERS[METHODS[i]],
-            s=12,
-            linewidths=0.7,
-            edgecolors=COLORS[METHODS[i]],
-            facecolors=COLORS[METHODS[i]] if mixed else "none",
-            label=metric if mixed else None,
-        )
-    cal.plot([0, 1], [0, 1], ":", color=".4", lw=0.8)
-    cal.set(xlabel="Predicted at admission", ylabel="Observed")
-    panel_label(cal, "(a) Admission estimates")
-    cal.legend(fontsize=6.2, loc="upper left", handletextpad=0.25, labelspacing=0.2)
-    for ax, panel, title, xlabel in [
-        (utility, "b", "(b) Utility estimates", "Utility scale + noise"),
-        (channel, "c", "(c) Channel observations", "Age / mean holding time"),
-    ]:
-        for (name, scenario), q in profiles[profiles.panel == panel].groupby(["series", "scenario"]):
-            i = {"WiFetch": 0, "Bundle-SRPT": 1, "SEDF-SAF": 4}[name]
-            mixed = scenario.startswith("mixed")
-            q = q.sort_values("x")
-            ax.errorbar(
-                q.x,
-                q.estimate,
-                yerr=q.ci95,
-                color=COLORS[METHODS[i]],
-                lw=0.9,
-                marker=MARKERS[METHODS[i]],
-                ms=3,
-                mfc=COLORS[METHODS[i]] if mixed else "white",
-                ls="-" if mixed else "--",
-                capsize=1,
-                elinewidth=0.55,
-            )
-        ax.set(xlabel=xlabel, ylabel="WTU", ylim=(0.06, 0.64))
-        panel_label(ax, title)
-    utility.set_xticks(range(5), ["Exact", ".5", ".8", "1", "1.25"])
-    channel.set_xticks([0, 1, 2, 5])
-    for ax in (cal, utility, channel):
-        grid(ax)
-    keys = [
-        Line2D([], [], color=COLORS[METHODS[i]], marker=MARKERS[METHODS[i]], label=name, ms=3)
-        for i, name in [(0, "WiFetch"), (1, "Bundle-SRPT"), (4, "SEDF-SAF")]
-    ]
-    keys += [
-        Line2D([], [], color=".35", marker="o", ms=3, mfc=fill, ls=ls, label=name)
-        for fill, ls, name in [(".35", "-", "Mixed, load 1.2"), ("white", "--", "Combined, load 2.0")]
-    ]
-    fig.legend(handles=keys, ncol=5, loc="lower center", fontsize=7)
-    save(fig, "fig_sensitivity")
 
 
 def transport():
@@ -782,10 +818,11 @@ if __name__ == "__main__":
     absolute = pd.read_csv(DATA / "application.csv")
     view_accuracy()
     application(absolute)
+    save(heldout_sensitivity(DATA), "fig_heldout_sensitivity")
     sequencing()
     admission()
     stopping()
-    decision_and_sensitivity()
+    decision()
     transport()
     controlled(absolute)
     wireless(absolute)

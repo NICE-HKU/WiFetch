@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  // Locations in the photograph and floor plan from Figure 16, in source order.
+  // Locations in the photograph and floor plan from Figure 17, in source order.
   const layouts = {
     photo: [
       {name: "AGX", point: [.0398, .4664], label: [.19, .61]},

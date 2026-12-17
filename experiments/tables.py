@@ -1,8 +1,7 @@
-"""Reproduce the four manuscript tables at the published precision."""
+"""Reproduce the three manuscript tables at manuscript precision."""
 
 import csv
 from pathlib import Path
-
 
 DATA = Path(__file__).resolve().parents[1] / "docs/data"
 
@@ -43,22 +42,6 @@ def tables():
             for r in read("ablation")
         ],
     )
-    means = {(r["timing"], r["load"], r["method"]): float(r["dca_weighted"]) for r in read("heldout-means")}
-    rows = []
-    for r in sorted(read("heldout-intervals"), key=lambda v: (-int(v["timing"][:-1]), float(v["load"]))):
-        timing, load = r["timing"], r["load"]
-        intervals = [
-            f"[{float(r[key + '_ci_lo']):.3f}, {float(r[key + '_ci_hi']):.3f}]" for key in ("seed", "group")
-        ]
-        rows.append(
-            [
-                timing.upper(),
-                load,
-                *(f"{means[timing, load, m]:.3f}" for m in ("WiFetch", "bundle-SRPT")),
-                *intervals,
-            ]
-        )
-    yield "IV", ["Timing", "Load", "WiFetch WTU", "Bundle WTU", "Seed interval", "Group interval"], rows
 
 
 if __name__ == "__main__":

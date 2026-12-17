@@ -13,7 +13,7 @@ The [three-request workload](decisions.py) uses the [index-only WiFetch schedule
 
 ## Recorded Wi-Fi replay
 
-[Replay the physical testbed](https://nice-hku.github.io/WiFetch/#demo) from [Fig. 18](../docs/figures/fig_timeline.pdf). The ten recordings cover five policies and two memory budgets at load 1.2, seed 1. Select a policy to highlight its curves and see the last second of device activity on the photo or floor plan.
+[Replay the physical testbed](https://nice-hku.github.io/WiFetch/#demo) from [Fig. 19](../docs/figures/fig_timeline.pdf). The ten recordings cover five policies and two memory budgets at load 1.2, seed 1. Select a policy to highlight its curves and see the last second of device activity on the photo or floor plan.
 
 The payload plot counts distinct bytes. The utility plot credits a correct answer at the time it returns if it meets its deadline. Each contribution is weighted by task priority and normalized by all 1,696 arrivals.
 
@@ -21,7 +21,7 @@ The payload plot counts distinct bytes. The utility plot credits a correct answe
 
 ## Figures and data
 
-Choose a platform, memory budget and load to [compare the five schedulers](https://nice-hku.github.io/WiFetch/data.html#scores). The [figure and table index](../REPRODUCE.md#figure-and-table-index) links the 19 original figures and four tables to their measurements.
+Choose a platform, memory budget and load to [compare the five schedulers](https://nice-hku.github.io/WiFetch/data.html#scores). The [figure and table index](../REPRODUCE.md#figure-and-table-index) links the 19 original figures and three tables to their measurements.
 
 ## Offline use
 
@@ -29,10 +29,11 @@ Choose a platform, memory budget and load to [compare the five schedulers](https
 
 ## Rebuild the page data
 
-From the repository root, install the CPU dependencies and regenerate the schedules, replay timelines and aggregate results.
+From the repository root, install the CPU dependencies and regenerate the figure data, paper tables, schedules and replay timelines.
 
 ```bash
 python -m pip install -r requirements.txt
+python -m experiments.aggregate
 python site/build_data.py
 ```
 
